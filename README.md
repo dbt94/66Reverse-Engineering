@@ -11,11 +11,11 @@ FREE EMBEDDED HACKING COURSE PROMO [HERE](https://www.youtube.com/watch?v=aD7X9s
 
 <br>
 
-# Today's Tutorial [November 28, 2026]
-## Lesson 366: AVR Assembler Course (Chapter 020: 4-Digit 7-Segment Display)
-This lesson will teach you how to write time-critical execution loops to achieve time-domain multiplexing, using the Persistence of Vision (POV) optical illusion to drive a 4-Digit 7-Segment Display with a minimal number of pins.
+# Today's Tutorial [November 30, 2026]
+## Lesson 368: AVR Assembler Course (Chapter 022: Relay Module)
+This lesson will teach you how to use Galvanic Isolation and Electromechanical Relays to safely control high-voltage, high-current appliances using low-voltage logic signals from your ATmega328P.
 
--> Click [HERE](https://github.com/mytechnotalent/Assembler/blob/main/lessons/020/lesson.md) to read the lesson and see the code.
+-> Click [HERE](https://github.com/mytechnotalent/Assembler/blob/main/lessons/022/lesson.md) to read the lesson and see the code.
 
 <br>
 
