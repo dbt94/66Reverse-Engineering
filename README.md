@@ -9,13 +9,19 @@ FREE EMBEDDED HACKING COURSE PROMO [HERE](https://www.youtube.com/watch?v=aD7X9s
 
 # Join DC540 Discord [HERE](https://discord.gg/TC9V9RCr5U)
 
+<br><br>
+
+<img src="https://github.com/mytechnotalent/Reverse-Engineering/blob/main/190017954-main.jpg?raw=true">
+
+# My Atari 2600 Game - FighterVex [HERE](https://mytechnotalent.itch.io/fightervex)
+
 <br>
 
-# Today's Tutorial [December 7, 2026]
-## Lesson 375: RP2350 ARM Assembler Course (Chapter 5: Load-Store Architecture — How ARM Accesses Memory)
-This lesson will teach how ARM accesses memory with load and store architecture within the MCU.
+# Today's Tutorial [December 8, 2026]
+## Lesson 376: RP2350 ARM Assembler Course (Chapter 6: The Fetch-Decode-Execute Cycle in Detail)
+This lesson will teach the fetch and decode cycle in more detail within the MCU.
 
--> Click [HERE](https://github.com/mytechnotalent/RP2350-ARM-ASM-Tutorial/blob/main/CHAPTER-05.md) to read the lesson and see the code.
+-> Click [HERE](https://github.com/mytechnotalent/RP2350-ARM-ASM-Tutorial/blob/main/CHAPTER-06.md) to read the lesson and see the code.
 
 <br>
 
