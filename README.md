@@ -11,11 +11,11 @@ FREE EMBEDDED HACKING COURSE PROMO [HERE](https://www.youtube.com/watch?v=aD7X9s
 
 <br>
 
-# Today's Tutorial [December 27, 2026]
-## Lesson 395: RP2350 ARM Assembler Course (Chapter 25: xosc.s — Crystal Oscillator and Clock Configuration)
-This lesson will teach the crystal oscillator and clock configuration within the MCU.
+# Today's Tutorial [December 28, 2026]
+## Lesson 396: RP2350 ARM Assembler Course (Chapter 26: reset.s — Releasing Peripherals from Reset)
+This lesson will teach releasing peripherals from reset within the MCU.
 
--> Click [HERE](https://github.com/mytechnotalent/RP2350-ARM-ASM-Tutorial/blob/main/CHAPTER-25.md) to read the lesson and see the code.
+-> Click [HERE](https://github.com/mytechnotalent/RP2350-ARM-ASM-Tutorial/blob/main/CHAPTER-26.md) to read the lesson and see the code.
 
 <br>
 
@@ -138,208 +138,211 @@ Assembled by @0xInfection (Twitter)
 ## kDOOM Hacking Course [HERE](#kdoom-hacking-course)
 ## kGB Development Course [HERE](#kgb-development-course)
 ## kGB Hacking Course [HERE](#kgb-hacking-course)
+## Hacking Atari Course [HERE](#hacking-atari-course)
+## Assembler from Zero (Linux Edition) Course [HERE](#assembler-from-zero-linux-edition-course)
+## Assembler from Zero (Windows Edition) Course [HERE](#assembler-from-zero-windows-edition-course)
 
 <br>
 
 # x86 Course
 
 ## Lesson 1: x86 Course (Part 1: Goals)
-This tutorial will begin with the basic concepts of malware reverse engineering and graduate to an entry-level basic examination of Assembly Language.
+This lesson will teach the basic concepts of malware reverse engineering and graduate to an entry-level basic examination of Assembly Language.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 2: x86 Course (Part 2: Techniques)
-This tutorial will address the two basic techniques that you can employ when analyzing malware. The first being static analysis and the other being dynamic analysis.
+This lesson will teach the two basic techniques that you can employ when analyzing malware. The first being static analysis and the other being dynamic analysis.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 3: x86 Course (Part 3: Types Of Malware)
-This tutorial will address the basic forms of malware and how they work in simple terms.
+This lesson will teach the basic forms of malware and how they work in simple terms.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 4: x86 Course (Part 4: x86 Assembly Intro)
-This tutorial will address x86 Assembly Languages and their usage to produce object code for the aforementioned series of processors.
+This lesson will teach x86 Assembly Languages and their usage to produce object code for the aforementioned series of processors.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 5: x86 Course (Part 5: Binary Number System)
-This tutorial will address the very basics of the binary number system.
+This lesson will teach the very basics of the binary number system.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 6: x86 Course (Part 6: Hexadecimal Number System)
-This tutorial will address the very basics of the hexadecimal number system.
+This lesson will teach the very basics of the hexadecimal number system.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 7: x86 Course (Part 7: Transistors And Memory)
-This tutorial will address the basics of transistors and memory.
+This lesson will teach the basics of transistors and memory.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 8: x86 Course (Part 8 - Bytes, Words, Double Words, etc...)
-This tutorial will address the basics of memory and examine our first GDB debugger instance and examine our first real look into our computers memory and instructions.
+This lesson will teach the basics of memory and examine our first GDB debugger instance and examine our first real look into our computers memory and instructions.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 9: x86 Course (Part 9: x86 Basic Architecture)
-This tutorial will address the basic architecture of an x86 processor.
+This lesson will teach the basic architecture of an x86 processor.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 10: x86 Course (Part 10: General-purpose Registers)
-This tutorial will address the general purpose x86 registers.
+This lesson will teach the general purpose x86 registers.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 11: x86 Course (Part 11: Segment Registers)
-This tutorial will address the x86 segment registers.
+This lesson will teach the x86 segment registers.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 12: x86 Course (Part 12: Instruction Pointer Register)
-This tutorial will address the x86 instruction pointer register.
+This lesson will teach the x86 instruction pointer register.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 13: x86 Course (Part 13: Control Registers)
-This tutorial will address the x86 control registers.
+This lesson will teach the x86 control registers.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 14: x86 Course (Part 14: Flags)
-This tutorial will address the status, control and systems flags.
+This lesson will teach the status, control and systems flags.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 15: x86 Course (Part 15: Stack)
-This tutorial will address the stack.
+This lesson will teach the stack.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 16: x86 Course (Part 16: Heap)
-This tutorial will address the heap.
+This lesson will teach the heap.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 17: x86 Course (Part 17 – How To Install Linux)
-This tutorial will address how to install Ubuntu Linux on both Windows and MAC.
+This lesson will teach how to install Ubuntu Linux on both Windows and MAC.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 18: x86 Course (Part 18 - vim Text Editor)
-This tutorial will address how to install the vim text editor.
+This lesson will teach how to install the vim text editor.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 19: x86 Course (Part 19 - Why Learn Assembly)
-This tutorial will address the age old question of why to bother understanding the basics of Assembly Language.
+This lesson will teach the age old question of why to bother understanding the basics of Assembly Language.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 20: x86 Course (Part 20 - Instruction Code Handling)
-This tutorial will address op codes and instruction code handling.
+This lesson will teach op codes and instruction code handling.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 21: x86 Course (Part 21 - How To Compile A Program)
-This tutorial will address how to compile a basic x86 Assembly Program.
+This lesson will teach how to compile a basic x86 Assembly Program.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 22: x86 Course (Part 22 - ASM Program 1 [Moving Immediate Data])
-This tutorial will address how to create our first real Assembly Program by moving immediate data.
+This lesson will teach how to create our first real Assembly Program by moving immediate data.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 23: x86 Course (Part 23 - ASM Debugging 1 [Moving Immediate Data])
-This tutorial will address how to debug our first real Assembly Program by moving immediate data.
+This lesson will teach how to debug our first real Assembly Program by moving immediate data.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 24: x86 Course (Part 24 - ASM Hacking 1 [Moving Immediate Data])
-This tutorial will address how to hack our first real Assembly Program by moving immediate data.
+This lesson will teach how to hack our first real Assembly Program by moving immediate data.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 25: x86 Course (Part 25 - ASM Program 2 [Moving Data Between Registers])
-This tutorial will address how to create our second real Assembly Program by moving between registers.
+This lesson will teach how to create our second real Assembly Program by moving between registers.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 26: x86 Course (Part 26 - ASM Debugging 2 [Moving Data Between Registers])
-This tutorial will address how to debug our second real Assembly Program by moving between registers.
+This lesson will teach how to debug our second real Assembly Program by moving between registers.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 27: x86 Course (Part 27 - ASM Hacking 2 [Moving Data Between Registers])
-This tutorial will address how to hack our second real Assembly Program by moving between registers.
+This lesson will teach how to hack our second real Assembly Program by moving between registers.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 28: x86 Course (Part 28 - ASM Program 3 [Moving Data Between Memory And Registers])
-This tutorial will address how to create our third real Assembly Program by moving between memory and registers.
+This lesson will teach how to create our third real Assembly Program by moving between memory and registers.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 29: x86 Course (Part 29 - ASM Debugging 3 [Moving Data Between Memory And Registers])
-This tutorial will address how to debug our third real Assembly Program by moving between memory and registers.
+This lesson will teach how to debug our third real Assembly Program by moving between memory and registers.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 30: x86 Course (Part 30 - ASM Hacking 3 [Moving Data Between Memory And Registers])
-This tutorial will address how to hack our third real Assembly Program by moving between memory and registers.
+This lesson will teach how to hack our third real Assembly Program by moving between memory and registers.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 31: x86 Course (Part 31 - ASM Program 4 [Moving Data Between Registers And Memory])
-This tutorial will address how to create our fourth real Assembly Program by moving between registers and memory.
+This lesson will teach how to create our fourth real Assembly Program by moving between registers and memory.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 32: x86 Course (Part 32 - ASM Debugging 4 [Moving Data Between Registers And Memory])
-This tutorial will address how to debug our fourth real Assembly Program by moving between registers and memory.
+This lesson will teach how to debug our fourth real Assembly Program by moving between registers and memory.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 33: x86 Course (Part 33 - ASM Hacking 4 [Moving Data Between Registers And Memory])
-This tutorial will address how to hack our fourth real Assembly Program by moving between registers and memory.
+This lesson will teach how to hack our fourth real Assembly Program by moving between registers and memory.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 34: x86 Course (Part 34 - ASM Program 5 [Indirect Addressing With Registers])
-This tutorial will address how to create our fifth real Assembly Program by indirect addressing with registers.
+This lesson will teach how to create our fifth real Assembly Program by indirect addressing with registers.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 35: x86 Course (Part 35 - ASM Debugging 5 [Indirect Addressing With Registers])
-This tutorial will address how to debug our fifth real Assembly Program by indirect addressing with registers.
+This lesson will teach how to debug our fifth real Assembly Program by indirect addressing with registers.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 36: x86 Course (Part 36 - ASM Hacking 5 [Indirect Addressing With Registers])
-This tutorial will address how to hack our fifth real Assembly Program by indirect addressing with registers.
+This lesson will teach how to hack our fifth real Assembly Program by indirect addressing with registers.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 37: x86 Course (Part 37 - ASM Program 6 [CMOV Instructions])
-This tutorial will address how to hack our sixth real Assembly Program with CMOV instructions.
+This lesson will teach how to hack our sixth real Assembly Program with CMOV instructions.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 38: x86 Course (Part 38 - ASM Debugging 6 [CMOV Instructions])
-This tutorial will address how to debug our sixth real Assembly Program with CMOV instructions.
+This lesson will teach how to debug our sixth real Assembly Program with CMOV instructions.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 39: x86 Course (Part 39 - ASM Hacking 6 [CMOV Instructions])
-This tutorial will address how to hack our sixth real Assembly Program with CMOV instructions.
+This lesson will teach how to hack our sixth real Assembly Program with CMOV instructions.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 40: x86 Course (Part 40 - Conclusion)
-This tutorial will conclude this x86 tutorial.
+This lesson will teach the conclusion of this x86 tutorial.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
@@ -348,127 +351,127 @@ This tutorial will conclude this x86 tutorial.
 # ARM-32 Course 1
 
 ## Lesson 41: ARM-32 Course 1 (Part 1 – The Meaning Of Life)
-This tutorial will introduce our ARM-32 Course 1 tutorial series.
+This lesson will teach the introduction to our ARM-32 Course 1 tutorial series.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 42: ARM-32 Course 1 (Part 2 - Number Systems)
-This tutorial will discuss number systems such as binary, decimal and hexadecimal in detail.
+This lesson will teach number systems such as binary, decimal and hexadecimal in detail.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 43: ARM-32 Course 1 (Part 3 - Binary Addition)
-This tutorial will discuss binary addition.
+This lesson will teach binary addition.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 44: ARM-32 Course 1 (Part 4 - Binary Subtraction)
-This tutorial will discuss binary subtraction.
+This lesson will teach binary subtraction.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 45: ARM-32 Course 1 (Part 5 - Word Lengths)
-This tutorial will discuss word lengths.
+This lesson will teach word lengths.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 46: ARM-32 Course 1 (Part 6 - Registers)
-This tutorial will discuss registers.
+This lesson will teach registers.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 47: ARM-32 Course 1 (Part 7 - Program Counter)
-This tutorial will discuss the program counter.
+This lesson will teach the program counter.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 48: ARM-32 Course 1 (Part 8 - CPSR)
-This tutorial will discuss the CPSR.
+This lesson will teach the CPSR.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 49: ARM-32 Course 1 (Part 9 - Link Register)
-This tutorial will discuss the Link Register.
+This lesson will teach the Link Register.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 50: ARM-32 Course 1 (Part 10 - Stack Pointer)
-This tutorial will discuss the Stack Pointer.
+This lesson will teach the Stack Pointer.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 51: ARM-32 Course 1 (Part 11 - ARM Firmware Boot Procedures)
-This tutorial will discuss ARM Firmware Boot Procedures.
+This lesson will teach ARM Firmware Boot Procedures.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 52: ARM-32 Course 1 (Part 12 - Von Neumann Architecture)
-This tutorial will discuss Von Neumann Architecture.
+This lesson will teach Von Neumann Architecture.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 53: ARM-32 Course 1 (Part 13 - Instruction Pipeline)
-This tutorial will discuss the instruction pipeline.
+This lesson will teach the instruction pipeline.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 54: ARM-32 Course 1 (Part 14 - ADD)
-This tutorial will discuss the add instruction.
+This lesson will teach the add instruction.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 55: ARM-32 Course 1 (Part 15 - Debugging ADD)
-This tutorial will discuss debugging the add instruction.
+This lesson will teach debugging the add instruction.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 56: ARM-32 Course 1 (Part 16 - Hacking ADD)
-This tutorial will discuss hacking the add instruction.
+This lesson will teach hacking the add instruction.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 57: ARM-32 Course 1 (Part 17 - ADDS)
-This tutorial will discuss the adds instruction.
+This lesson will teach the adds instruction.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 58: ARM-32 Course 1 (Part 18 – Debugging ADDS)
-This tutorial will discuss debugging the adds instruction.
+This lesson will teach debugging the adds instruction.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 59: ARM-32 Course 1 (Part 19 – Hacking ADDS)
-This tutorial will discuss hacking the adds instruction.
+This lesson will teach hacking the adds instruction.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 60: ARM-32 Course 1 (Part 20 – ADC)
-This tutorial will discuss the ADC instruction.
+This lesson will teach the ADC instruction.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 61: ARM-32 Course 1 (Part 21 – Debugging ADC)
-This tutorial will discuss debugging the ADC instruction.
+This lesson will teach debugging the ADC instruction.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 62: ARM-32 Course 1 (Part 22 – Hacking ADC)
-This tutorial will discuss hacking the ADC instruction.
+This lesson will teach hacking the ADC instruction.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook. 
 
 ## Lesson 63: ARM-32 Course 1 (Part 23 – SUB)
-This tutorial will discuss the SUB instruction.
+This lesson will teach the SUB instruction.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 64: ARM-32 Course 1 (Part 24 – Debugging SUB)
-This tutorial will discuss debugging the SUB instruction.
+This lesson will teach debugging the SUB instruction.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook. 
 
 ## Lesson 65: ARM-32 Course 1 (Part 25 – Hacking SUB)
-This tutorial will discuss hacking the SUB instruction.
+This lesson will teach hacking the SUB instruction.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
@@ -477,247 +480,247 @@ This tutorial will discuss hacking the SUB instruction.
 # ARM-32 Course 2
 
 ## Lesson 66: ARM-32 Course 2 (Part 1 – The Meaning Of Life Part 2)
-This tutorial will introduce our ARM-32 Course 2 course.
+This lesson will teach the introduction to our ARM-32 Course 2 course.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 67: ARM-32 Course 2 (Part 2 – Number Systems)
-This tutorial will discuss number systems.
+This lesson will teach number systems.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 68: ARM-32 Course 2 (Part 3 – Binary Addition)
-This tutorial will discuss binary addition.
+This lesson will teach binary addition.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 69: ARM-32 Course 2 (Part 4 – Binary Subtraction)
-This tutorial will discuss binary subtraction.
+This lesson will teach binary subtraction.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 70: ARM-32 Course 2 (Part 5 – Word Lengths)
-This tutorial will discuss word lengths.
+This lesson will teach word lengths.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook. 
 
 ## Lesson 71: ARM-32 Course 2 (Part 6 – Registers)
-This tutorial will discuss registers.
+This lesson will teach registers.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 72: ARM-32 Course 2 (Part 7 – Program Counter)
-This tutorial will discuss program counter.
+This lesson will teach program counter.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 73: ARM-32 Course 2 (Part 8 - CPSR)
-This tutorial will discuss the CPSR.
+This lesson will teach the CPSR.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 74: ARM-32 Course 2 (Part 9 - Link Register)
-This tutorial will discuss the link register.
+This lesson will teach the link register.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 75: ARM-32 Course 2 (Part 10 - Stack Pointer)
-This tutorial will discuss the stack pointer.
+This lesson will teach the stack pointer.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 76: ARM-32 Course 2 (Part 11 - Firmware Boot Procedures)
-This tutorial will discuss the firmware boot procedures.
+This lesson will teach the firmware boot procedures.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 77: ARM-32 Course 2 (Part 12 - Von Neumann Architecture)
-This tutorial will discuss the Von Neumann Architecture.
+This lesson will teach the Von Neumann Architecture.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 78: ARM-32 Course 2 (Part 13 - Instruction Pipeline)
-This tutorial will discuss the instruction pipeline.
+This lesson will teach the instruction pipeline.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 79: ARM-32 Course 2 (Part 14 - Hello World)
-This tutorial will discuss the basics of a hello world program in ARM 32-bit.
+This lesson will teach the basics of a hello world program in ARM 32-bit.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 80: ARM-32 Course 2 (Part 15 - Debugging Hello World)
-This tutorial will discuss debugging hello world.
+This lesson will teach debugging hello world.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 81: ARM-32 Course 2 (Part 16 - Hacking Hello World)
-This tutorial will discuss hacking hello world.
+This lesson will teach hacking hello world.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 82: ARM-32 Course 2 (Part 17 - Constants)
-This tutorial will discuss constants.
+This lesson will teach constants.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 83: ARM-32 Course 2 (Part 18 – Debugging Constants)
-This tutorial will discuss debugging constants.
+This lesson will teach debugging constants.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 84: ARM-32 Course 2 (Part 19 – Hacking Constants)
-This tutorial will discuss hacking constants.
+This lesson will teach hacking constants.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 85: ARM-32 Course 2 (Part 20 – Character Variables)
-This tutorial will discuss character variables.
+This lesson will teach character variables.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 86: ARM-32 Course 2 (Part 21 – Debugging Character Variables)
-This tutorial will discuss debugging character variables.
+This lesson will teach debugging character variables.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 87: ARM-32 Course 2 (Part 22 – Hacking Character Variables)
-This tutorial will discuss hacking character variables.
+This lesson will teach hacking character variables.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 88: ARM-32 Course 2 (Part 23 – Boolean Variables)
-This tutorial will discuss boolean variables.
+This lesson will teach boolean variables.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 89: ARM-32 Course 2 (Part 24 – Debugging Boolean Variables)
-This tutorial will discuss debugging boolean variables.
+This lesson will teach debugging boolean variables.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 90: ARM-32 Course 2 (Part 25 – Hacking Boolean Variables)
-This tutorial will discuss hacking boolean variables.
+This lesson will teach hacking boolean variables.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 91: ARM-32 Course 2 (Part 26 – Integer Variables)
-This tutorial will discuss integer variables.
+This lesson will teach integer variables.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 92: ARM-32 Course 2 (Part 27 – Debugging Integer Variables)
-This tutorial will discuss debugging integer variables.
+This lesson will teach debugging integer variables.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 93: ARM-32 Course 2 (Part 28 – Hacking Integer Variables)
-This tutorial will discuss hacking integer variables.
+This lesson will teach hacking integer variables.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 94: ARM-32 Course 2 (Part 29 – Float Variables)
-This tutorial will discuss float variables.
+This lesson will teach float variables.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 95: ARM-32 Course 2 (Part 30 – Debugging Float Variables)
-This tutorial will discuss debugging float variables.
+This lesson will teach debugging float variables.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 96: ARM-32 Course 2 (Part 31 – Hacking Float Variables)
-This tutorial will discuss hacking float variables.
+This lesson will teach hacking float variables.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 97: ARM-32 Course 2 (Part 32 – Double Variables)
-This tutorial will discuss double variables.
+This lesson will teach double variables.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 98: ARM-32 Course 2 (Part 33 – Debugging Double Variables)
-This tutorial will discuss debugging double variables.
+This lesson will teach debugging double variables.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 99: ARM-32 Course 2 (Part 34 – Hacking Double Variables)
-This tutorial will discuss hacking double variables.
+This lesson will teach hacking double variables.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 100: ARM-32 Course 2 (Part 35 – SizeOf Operator)
-This tutorial will discuss the sizeof operator.
+This lesson will teach the sizeof operator.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 101: ARM-32 Course 2 (Part 36 – Debugging SizeOf Operator)
-This tutorial will discuss debugging sizeof operator.
+This lesson will teach debugging sizeof operator.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 102: ARM-32 Course 2 (Part 37 – Hacking SizeOf Operator)
-This tutorial will discuss hacking sizeof operator.
+This lesson will teach hacking sizeof operator.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 103: ARM-32 Course 2 (Part 38 – Pre-Increment Operator)
-This tutorial will discuss the pre-increment operator.
+This lesson will teach the pre-increment operator.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 104: ARM-32 Course 2 (Part 39 – Debugging Pre-Increment Operator)
-This tutorial will discuss debugging pre-increment operator.
+This lesson will teach debugging pre-increment operator.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 105: ARM-32 Course 2 (Part 40 – Hacking Pre-Increment Operator)
-This tutorial will discuss hacking pre-increment operator.
+This lesson will teach hacking pre-increment operator.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 106: ARM-32 Course 2 (Part 41 – Post-Increment Operator)
-This tutorial will discuss the post-increment operator.
+This lesson will teach the post-increment operator.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 107: ARM-32 Course 2 (Part 42 – Debugging Post-Increment Operator)
-This tutorial will discuss debugging post-increment operator.
+This lesson will teach debugging post-increment operator.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 108: ARM-32 Course 2 (Part 43 – Hacking Post-Increment Operator)
-This tutorial will discuss hacking post-increment operator.
+This lesson will teach hacking post-increment operator.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 109: ARM-32 Course 2 (Part 44 – Pre-Decrement Operator)
-This tutorial will discuss the pre-decrement operator.
+This lesson will teach the pre-decrement operator.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 110: ARM-32 Course 2 (Part 45 – Debugging Pre-Decrement Operator)
-This tutorial will discuss debugging pre-decrement operator.
+This lesson will teach debugging pre-decrement operator.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 111: ARM-32 Course 2 (Part 46 – Hacking Pre-Decrement Operator)
-This tutorial will discuss hacking pre-decrement operator.
+This lesson will teach hacking pre-decrement operator.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 112: ARM-32 Course 2 (Part 47 – Post-Decrement Operator)
-This tutorial will discuss post-decrement operator.
+This lesson will teach post-decrement operator.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 113: ARM-32 Course 2 (Part 48 – Debugging Post-Decrement Operator)
-This tutorial will discuss debugging post-decrement operator.
+This lesson will teach debugging post-decrement operator.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 114: ARM-32 Course 2 (Part 49 – Hacking Post-Decrement Operator)
-This tutorial will discuss hacking post-decrement operator.
+This lesson will teach hacking post-decrement operator.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
@@ -726,32 +729,32 @@ This tutorial will discuss hacking post-decrement operator.
 # ARM-32 Project Course
 
 ## Lesson 115: ARM-32 Project (Part 1 – Hacking Hello World)
-ARM 32-bit Raspberry Pi Hacking Hello World example in Kali Linux.
+This lesson will teach the ARM 32-bit Raspberry Pi Hacking Hello World example in Kali Linux.
 
 -> Click [HERE](https://github.com/mytechnotalent/0x01-ARM-32-Hacking-Hello-World) to read the project on GitHub.
 
 ## Lesson 116: ARM-32 Project (Part 2 – Hacking Int)
-ARM 32-bit Raspberry Pi Hacking Int example in Kali Linux.
+This lesson will teach the ARM 32-bit Raspberry Pi Hacking Int example in Kali Linux.
 
 -> Click [HERE](https://github.com/mytechnotalent/0x02-ARM-32-Hacking-Int) to read the project on GitHub.
 
 ## Lesson 117: ARM-32 Project (Part 3 – Hacking Float)
-ARM 32-bit Raspberry Pi Hacking Float example in Kali Linux.
+This lesson will teach the ARM 32-bit Raspberry Pi Hacking Float example in Kali Linux.
 
 -> Click [HERE](https://github.com/mytechnotalent/0x03-ARM-32-Hacking-Float) to read the project on GitHub.
 
 ## Lesson 118: ARM-32 Project (Part 4 – Hacking Double)
-ARM 32-bit Raspberry Pi Hacking Double example in Kali Linux.
+This lesson will teach the ARM 32-bit Raspberry Pi Hacking Double example in Kali Linux.
 
 -> Click [HERE](https://github.com/mytechnotalent/0x04-ARM-32-Hacking-Double) to read the project on GitHub.
 
 ## Lesson 119: ARM-32 Project (Part 5 – Hacking Char)
-ARM 32-bit Raspberry Pi Hacking Char example in Kali Linux.
+This lesson will teach the ARM 32-bit Raspberry Pi Hacking Char example in Kali Linux.
 
 -> Click [HERE](https://github.com/mytechnotalent/0x05-ARM-32-Hacking_Char) to read the project on GitHub.
 
 ## Lesson 120: ARM-32 Project (Part 6 – Hacking Char Pointer)
-ARM 32-bit Raspberry Pi Char Pointer example in Kali Linux.
+This lesson will teach the ARM 32-bit Raspberry Pi Char Pointer example in Kali Linux.
 
 -> Click [HERE](https://github.com/mytechnotalent/0x06-ARM-32-Hacking-Char-Pointer) to read the project on GitHub.
 
@@ -760,217 +763,217 @@ ARM 32-bit Raspberry Pi Char Pointer example in Kali Linux.
 # x64 Course
 
 ## Lesson 121: x64 Course (Part 1 – The Cyber Revolution)
-This tutorial will discuss the cyber revolution.
+This lesson will teach the cyber revolution.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 122: x64 Course (Part 2 - Transistors)
-This tutorial will discuss transistors.
+This lesson will teach transistors.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 123: x64 Course (Part 3 - Logic Gates)
-This tutorial will discuss logic gates.
+This lesson will teach logic gates.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 124: x64 Course (Part 4 - Number Systems)
-This tutorial will discuss number systems.
+This lesson will teach number systems.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 125: x64 Course (Part 5 - Binary Addition)
-This tutorial will discuss binary addition.
+This lesson will teach binary addition.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 126: x64 Course (Part 6 - Binary Subtraction)
-This tutorial will discuss binary subtraction.
+This lesson will teach binary subtraction.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 127: x64 Course (Part 7 - Word Lengths)
-This tutorial will discuss word lengths.
+This lesson will teach word lengths.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 128: x64 Course (Part 8 - General Architecture)
-This tutorial will discuss the general architecture.
+This lesson will teach the general architecture.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 129: x64 Course (Part 9 - Calling Conventions)
-This tutorial will discuss calling conventions.
+This lesson will teach calling conventions.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 130: x64 Course (Part 10 - Boolean Instructions)
-This tutorial will discuss boolean instructions.
+This lesson will teach boolean instructions.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 131: x64 Course (Part 11 - Pointers)
-This tutorial will discuss pointers.
+This lesson will teach pointers.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 132: x64 Course (Part 12 - Load Effective Address)
-This tutorial will discuss load effective address.
+This lesson will teach load effective address.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 133: x64 Course (Part 13 - The Data Segment)
-This tutorial will discuss the data segment.
+This lesson will teach the data segment.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 134: x64 Course (Part 14 - SHL Instruction)
-This tutorial will discuss the shl instruction.
+This lesson will teach the shl instruction.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 135: x64 Course (Part 15 - SHR Instruction)
-This tutorial will discuss the shr instruction.
+This lesson will teach the shr instruction.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 136: x64 Course (Part 16 - ROL Instruction)
-This tutorial will discuss rol instruction.
+This lesson will teach rol instruction.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 137: x64 Course (Part 17 - ROR Instruction)
-This tutorial will discuss the ror instruction.
+This lesson will teach the ror instruction.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 138: x64 Course (Part 18 - Boot Sector Basics [Part 1])
-This tutorial will discuss boot sector basics.
+This lesson will teach boot sector basics.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 139: x64 Course (Part 19 - Boot Sector Basics [Part 2])
-This tutorial will discuss more boot sector basics.
+This lesson will teach more boot sector basics.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 140: x64 Course (Part 20 - Boot Sector Basics [Part 3])
-This tutorial will discuss more boot sector basics.
+This lesson will teach more boot sector basics.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 141: x64 Course (Part 21 - Boot Sector Basics [Part 4])
-This tutorial will discuss more boot sector basics.
+This lesson will teach more boot sector basics.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 142: x64 Course (Part 22 - Boot Sector Basics [Part 5])
-This tutorial will discuss more boot sector basics.
+This lesson will teach more boot sector basics.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 143: x64 Course (Part 23 - Boot Sector Basics [Part 6])
-This tutorial will discuss more boot sector basics.
+This lesson will teach more boot sector basics.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 144: x64 Course (Part 24 - Boot Sector Basics [Part 7])
-This tutorial will discuss more boot sector basics.
+This lesson will teach more boot sector basics.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 145: x64 Course (Part 25 - Boot Sector Basics [Part 8])
-This tutorial will discuss more boot sector basics.
+This lesson will teach more boot sector basics.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 146: x64 Course (Part 26 - Boot Sector Basics [Part 9])
-This tutorial will discuss more boot sector basics.
+This lesson will teach more boot sector basics.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 147: x64 Course (Part 27 - x64 Assembly [Part 1])
-This tutorial will discuss x64 assembly.
+This lesson will teach x64 assembly.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 148: x64 Course (Part 28 - x64 Assembly [Part 2])
-This tutorial will discuss more x64 assembly.
+This lesson will teach more x64 assembly.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 149: x64 Course (Part 29 - x64 Assembly [Part 3])
-This tutorial will discuss more x64 assembly.
+This lesson will teach more x64 assembly.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 150: x64 Course (Part 30 - x64 Assembly [Part 4])
-This tutorial will discuss more x64 assembly.
+This lesson will teach more x64 assembly.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 151: x64 Course (Part 31 - x64 Assembly [Part 5])
-This tutorial will discuss more x64 assembly.
+This lesson will teach more x64 assembly.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 152: x64 Course (Part 32 - x64 Assembly [Part 6])
-This tutorial will discuss more x64 assembly.
+This lesson will teach more x64 assembly.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 153: x64 Course (Part 33 - x64 Assembly [Part 7])
-This tutorial will discuss more x64 assembly.
+This lesson will teach more x64 assembly.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 154: x64 Course (Part 34 - x64 C++ 1 Code [Part 1])
-This tutorial will discuss C++ code as it relates to 64-bit assembly.
+This lesson will teach C++ code as it relates to 64-bit assembly.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 155: x64 Course (Part 35 - x64 C++ 2 Debug [Part 2])
-This tutorial will discuss more C++ code as it relates to 64-bit assembly.
+This lesson will teach more C++ code as it relates to 64-bit assembly.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 156: x64 Course (Part 36 - x64 C++ 3 Hacking [Part 3])
-This tutorial will discuss more C++ code as it relates to 64-bit assembly.
+This lesson will teach more C++ code as it relates to 64-bit assembly.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 157: x64 Course (Part 37 - x64 C & Genesis Of Life)
-This tutorial will discuss c and how it relates to x64 assembly.
+This lesson will teach c and how it relates to x64 assembly.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 158: x64 Course (Part 38 - x64 Networking Basics)
-This tutorial will discuss x64 networking basics.
+This lesson will teach x64 networking basics.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 159: x64 Course (Part 39 - Why C?)
-This tutorial will discuss the power of the C language.
+This lesson will teach the power of the C language.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 160: x64 Course (Part 40 - Hacking Hello World!)
-This tutorial will discuss hacking hello world.
+This lesson will teach hacking hello world.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 161: x64 Course (Part 41 - Hacking Variables!)
-This tutorial will discuss hacking variables.
+This lesson will teach hacking variables.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 162: x64 Course (Part 42 - Hacking Branches!)
-This tutorial will discuss hacking branches.
+This lesson will teach hacking branches.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 163: x64 Course (Part 43 - Hacking Pointers!)
-This tutorial will discuss hacking pointers.
+This lesson will teach hacking pointers.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
@@ -979,102 +982,102 @@ This tutorial will discuss hacking pointers.
 # ARM-64 Course
 
 ## Lesson 164: ARM-64 Course (Part 1 - The Meaning Of Life)
-In this lesson we will discuss the course concepts and the meaning of life.
+This lesson will teach the course concepts and the meaning of life.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 165: ARM-64 Course (Part 2 - Development Setup)
-In this lesson we will discuss how to set up our development in 64-bit ARM with Kali Linux.
+This lesson will teach how to set up our development in 64-bit ARM with Kali Linux.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 166: ARM-64 Course (Part 3 - "Hello World")
-In this lesson we will discuss how to write and compile a simple hello world program in C++.
+This lesson will teach how to write and compile a simple hello world program in C++.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 167: ARM-64 Course (Part 4 - Debugging "Hello World")
-In this lesson we will debug our simple hello world program.
+This lesson will teach debugging our simple hello world program.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 168: ARM-64 Course (Part 5 - Hacking "Hello World")
-In this lesson we will hack our simple hello world program.
+This lesson will teach hacking our simple hello world program.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 169: ARM-64 Course (Part 6 - Basic I/O)
-In this lesson we will discuss how to write and compile a simple basicio program in C++ and discuss basic input validation.
+This lesson will teach how to write and compile a simple basicio program in C++ and discuss basic input validation.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 170: ARM-64 Course (Part 7 - Debugging Basic I/O)
-In this lesson we will discuss how to debug a simple basicio program in C++ and discuss basic input validation.
+This lesson will teach how to debug a simple basicio program in C++ and discuss basic input validation.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 171: ARM-64 Course (Part 8 - Hacking Basic I/O)
-In this lesson we will discuss how to hack a simple basicio program in C++ and discuss basic input validation.
+This lesson will teach how to hack a simple basicio program in C++ and discuss basic input validation.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 172: ARM-64 Course (Part 9 - Character Primitive Datatype)
-In this lesson we will discuss the char primitive datatype.
+This lesson will teach the char primitive datatype.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 173: ARM-64 Course (Part 10 - Debugging Character Primitive Datatype)
-In this lesson we will discuss debugging the char primitive datatype.
+This lesson will teach debugging the char primitive datatype.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 174: ARM-64 Course (Part 11 - Hacking Character Primitive Datatype)
-In this lesson we will discuss hacking the char primitive datatype.
+This lesson will teach hacking the char primitive datatype.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 175: ARM-64 Course (Part 12 - Boolean Primitive Datatype)
-In this lesson we will discuss the boolean primitive datatype.
+This lesson will teach the boolean primitive datatype.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 176: ARM-64 Course (Part 13 - Debugging Boolean Primitive Datatype)
-In this lesson we will discuss debugging the boolean primitive datatype.
+This lesson will teach debugging the boolean primitive datatype.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 177: ARM-64 Course (Part 14 - Hacking Boolean Primitive Datatype)
-In this lesson we will discuss hacking the boolean primitive datatype.
+This lesson will teach hacking the boolean primitive datatype.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 178: ARM-64 Course (Part 15 - Float Primitive Datatype)
-In this lesson we will discuss the float primitive datatype.
+This lesson will teach the float primitive datatype.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 179: ARM-64 Course (Part 16 - Debugging Float Primitive Datatype)
-In this lesson we will discuss debugging the float primitive datatype.
+This lesson will teach debugging the float primitive datatype.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 180: ARM-64 Course (Part 17 - Hacking Float Primitive Datatype)
-In this lesson we will discuss hacking the float primitive datatype.
+This lesson will teach hacking the float primitive datatype.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 181: ARM-64 Course (Part 18 - Double Primitive Datatype)
-In this lesson we will discuss the double primitive datatype.
+This lesson will teach the double primitive datatype.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 182: ARM-64 Course (Part 19 - Debugging Double Primitive Datatype)
-In this lesson we will discuss debugging the double primitive datatype.
+This lesson will teach debugging the double primitive datatype.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 183: ARM-64 Course (Part 20 - Hacking Double Primitive Datatype)
-In this lesson we will discuss hacking the double primitive datatype.
+This lesson will teach hacking the double primitive datatype.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
@@ -1083,102 +1086,102 @@ In this lesson we will discuss hacking the double primitive datatype.
 # Pico Hacking Course
 
 ## Lesson 184: Pico Hacking Course (Part 1 - The Why, The How...)
-In this lesson we will discuss the basic setup of the development environment for the Raspberry Pi Pico.
+This lesson will teach the basic setup of the development environment for the Raspberry Pi Pico.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
  
 ## Lesson 185: Pico Hacking Course (Part 2 - Hello World)
-In this lesson we will discuss the basic Hello World program.
+This lesson will teach the basic Hello World program.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
  
 ## Lesson 186: Pico Hacking Course (Part 3 - Debugging Hello World)
-In this lesson we will discuss debugging the basic Hello World program.
+This lesson will teach debugging the basic Hello World program.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 187: Pico Hacking Course (Part 4 - Hacking Hello World)
-In this lesson we will discuss hacking the basic Hello World program.
+This lesson will teach hacking the basic Hello World program.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 188: Pico Hacking Course (Part 5 - char)
-In this lesson we will discuss the char data type.
+This lesson will teach the char data type.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 189: Pico Hacking Course (Part 6 - Debugging char)
-In this lesson we will discuss debugging the char data type.
+This lesson will teach debugging the char data type.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 190: Pico Hacking Course (Part 7 - Hacking char)
-In this lesson we will discuss hacking the char data type.
+This lesson will teach hacking the char data type.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 191: Pico Hacking Course (Part 8 - int)
-In this lesson we will discuss the int data type.
+This lesson will teach the int data type.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 192: Pico Hacking Course (Part 9 - Debugging int)
-In this lesson we will discuss debugging the int data type.
+This lesson will teach debugging the int data type.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 193: Pico Hacking Course (Part 10 - Hacking int)
-In this lesson we will discuss hacking the int data type.
+This lesson will teach hacking the int data type.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 194: Pico Hacking Course (Part 11 - float)
-In this lesson we will discuss the float data type.
+This lesson will teach the float data type.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 195: Pico Hacking Course (Part 12 - Debugging float)
-In this lesson we will discuss debugging the float data type.
+This lesson will teach debugging the float data type.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 196: Pico Hacking Course (Part 13 - Hacking float)
-In this lesson we will discuss hacking the float data type.
+This lesson will teach hacking the float data type.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 197: Pico Hacking Course (Part 14 - double)
-In this lesson we will discuss the double data type.
+This lesson will teach the double data type.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 198: Pico Hacking Course (Part 15 - Debugging double)
-In this lesson we will discuss debugging the double data type.
+This lesson will teach debugging the double data type.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 199: Pico Hacking Course (Part 16 - Hacking double)
-In this lesson we will discuss hacking the double data type.
+This lesson will teach hacking the double data type.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 200: Pico Hacking Course (Part 17 - "ABSOLUTE POWER CORRUPTS ABSOLUTELY!", The Tragic Tale Of Input...)
-In this lesson we will discuss the concept of proper input handling.
+This lesson will teach the concept of proper input handling.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 201: Pico Hacking Course (Part 18 - "FOR 800 YEARS HAVE I TRAINED JEDI!", The FORCE That IS Input...)
-In this lesson we will discuss the importance of proper input handling in addition to breaking down our custom input function.
+This lesson will teach the importance of proper input handling in addition to breaking down our custom input function.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 202: Pico Hacking Course (Part 19 - Input)
-In this lesson we will discuss creating an effective input architecture.
+This lesson will teach creating an effective input architecture.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
 ## Lesson 203: Pico Hacking Course (Part 20 - Debugging Input)
-In this lesson we will discuss debugging input.
+This lesson will teach debugging input.
 
 -> Click [HERE](https://0xinfection.github.io/reversing) to read the FREE ebook.
 
@@ -1187,152 +1190,152 @@ In this lesson we will discuss debugging input.
 # Hacking Windows Course
 
 ## Lesson 204: Hacking Windows Course (Chapter 1 - Hello World)
-This chapter covers the basics of designing a very simple Windows Assembly Language message box program in pure Assembly for both x86 and x64 architectures.
+This lesson will teach the basics of designing a very simple Windows Assembly Language message box program in pure Assembly for both x86 and x64 architectures.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Windows/blob/main/Hacking_Windows.pdf) to read the FREE pdf book.
 
 ## Lesson 205: Hacking Windows Course (Chapter 2: Debugging Hello World x86)
-This chapter covers the dynamic reverse engineering analysis, debugging, of the Hello World app in x86 Assembly.
+This lesson will teach the dynamic reverse engineering analysis, debugging, of the Hello World app in x86 Assembly.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Windows/blob/main/Hacking_Windows.pdf) to read the FREE pdf book.
 
 ## Lesson 206: Hacking Windows Course (Chapter 3: Hacking Hello World x86)
-This chapter covers the dynamic reverse engineering analysis, hacking, of the Hello World app in x86 Assembly.
+This lesson will teach the dynamic reverse engineering analysis, hacking, of the Hello World app in x86 Assembly.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Windows/blob/main/Hacking_Windows.pdf) to read the FREE pdf book.
 
 ## Lesson 207: Hacking Windows Course (Chapter 4: Debugging Hello World x64)
-This chapter covers the dynamic reverse engineering analysis, debugging, of the Hello World app in x64 Assembly.
+This lesson will teach the dynamic reverse engineering analysis, debugging, of the Hello World app in x64 Assembly.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Windows/blob/main/Hacking_Windows.pdf) to read the FREE pdf book.
 
 ## Lesson 208: Hacking Windows Course (Chapter 5: Hacking Hello World x64)
-This chapter covers the dynamic reverse engineering analysis, hacking, of the Hello World app in x64 Assembly.
+This lesson will teach the dynamic reverse engineering analysis, hacking, of the Hello World app in x64 Assembly.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Windows/blob/main/Hacking_Windows.pdf) to read the FREE pdf book.
 
 ## Lesson 209: Hacking Windows Course (Chapter 6: Directories)
-This chapter covers reviewing the Windows API CreateDirectoryW and RemoveDirectoryW functions in C.
+This lesson will teach reviewing the Windows API CreateDirectoryW and RemoveDirectoryW functions in C.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Windows/blob/main/Hacking_Windows.pdf) to read the FREE pdf book.
 
 ## Lesson 210: Hacking Windows Course (Chapter 7: Debugging Directories x86)
-This chapter covers dynamic reverse engineering analysis, debugging, the Windows API CreateDirectoryW and RemoveDirectoryW functions in x86 Assembly.
+This lesson will teach dynamic reverse engineering analysis, debugging, the Windows API CreateDirectoryW and RemoveDirectoryW functions in x86 Assembly.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Windows/blob/main/Hacking_Windows.pdf) to read the FREE pdf book.
 
 ## Lesson 211: Hacking Windows Course (Chapter 8: Hacking Directories x86)
-This chapter covers dynamic reverse engineering analysis, hacking, the Windows API CreateDirectoryW and RemoveDirectoryW functions in x86 Assembly.
+This lesson will teach dynamic reverse engineering analysis, hacking, the Windows API CreateDirectoryW and RemoveDirectoryW functions in x86 Assembly.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Windows/blob/main/Hacking_Windows.pdf) to read the FREE pdf book.
 
 ## Lesson 212: Hacking Windows Course (Chapter 9: Debugging Directories x64)
-This chapter covers dynamic reverse engineering analysis, debugging, the Windows API CreateDirectoryW and RemoveDirectoryW functions in x64 Assembly.
+This lesson will teach dynamic reverse engineering analysis, debugging, the Windows API CreateDirectoryW and RemoveDirectoryW functions in x64 Assembly.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Windows/blob/main/Hacking_Windows.pdf) to read the FREE pdf book.
 
 ## Lesson 213: Hacking Windows Course (Chapter 10: Hacking Directories x64)
-This chapter covers dynamic reverse engineering analysis, hacking, the Windows API CreateDirectoryW and RemoveDirectoryW functions in x64 Assembly.
+This lesson will teach dynamic reverse engineering analysis, hacking, the Windows API CreateDirectoryW and RemoveDirectoryW functions in x64 Assembly.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Windows/blob/main/Hacking_Windows.pdf) to read the FREE pdf book.
 
 ## Lesson 214: Hacking Windows Course (Chapter 11: CopyFile)
-This chapter covers reviewing the Windows API CopyFileW function in C.
+This lesson will teach reviewing the Windows API CopyFileW function in C.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Windows/blob/main/Hacking_Windows.pdf) to read the FREE pdf book.
 
 ## Lesson 215: Hacking Windows Course (Chapter 12: Debugging CopyFile x86)
-This chapter covers dynamic reverse engineering analysis, debugging, the Windows API CopyFileW function in x86 Assembly.
+This lesson will teach dynamic reverse engineering analysis, debugging, the Windows API CopyFileW function in x86 Assembly.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Windows/blob/main/Hacking_Windows.pdf) to read the FREE pdf book.
 
 ## Lesson 216: Hacking Windows Course (Chapter 13: Hacking CopyFile x86)
-This chapter covers dynamic reverse engineering analysis, hacking, the Windows API CopyFileW function in x86 Assembly.
+This lesson will teach dynamic reverse engineering analysis, hacking, the Windows API CopyFileW function in x86 Assembly.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Windows/blob/main/Hacking_Windows.pdf) to read the FREE pdf book.
 
 ## Lesson 217: Hacking Windows Course (Chapter 14: Debugging CopyFile x64)
-This chapter covers dynamic reverse engineering analysis, debugging, the Windows API CopyFileW function in x64 Assembly.
+This lesson will teach dynamic reverse engineering analysis, debugging, the Windows API CopyFileW function in x64 Assembly.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Windows/blob/main/Hacking_Windows.pdf) to read the FREE pdf book.
 
 ## Lesson 218: Hacking Windows Course (Chapter 15: Hacking CopyFile x86)
-This chapter covers dynamic reverse engineering analysis, hacking, the Windows API CopyFileW function in x64 Assembly.
+This lesson will teach dynamic reverse engineering analysis, hacking, the Windows API CopyFileW function in x64 Assembly.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Windows/blob/main/Hacking_Windows.pdf) to read the FREE pdf book.
 
 ## Lesson 219: Hacking Windows Course (Chapter 16: MoveFile)
-This chapter covers reviewing the Windows API MoveFileW function in C.
+This lesson will teach reviewing the Windows API MoveFileW function in C.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Windows/blob/main/Hacking_Windows.pdf) to read the FREE pdf book.
 
 ## Lesson 220: Hacking Windows Course (Chapter 17: Debugging MoveFile x86)
-This chapter covers dynamic reverse engineering analysis, debugging, the Windows API MoveFileW function in x86 Assembly.
+This lesson will teach dynamic reverse engineering analysis, debugging, the Windows API MoveFileW function in x86 Assembly.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Windows/blob/main/Hacking_Windows.pdf) to read the FREE pdf book.
 
 ## Lesson 221: Hacking Windows Course (Chapter 18: Hacking MoveFile x86)
-This chapter covers dynamic reverse engineering analysis, hacking, the Windows API MoveFileW function in x86 Assembly.
+This lesson will teach dynamic reverse engineering analysis, hacking, the Windows API MoveFileW function in x86 Assembly.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Windows/blob/main/Hacking_Windows.pdf) to read the FREE pdf book.
 
 ## Lesson 222: Hacking Windows Course (Chapter 19: Debugging MoveFile x64)
-This chapter covers dynamic reverse engineering analysis, debugging, the Windows API MoveFileW function in x64 Assembly.
+This lesson will teach dynamic reverse engineering analysis, debugging, the Windows API MoveFileW function in x64 Assembly.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Windows/blob/main/Hacking_Windows.pdf) to read the FREE pdf book.
 
 ## Lesson 223: Hacking Windows Course (Chapter 20: Hacking MoveFile x64)
-This chapter covers dynamic reverse engineering analysis, hacking, the Windows API MoveFileW function in x64 Assembly.
+This lesson will teach dynamic reverse engineering analysis, hacking, the Windows API MoveFileW function in x64 Assembly.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Windows/blob/main/Hacking_Windows.pdf) to read the FREE pdf book.
 
 ## Lesson 224: Hacking Windows Course (Chapter 21: CreateFile)
-This chapter covers reviewing the Windows API CreateFileW function in C.
+This lesson will teach reviewing the Windows API CreateFileW function in C.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Windows/blob/main/Hacking_Windows.pdf) to read the FREE pdf book.
 
 ## Lesson 225: Hacking Windows Course (Chapter 22: Debugging CreateFile x86)
-This chapter covers dynamic reverse engineering analysis, debugging, the Windows API CreateFileW function in x86 Assembly.
+This lesson will teach dynamic reverse engineering analysis, debugging, the Windows API CreateFileW function in x86 Assembly.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Windows/blob/main/Hacking_Windows.pdf) to read the FREE pdf book.
 
 ## Lesson 226: Hacking Windows Course (Chapter 23: Hacking CreateFile x86)
-This chapter covers dynamic reverse engineering analysis, hacking, the Windows API CreateFileW function in x86 Assembly.
+This lesson will teach dynamic reverse engineering analysis, hacking, the Windows API CreateFileW function in x86 Assembly.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Windows/blob/main/Hacking_Windows.pdf) to read the FREE pdf book.
 
 ## Lesson 227: Hacking Windows Course (Chapter 24: Debugging CreateFile x64)
-This chapter covers dynamic reverse engineering analysis, hacking, the Windows API CreateFileW function in x64 Assembly.
+This lesson will teach dynamic reverse engineering analysis, hacking, the Windows API CreateFileW function in x64 Assembly.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Windows/blob/main/Hacking_Windows.pdf) to read the FREE pdf book.
 
 ## Lesson 228: Hacking Windows Course (Chapter 25: Hacking CreateFile x64)
-This chapter covers dynamic reverse engineering analysis, hacking, the Windows API CreateFileW function in x64 Assembly.
+This lesson will teach dynamic reverse engineering analysis, hacking, the Windows API CreateFileW function in x64 Assembly.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Windows/blob/main/Hacking_Windows.pdf) to read the FREE pdf book.
 
 ## Lesson 229: Hacking Windows Course (Chapter 26: WriteFile)
-This chapter covers reviewing the Windows API WriteFile function in C.
+This lesson will teach reviewing the Windows API WriteFile function in C.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Windows/blob/main/Hacking_Windows.pdf) to read the FREE pdf book.
 
 ## Lesson 230: Hacking Windows Course (Chapter 27: Debugging WriteFile x86)
-This chapter covers dynamic reverse engineering analysis, debugging, the Windows API WriteFile function in x86 Assembly.
+This lesson will teach dynamic reverse engineering analysis, debugging, the Windows API WriteFile function in x86 Assembly.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Windows/blob/main/Hacking_Windows.pdf) to read the FREE pdf book.
 
 ## Lesson 231: Hacking Windows Course (Chapter 28: Hacking WriteFile x86)
-This chapter covers dynamic reverse engineering analysis, hacking, the Windows API WriteFile function in x86 Assembly.
+This lesson will teach dynamic reverse engineering analysis, hacking, the Windows API WriteFile function in x86 Assembly.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Windows/blob/main/Hacking_Windows.pdf) to read the FREE pdf book.
 
 ## Lesson 232: Hacking Windows Course (Chapter 29: Debugging WriteFile x64)
-This chapter covers dynamic reverse engineering analysis, debugging, the Windows API WriteFile function in x64 Assembly.
+This lesson will teach dynamic reverse engineering analysis, debugging, the Windows API WriteFile function in x64 Assembly.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Windows/blob/main/Hacking_Windows.pdf) to read the FREE pdf book.
 
 ## Lesson 233: Hacking Windows Course (Chapter 30: Hacking WriteFile x64)
-This chapter covers dynamic reverse engineering analysis, hacking, the Windows API WriteFile function in x64 Assembly.
+This lesson will teach dynamic reverse engineering analysis, hacking, the Windows API WriteFile function in x64 Assembly.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Windows/blob/main/Hacking_Windows.pdf) to read the FREE pdf book.
 
@@ -1341,62 +1344,62 @@ This chapter covers dynamic reverse engineering analysis, hacking, the Windows A
 # Go Hacking Course
 
 ## Lesson 234: Go Hacking Course (Chapter 1: Hello Distributed System World)
-This chapter covers the basics of setting up a dev environment and basic hello world style Go program for the x64 architecture.
+This lesson will teach the basics of setting up a dev environment and basic hello world style Go program for the x64 architecture.
 
 -> Click [HERE](https://github.com/mytechnotalent/Go-Hacking/blob/main/Go%20Hacking.pdf) to read the FREE pdf book.
 
 ## Lesson 235: Go Hacking Course (Chapter 2: Debugging Hello Distributed System World)
-This chapter covers debugging of the basic hello world style Go program for the x64 architecture.
+This lesson will teach debugging of the basic hello world style Go program for the x64 architecture.
 
 -> Click [HERE](https://github.com/mytechnotalent/Go-Hacking/blob/main/Go%20Hacking.pdf) to read the FREE pdf book.
 
 ## Lesson 236: Go Hacking Course (Chapter 3: Hacking Hello Distributed System World)
-This chapter covers hacking of the basic hello world style Go program for the x64 architecture.
+This lesson will teach hacking of the basic hello world style Go program for the x64 architecture.
 
 -> Click [HERE](https://github.com/mytechnotalent/Go-Hacking/blob/main/Go%20Hacking.pdf) to read the FREE pdf book.
 
 ## Lesson 237: Go Hacking Course (Chapter 4: Primitive Types)
-This chapter covers Golang primitive types for the x64 architecture.
+This lesson will teach Golang primitive types for the x64 architecture.
 
 -> Click [HERE](https://github.com/mytechnotalent/Go-Hacking/blob/main/Go%20Hacking.pdf) to read the FREE pdf book.
 
 ## Lesson 238: Go Hacking Course (Chapter 5: Debugging Primitive Types)
-This chapter covers Golang debugging of the primitive types for the x64 architecture.
+This lesson will teach Golang debugging of the primitive types for the x64 architecture.
 
 -> Click [HERE](https://github.com/mytechnotalent/Go-Hacking/blob/main/Go%20Hacking.pdf) to read the FREE pdf book.
 
 ## Lesson 239: Go Hacking Course (Chapter 6: Hacking Primitive Types)
-This chapter covers Golang hacking of the primitive types for the x64 architecture.
+This lesson will teach Golang hacking of the primitive types for the x64 architecture.
 
 -> Click [HERE](https://github.com/mytechnotalent/Go-Hacking/blob/main/Go%20Hacking.pdf) to read the FREE pdf book.
 
 ## Lesson 240: Go Hacking Course (Chapter 7: Control Flow)
-This chapter covers Golang control flow for the x64 architecture.
+This lesson will teach Golang control flow for the x64 architecture.
 
 -> Click [HERE](https://github.com/mytechnotalent/Go-Hacking/blob/main/Go%20Hacking.pdf) to read the FREE pdf book.
 
 ## Lesson 241: Go Hacking Course (Chapter 8: Debugging Control Flow)
-This chapter covers Golang debugging control flow for the x64 architecture.
+This lesson will teach Golang debugging control flow for the x64 architecture.
 
 -> Click [HERE](https://github.com/mytechnotalent/Go-Hacking/blob/main/Go%20Hacking.pdf) to read the FREE pdf book.
 
 ## Lesson 242: Go Hacking Course (Chapter 9: Hacking Control Flow)
-This chapter covers Golang hacking control flow for the x64 architecture.
+This lesson will teach Golang hacking control flow for the x64 architecture.
 
 -> Click [HERE](https://github.com/mytechnotalent/Go-Hacking/blob/main/Go%20Hacking.pdf) to read the FREE pdf book.
 
 ## Lesson 243: Go Hacking Course (Chapter 10: Advanced Control Flow)
-This chapter covers Golang advanced control flow for the x64 architecture.
+This lesson will teach Golang advanced control flow for the x64 architecture.
 
 -> Click [HERE](https://github.com/mytechnotalent/Go-Hacking/blob/main/Go%20Hacking.pdf) to read the FREE pdf book.
 
 ## Lesson 244: Go Hacking Course (Chapter 11: Debugging Advanced Control Flow)
-This chapter covers Golang debugging advanced control flow for the x64 architecture.
+This lesson will teach Golang debugging advanced control flow for the x64 architecture.
 
 -> Click [HERE](https://github.com/mytechnotalent/Go-Hacking/blob/main/Go%20Hacking.pdf) to read the FREE pdf book.
 
 ## Lesson 245: Go Hacking Course (Chapter 12: Hacking Advanced Control Flow)
-This chapter covers Golang hacking advanced control flow for the x64 architecture.
+This lesson will teach Golang hacking advanced control flow for the x64 architecture.
 
 -> Click [HERE](https://github.com/mytechnotalent/Go-Hacking/blob/main/Go%20Hacking.pdf) to read the FREE pdf book.
 
@@ -1405,77 +1408,77 @@ This chapter covers Golang hacking advanced control flow for the x64 architectur
 # Hacking Rust Course
 
 ## Lesson 246: Hacking Rust Course (Chapter 1: Hello Rust)
-This chapter covers the basics of setting up a dev environment and basic hello world style Rust program for the x64 architecture.
+This lesson will teach the basics of setting up a dev environment and basic hello world style Rust program for the x64 architecture.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Rust/blob/main/Hacking%20Rust.pdf) to read the FREE pdf book.
 
 ## Lesson 247: Hacking Rust Course (Chapter 2: Debugging Hello Rust)
-This chapter covers debugging the basic hello world style Rust program for the x64 architecture.
+This lesson will teach debugging the basic hello world style Rust program for the x64 architecture.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Rust/blob/main/Hacking%20Rust.pdf) to read the FREE pdf book.
 
 ## Lesson 248: Hacking Rust Course (Chapter 3: Hacking Hello Rust)
-This chapter covers hacking the basic hello world style Rust program for the x64 architecture.
+This lesson will teach hacking the basic hello world style Rust program for the x64 architecture.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Rust/blob/main/Hacking%20Rust.pdf) to read the FREE pdf book.
 
 ## Lesson 249: Hacking Rust Course (Chapter 4: Scalar Data Types)
-This chapter covers scalar data types within a Rust program for the x64 architecture.
+This lesson will teach scalar data types within a Rust program for the x64 architecture.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Rust/blob/main/Hacking%20Rust.pdf) to read the FREE pdf book.
 
 ## Lesson 250: Hacking Rust Course (Chapter 5: Debugging Scalar Data Types)
-This chapter covers debugging scalar data types within a Rust program for the x64 architecture.
+This lesson will teach debugging scalar data types within a Rust program for the x64 architecture.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Rust/blob/main/Hacking%20Rust.pdf) to read the FREE pdf book.
 
 ## Lesson 251: Hacking Rust Course (Chapter 6: Hacking Scalar Data Types)
-This chapter covers hacking scalar data types within a Rust program for the x64 architecture.
+This lesson will teach hacking scalar data types within a Rust program for the x64 architecture.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Rust/blob/main/Hacking%20Rust.pdf) to read the FREE pdf book.
 
 ## Lesson 252: Hacking Rust Course (Chapter 7: Compound Data Types)
-This chapter covers compound data types within a Rust program for the x64 architecture.
+This lesson will teach compound data types within a Rust program for the x64 architecture.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Rust/blob/main/Hacking%20Rust.pdf) to read the FREE pdf book.
 
 ## Lesson 253: Hacking Rust Course (Chapter 8: Debugging Compound Data Types)
-This chapter covers debugging compound data types within a Rust program for the x64 architecture.
+This lesson will teach debugging compound data types within a Rust program for the x64 architecture.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Rust/blob/main/Hacking%20Rust.pdf) to read the FREE pdf book.
 
 ## Lesson 254: Hacking Rust Course (Chapter 9: Hacking Compound Data Types)
-This chapter covers hacking compound data types within a Rust program for the x64 architecture.
+This lesson will teach hacking compound data types within a Rust program for the x64 architecture.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Rust/blob/main/Hacking%20Rust.pdf) to read the FREE pdf book.
 
 ## Lesson 255: Hacking Rust Course (Chapter 10: Functions)
-This chapter covers functions within a Rust program for the x64 architecture.
+This lesson will teach functions within a Rust program for the x64 architecture.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Rust/blob/main/Hacking%20Rust.pdf) to read the FREE pdf book.
 
 ## Lesson 256: Hacking Rust Course (Chapter 11: Debugging Functions)
-This chapter covers debugging functions within a Rust program for the x64 architecture.
+This lesson will teach debugging functions within a Rust program for the x64 architecture.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Rust/blob/main/Hacking%20Rust.pdf) to read the FREE pdf book.
 
 ## Lesson 257: Hacking Rust Course (Chapter 12: Hacking Functions)
-This chapter covers hacking functions within a Rust program for the x64 architecture.
+This lesson will teach hacking functions within a Rust program for the x64 architecture.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Rust/blob/main/Hacking%20Rust.pdf) to read the FREE pdf book.
 
 ## Lesson 258: Hacking Rust Course (Chapter 13: Control Flow)
-This chapter covers control flow within a Rust program for the x64 architecture.
+This lesson will teach control flow within a Rust program for the x64 architecture.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Rust/blob/main/Hacking%20Rust.pdf) to read the FREE pdf book.
 
 ## Lesson 259: Hacking Rust Course (Chapter 14: Debugging Control Flow)
-This chapter covers debugging control flow within a Rust program for the x64 architecture.
+This lesson will teach debugging control flow within a Rust program for the x64 architecture.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Rust/blob/main/Hacking%20Rust.pdf) to read the FREE pdf book.
 
 ## Lesson 260: Hacking Rust Course (Chapter 15: Hacking Control Flow)
-This chapter covers hacking control flow within a Rust program for the x64 architecture.
+This lesson will teach hacking control flow within a Rust program for the x64 architecture.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Rust/blob/main/Hacking%20Rust.pdf) to read the FREE pdf book.
 
@@ -1484,32 +1487,32 @@ This chapter covers hacking control flow within a Rust program for the x64 archi
 # Hacking Embedded Rust Course
 
 ## Lesson 261: Hacking Embedded Rust Course (Chapter 1: Wiring)
-This chapter covers the basics of setting up wiring for an embedded Rust Pico.
+This lesson will teach the basics of setting up wiring for an embedded Rust Pico.
 
 -> Click [HERE](https://github.com/mytechnotalent/rust_embassy_pico_project/blob/main/Hacking_Embedded_Rust.pdf) to read the FREE pdf book.
 
 ## Lesson 262: Hacking Embedded Rust Course (Chapter 2: Features)
-This chapter covers the features of Reverse Engineering Rust Pico.
+This lesson will teach the features of Reverse Engineering Rust Pico.
 
 -> Click [HERE](https://github.com/mytechnotalent/rust_embassy_pico_project/blob/main/Hacking_Embedded_Rust.pdf) to read the FREE pdf book.
 
 ## Lesson 263: Hacking Embedded Rust Course (Chapter 3: Project Structure)
-This chapter covers the project structure of Reverse Engineering Rust Pico.
+This lesson will teach the project structure of Reverse Engineering Rust Pico.
 
 -> Click [HERE](https://github.com/mytechnotalent/rust_embassy_pico_project/blob/main/Hacking_Embedded_Rust.pdf) to read the FREE pdf book.
 
 ## Lesson 264: Hacking Embedded Rust Course (Chapter 4: How It Works (Step-By-Step))
-This chapter covers the project step-by-step of Reverse Engineering Rust Pico.
+This lesson will teach the project step-by-step of Reverse Engineering Rust Pico.
 
 -> Click [HERE](https://github.com/mytechnotalent/rust_embassy_pico_project/blob/main/Hacking_Embedded_Rust.pdf) to read the FREE pdf book.
 
 ## Lesson 265: Hacking Embedded Rust Course (Chapter 5: Embassy Executor Enqueue/Dequeue In Detail
-This chapter covers the project step-by-step enqueue/dequeue of Reverse Engineering Rust Pico.
+This lesson will teach the project step-by-step enqueue/dequeue of Reverse Engineering Rust Pico.
 
 -> Click [HERE](https://github.com/mytechnotalent/rust_embassy_pico_project/blob/main/Hacking_Embedded_Rust.pdf) to read the FREE pdf book.
 
 ## Lesson 266: Hacking Embedded Rust Course (Chapter 6: Building and Flashing)
-This chapter covers the project step-by-step of building and flashing Reverse Engineering Rust Pico.
+This lesson will teach the project step-by-step of building and flashing Reverse Engineering Rust Pico.
 
 -> Click [HERE](https://github.com/mytechnotalent/rust_embassy_pico_project/blob/main/Hacking_Embedded_Rust.pdf) to read the FREE pdf book.
 
@@ -1518,27 +1521,27 @@ This chapter covers the project step-by-step of building and flashing Reverse En
 # Hacking Embedded Rust Course w/ microbit
 
 ## Lesson 267: Hacking Embedded Rust Course w/ microbit (Chapter 1: Foundation Analysis and Binary Structure)
-This chapter covers the foundation analysis and binary structure for an embedded Rust microbit.
+This lesson will teach the foundation analysis and binary structure for an embedded Rust microbit.
 
 -> Click [HERE](https://github.com/mytechnotalent/rust_embassy_microbit_project/blob/main/Hacking_Embedded_Rust_w_microbit.pdf) to read the FREE pdf book.
 
 ## Lesson 268: Hacking Embedded Rust Course w/ microbit (Chapter 2: Embassy Async Runtime Deep Dive)
-This chapter covers the Embassy async runtime for an embedded Rust microbit.
+This lesson will teach the Embassy async runtime for an embedded Rust microbit.
 
 -> Click [HERE](https://github.com/mytechnotalent/rust_embassy_microbit_project/blob/main/Hacking_Embedded_Rust_w_microbit.pdf) to read the FREE pdf book.
 
 ## Lesson 269: Hacking Embedded Rust Course w/ microbit (Chapter 3: Interrupt Handlers and Hardware Abstraction)
-This chapter covers the interrupt handlers and hardware abstraction for an embedded Rust microbit.
+This lesson will teach the interrupt handlers and hardware abstraction for an embedded Rust microbit.
 
 -> Click [HERE](https://github.com/mytechnotalent/rust_embassy_microbit_project/blob/main/Hacking_Embedded_Rust_w_microbit.pdf) to read the FREE pdf book.
 
 ## Lesson 270: Hacking Embedded Rust Course w/ microbit (Chapter 4: Advanced System Components)
-This chapter covers the advanced system components for an embedded Rust microbit.
+This lesson will teach the advanced system components for an embedded Rust microbit.
 
 -> Click [HERE](https://github.com/mytechnotalent/rust_embassy_microbit_project/blob/main/Hacking_Embedded_Rust_w_microbit.pdf) to read the FREE pdf book.
 
 ## Lesson 271: Hacking Embedded Rust Course w/ microbit (Chapter 5: Exploitation and Security Assessment)
-This chapter covers the exploitation and security assessment for an embedded Rust microbit.
+This lesson will teach the exploitation and security assessment for an embedded Rust microbit.
 
 -> Click [HERE](https://github.com/mytechnotalent/rust_embassy_microbit_project/blob/main/Hacking_Embedded_Rust_w_microbit.pdf) to read the FREE pdf book.
 
@@ -1547,57 +1550,57 @@ This chapter covers the exploitation and security assessment for an embedded Rus
 # Embedded Assembler Course
 
 ## Lesson 272: Embedded Assembler Course (Chapter 1: Toolchain)
-This chapter covers the basics of setting up a dev environment and basic template firmware for the STM32F401CCU6 MCU.
+This lesson will teach the basics of setting up a dev environment and basic template firmware for the STM32F401CCU6 MCU.
 
 -> Click [HERE](https://github.com/mytechnotalent/Embedded-Assembler/blob/main/Embedded-Assembler.pdf) to read the FREE pdf book.
 
 ## Lesson 273: Embedded Assembler Course (Chapter 2: Architecture Basics)
-This chapter covers the basics of the STM32F401CCU6 architecture.
+This lesson will teach the basics of the STM32F401CCU6 architecture.
 
 -> Click [HERE](https://github.com/mytechnotalent/Embedded-Assembler/blob/main/Embedded-Assembler.pdf) to read the FREE pdf book.
 
 ## Lesson 274: Embedded Assembler Course (Chapter 3: Vector Table)
-This chapter covers the concept and development of the vector table within the STM32F401CCU6 architecture.
+This lesson will teach the concept and development of the vector table within the STM32F401CCU6 architecture.
 
 -> Click [HERE](https://github.com/mytechnotalent/Embedded-Assembler/blob/main/Embedded-Assembler.pdf) to read the FREE pdf book.
 
 ## Lesson 275: Embedded Assembler Course (Chapter 4: Linker Script)
-This chapter covers the linker script concept and development within the STM32F401CCU6 architecture.
+This lesson will teach the linker script concept and development within the STM32F401CCU6 architecture.
 
 -> Click [HERE](https://github.com/mytechnotalent/Embedded-Assembler/blob/main/Embedded-Assembler.pdf) to read the FREE pdf book.
 
 ## Lesson 276: Embedded Assembler Course (Chapter 5: ELF File Analysis)
-This chapter covers ELF file analysis and tools within the STM32F401CCU6 architecture.
+This lesson will teach ELF file analysis and tools within the STM32F401CCU6 architecture.
 
 -> Click [HERE](https://github.com/mytechnotalent/Embedded-Assembler/blob/main/Embedded-Assembler.pdf) to read the FREE pdf book.
 
 ## Lesson 277: Embedded Assembler Course (Chapter 6: ARM Cortex-M Registers)
-This chapter covers the ARM Cortex-M registers within the STM32F401CCU6 architecture.
+This lesson will teach the ARM Cortex-M registers within the STM32F401CCU6 architecture.
 
 -> Click [HERE](https://github.com/mytechnotalent/Embedded-Assembler/blob/main/Embedded-Assembler.pdf) to read the FREE pdf book.
 
 ## Lesson 278: Embedded Assembler Course (Chapter 7: ARM Thumb2 Instruction Set)
-This chapter covers the ARM Thumb2 instruction set within the STM32F401CCU6 architecture.
+This lesson will teach the ARM Thumb2 instruction set within the STM32F401CCU6 architecture.
 
 -> Click [HERE](https://github.com/mytechnotalent/Embedded-Assembler/blob/main/Embedded-Assembler.pdf) to read the FREE pdf book.
 
 ## Lesson 279: Embedded Assembler Course (Chapter 8: Load & Store Instructions)
-This chapter covers the basic load & store instructions in addition to real-time hacking within the STM32F401CCU6 architecture.
+This lesson will teach the basic load & store instructions in addition to real-time hacking within the STM32F401CCU6 architecture.
 
 -> Click [HERE](https://github.com/mytechnotalent/Embedded-Assembler/blob/main/Embedded-Assembler.pdf) to read the FREE pdf book.
 
 ## Lesson 280: Embedded Assembler Course (Chapter 9: Constants & Literal Values)
-This chapter covers the basic constants & literal value examples within the STM32F401CCU6 architecture.
+This lesson will teach the basic constants & literal value examples within the STM32F401CCU6 architecture.
 
 -> Click [HERE](https://github.com/mytechnotalent/Embedded-Assembler/blob/main/Embedded-Assembler.pdf) to read the FREE pdf book.
 
 ## Lesson 281: Embedded Assembler Course (Chapter 10: Conditional Execution)
-This chapter covers the basic conditional execution within the STM32F401CCU6 architecture.
+This lesson will teach the basic conditional execution within the STM32F401CCU6 architecture.
 
 -> Click [HERE](https://github.com/mytechnotalent/Embedded-Assembler/blob/main/Embedded-Assembler.pdf) to read the FREE pdf book.
 
 ## Lesson 282: Embedded Assembler Course (Chapter 11: Functions, Interrupts, UART & STUXNET Simulation!)
-This chapter covers functions, interrupts, UART and a simple STUXNET simulation within the STM32F401CCU6 architecture.
+This lesson will teach functions, interrupts, UART and a simple STUXNET simulation within the STM32F401CCU6 architecture.
 
 -> Click [HERE](https://github.com/mytechnotalent/Embedded-Assembler/blob/main/Embedded-Assembler.pdf) to read the FREE pdf book.
 
@@ -1606,202 +1609,202 @@ This chapter covers functions, interrupts, UART and a simple STUXNET simulation 
 # Embedded Hacking Course
 
 ## Lesson 283: Embedded Hacking Course (Chapter 1: hello, world)
-This chapter covers the basics of setting up a dev environment and basic template firmware for the Pico 2 MCU in addition to printing hello, world.
+This lesson will teach the basics of setting up a dev environment and basic template firmware for the Pico 2 MCU in addition to printing hello, world.
 
 -> Click [HERE](https://github.com/mytechnotalent/Embedded-Hacking/blob/main/textbook/Embedded-Hacking.pdf) to read the FREE pdf book.
 
 ## Lesson 284: Embedded Hacking Course (Chapter 2: Debugging hello, world)
-This chapter covers the debugging of our firmware for the Pico 2 MCU hello, world program.
+This lesson will teach the debugging of our firmware for the Pico 2 MCU hello, world program.
 
 -> Click [HERE](https://github.com/mytechnotalent/Embedded-Hacking/blob/main/textbook/Embedded-Hacking.pdf) to read the FREE pdf book.
 
 ## Lesson 285: Embedded Hacking Course (Chapter 3: Hacking hello, world)
-This chapter covers the hacking of our firmware for the Pico 2 MCU hello, world program.
+This lesson will teach the hacking of our firmware for the Pico 2 MCU hello, world program.
 
 -> Click [HERE](https://github.com/mytechnotalent/Embedded-Hacking/blob/main/textbook/Embedded-Hacking.pdf) to read the FREE pdf book.
 
 ## Lesson 286: Embedded Hacking Course (Chapter 4: Embedded System Analysis)
-This chapter covers a comprehensive embedded system analysis reviewing parts of the RP2350 datasheet and helpful firmware analysis tools.
+This lesson will teach a comprehensive embedded system analysis reviewing parts of the RP2350 datasheet and helpful firmware analysis tools.
 
 -> Click [HERE](https://github.com/mytechnotalent/Embedded-Hacking/blob/main/textbook/Embedded-Hacking.pdf) to read the FREE pdf book.
 
 ## Lesson 287: Embedded Hacking Course (Chapter 5: Intro To Variables)
-This chapter covers an introduction to variables as it relates to embedded development on the Pico 2.
+This lesson will teach an introduction to variables as it relates to embedded development on the Pico 2.
 
 -> Click [HERE](https://github.com/mytechnotalent/Embedded-Hacking/blob/main/textbook/Embedded-Hacking.pdf) to read the FREE pdf book.
 
 ## Lesson 288: Embedded Hacking Course (Chapter 6: Debugging Intro To Variables)
-This chapter covers debugging an introduction to variables as it relates to embedded development on the Pico 2.
+This lesson will teach debugging an introduction to variables as it relates to embedded development on the Pico 2.
 
 -> Click [HERE](https://github.com/mytechnotalent/Embedded-Hacking/blob/main/textbook/Embedded-Hacking.pdf) to read the FREE pdf book.
 
 ## Lesson 289: Embedded Hacking Course (Chapter 7: Hacking Intro To Variables)
-This chapter covers hacking an introduction to variables as it relates to embedded development on the Pico 2.
+This lesson will teach hacking an introduction to variables as it relates to embedded development on the Pico 2.
 
 -> Click [HERE](https://github.com/mytechnotalent/Embedded-Hacking/blob/main/textbook/Embedded-Hacking.pdf) to read the FREE pdf book.
 
 ## Lesson 290: Embedded Hacking Course (Chapter 8: Uninitialized Variables)
-This chapter covers uninitialized variables as well as an intro to GPIO outputs as we blink an LED as it relates to embedded development on the Pico 2.
+This lesson will teach uninitialized variables as well as an intro to GPIO outputs as we blink an LED as it relates to embedded development on the Pico 2.
 
 -> Click [HERE](https://github.com/mytechnotalent/Embedded-Hacking/blob/main/textbook/Embedded-Hacking.pdf) to read the FREE pdf book.
 
 ## Lesson 291: Embedded Hacking Course (Chapter 9: Debugging Uninitialized Variables)
-This chapter covers debugging uninitialized variables as well as an intro to GPIO outputs as we blink an LED as it relates to embedded development on the Pico 2.
+This lesson will teach debugging uninitialized variables as well as an intro to GPIO outputs as we blink an LED as it relates to embedded development on the Pico 2.
 
 -> Click [HERE](https://github.com/mytechnotalent/Embedded-Hacking/blob/main/textbook/Embedded-Hacking.pdf) to read the FREE pdf book.
 
 ## Lesson 292: Embedded Hacking Course (Chapter 10: Hacking Uninitialized Variables)
-This chapter covers hacking uninitialized variables as well as an intro to GPIO outputs as we blink an LED as it relates to embedded development on the Pico 2.
+This lesson will teach hacking uninitialized variables as well as an intro to GPIO outputs as we blink an LED as it relates to embedded development on the Pico 2.
 
 -> Click [HERE](https://github.com/mytechnotalent/Embedded-Hacking/blob/main/textbook/Embedded-Hacking.pdf) to read the FREE pdf book.
 
 ## Lesson 293: Embedded Hacking Course (Chapter 11: Integer Data Type)
-This chapter covers the integer data type in addition to a deeper assembler dive into GPIO outputs as it relates to embedded development on the Pico 2.
+This lesson will teach the integer data type in addition to a deeper assembler dive into GPIO outputs as it relates to embedded development on the Pico 2.
 
 -> Click [HERE](https://github.com/mytechnotalent/Embedded-Hacking/blob/main/textbook/Embedded-Hacking.pdf) to read the FREE pdf book.
 
 ## Lesson 294: Embedded Hacking Course (Chapter 12: Debugging Integer Data Type)
-This chapter covers debugging the integer data type in addition to a deeper assembler dive into GPIO outputs as it relates to embedded development on the Pico 2.
+This lesson will teach debugging the integer data type in addition to a deeper assembler dive into GPIO outputs as it relates to embedded development on the Pico 2.
 
 -> Click [HERE](https://github.com/mytechnotalent/Embedded-Hacking/blob/main/textbook/Embedded-Hacking.pdf) to read the FREE pdf book.
 
 ## Lesson 295: Embedded Hacking Course (Chapter 13: Hacking Integer Data Type)
-This chapter covers hacking the integer data type in addition to a deeper assembler dive into GPIO outputs as it relates to embedded development on the Pico 2.
+This lesson will teach hacking the integer data type in addition to a deeper assembler dive into GPIO outputs as it relates to embedded development on the Pico 2.
 
 -> Click [HERE](https://github.com/mytechnotalent/Embedded-Hacking/blob/main/textbook/Embedded-Hacking.pdf) to read the FREE pdf book.
 
 ## Lesson 296: Embedded Hacking Course (Chapter 14: Floating-Point Data Type)
-This chapter covers the floating-point data type as it relates to embedded development on the Pico 2.
+This lesson will teach the floating-point data type as it relates to embedded development on the Pico 2.
 
 -> Click [HERE](https://github.com/mytechnotalent/Embedded-Hacking/blob/main/textbook/Embedded-Hacking.pdf) to read the FREE pdf book.
 
 ## Lesson 297: Embedded Hacking Course (Chapter 15: Debugging Floating-Point Data Type)
-This chapter covers debugging the floating-point data type as it relates to embedded development on the Pico 2.
+This lesson will teach debugging the floating-point data type as it relates to embedded development on the Pico 2.
 
 -> Click [HERE](https://github.com/mytechnotalent/Embedded-Hacking/blob/main/textbook/Embedded-Hacking.pdf) to read the FREE pdf book.
 
 ## Lesson 298: Embedded Hacking Course (Chapter 16: Hacking Floating-Point Data Type)
-This chapter covers hacking the floating-point data type as it relates to embedded development on the Pico 2.
+This lesson will teach hacking the floating-point data type as it relates to embedded development on the Pico 2.
 
 -> Click [HERE](https://github.com/mytechnotalent/Embedded-Hacking/blob/main/textbook/Embedded-Hacking.pdf) to read the FREE pdf book.
 
 ## Lesson 299: Embedded Hacking Course (Chapter 17: Double Floating-Point Data Type)
-This chapter covers the double floating-point data type as it relates to embedded development on the Pico 2.
+This lesson will teach the double floating-point data type as it relates to embedded development on the Pico 2.
 
 -> Click [HERE](https://github.com/mytechnotalent/Embedded-Hacking/blob/main/textbook/Embedded-Hacking.pdf) to read the FREE pdf book.
 
 ## Lesson 300: Embedded Hacking Course (Chapter 18: Debugging Double Floating-Point Data Type)
-This chapter covers debugging the double floating-point data type as it relates to embedded development on the Pico 2.
+This lesson will teach debugging the double floating-point data type as it relates to embedded development on the Pico 2.
 
 -> Click [HERE](https://github.com/mytechnotalent/Embedded-Hacking/blob/main/textbook/Embedded-Hacking.pdf) to read the FREE pdf book.
 
 ## Lesson 301: Embedded Hacking Course (Chapter 19: Hacking Double Floating-Point Data Type)
-This chapter covers hacking the double floating-point data type as it relates to embedded development on the Pico 2.
+This lesson will teach hacking the double floating-point data type as it relates to embedded development on the Pico 2.
 
 -> Click [HERE](https://github.com/mytechnotalent/Embedded-Hacking/blob/main/textbook/Embedded-Hacking.pdf) to read the FREE pdf book.
 
 ## Lesson 302: Embedded Hacking Course (Chapter 20: Static Variables)
-This chapter covers static variables as well as an intro to GPIO inputs as we work with push buttons as it relates to embedded development on the Pico 2.
+This lesson will teach static variables as well as an intro to GPIO inputs as we work with push buttons as it relates to embedded development on the Pico 2.
 
 -> Click [HERE](https://github.com/mytechnotalent/Embedded-Hacking/blob/main/textbook/Embedded-Hacking.pdf) to read the FREE pdf book.
 
 ## Lesson 303: Embedded Hacking Course (Chapter 21: Debugging Static Variables)
-This chapter covers debugging static variables as well as an intro to GPIO inputs as we work with push buttons as it relates to embedded development on the Pico 2.
+This lesson will teach debugging static variables as well as an intro to GPIO inputs as we work with push buttons as it relates to embedded development on the Pico 2.
 
 -> Click [HERE](https://github.com/mytechnotalent/Embedded-Hacking/blob/main/textbook/Embedded-Hacking.pdf) to read the FREE pdf book.
 
 ## Lesson 304: Embedded Hacking Course (Chapter 22: Hacking Static Variables)
-This chapter covers hacking static variables as well as an intro to GPIO inputs as we work with push buttons as it relates to embedded development on the Pico 2.
+This lesson will teach hacking static variables as well as an intro to GPIO inputs as we work with push buttons as it relates to embedded development on the Pico 2.
 
 -> Click [HERE](https://github.com/mytechnotalent/Embedded-Hacking/blob/main/textbook/Embedded-Hacking.pdf) to read the FREE pdf book.
 
 ## Lesson 305: Embedded Hacking Course (Chapter 23: Constants)
-This chapter covers constants as well as an intro to I2C as we work a 1602 LCD as it relates to embedded development on the Pico 2.
+This lesson will teach constants as well as an intro to I2C as we work a 1602 LCD as it relates to embedded development on the Pico 2.
 
 -> Click [HERE](https://github.com/mytechnotalent/Embedded-Hacking/blob/main/textbook/Embedded-Hacking.pdf) to read the FREE pdf book.
 
 ## Lesson 306: Embedded Hacking Course (Chapter 24: Debugging Constants)
-This chapter covers debugging constants as well as an intro to I2C as we work a 1602 LCD as it relates to embedded development on the Pico 2.
+This lesson will teach debugging constants as well as an intro to I2C as we work a 1602 LCD as it relates to embedded development on the Pico 2.
 
 -> Click [HERE](https://github.com/mytechnotalent/Embedded-Hacking/blob/main/textbook/Embedded-Hacking.pdf) to read the FREE pdf book.
 
 ## Lesson 307: Embedded Hacking Course (Chapter 25: Hacking Constants)
-This chapter covers hacking constants as well as an intro to I2C as we work a 1602 LCD as it relates to embedded development on the Pico 2.
+This lesson will teach hacking constants as well as an intro to I2C as we work a 1602 LCD as it relates to embedded development on the Pico 2.
 
 -> Click [HERE](https://github.com/mytechnotalent/Embedded-Hacking/blob/main/textbook/Embedded-Hacking.pdf) to read the FREE pdf book.
 
 ## Lesson 308: Embedded Hacking Course (Chapter 26: Operators)
-This chapter covers operators as well as an intro to single-wire protocol as we work a DHT11 temperature and humidity sensor as it relates to embedded development on the Pico 2.
+This lesson will teach operators as well as an intro to single-wire protocol as we work a DHT11 temperature and humidity sensor as it relates to embedded development on the Pico 2.
 
 -> Click [HERE](https://github.com/mytechnotalent/Embedded-Hacking/blob/main/textbook/Embedded-Hacking.pdf) to read the FREE pdf book.
 
 ## Lesson 309: Embedded Hacking Course (Chapter 27: Debugging Operators)
-This chapter covers debugging operators as well as an intro to single-wire protocol as we work a DHT11 temperature and humidity sensor as it relates to embedded development on the Pico 2.
+This lesson will teach debugging operators as well as an intro to single-wire protocol as we work a DHT11 temperature and humidity sensor as it relates to embedded development on the Pico 2.
 
 -> Click [HERE](https://github.com/mytechnotalent/Embedded-Hacking/blob/main/textbook/Embedded-Hacking.pdf) to read the FREE pdf book.
 
 ## Lesson 310: Embedded Hacking Course (Chapter 28: Hacking Operators)
-This chapter covers hacking operators as well as an intro to single-wire protocol as we work a DHT11 temperature and humidity sensor as it relates to embedded development on the Pico 2.
+This lesson will teach hacking operators as well as an intro to single-wire protocol as we work a DHT11 temperature and humidity sensor as it relates to embedded development on the Pico 2.
 
 -> Click [HERE](https://github.com/mytechnotalent/Embedded-Hacking/blob/main/textbook/Embedded-Hacking.pdf) to read the FREE pdf book.
 
 ## Lesson 311: Embedded Hacking Course (Chapter 29: Static Conditionals)
-This chapter covers static conditionals as well as an intro to PWM as we work a SG90 servo motor as it relates to embedded development on the Pico 2.
+This lesson will teach static conditionals as well as an intro to PWM as we work a SG90 servo motor as it relates to embedded development on the Pico 2.
 
 -> Click [HERE](https://github.com/mytechnotalent/Embedded-Hacking/blob/main/textbook/Embedded-Hacking.pdf) to read the FREE pdf book.
 
 ## Lesson 312: Embedded Hacking Course (Chapter 30: Debugging Static Conditionals)
-This chapter covers debugging static conditionals as well as an intro to PWM as we work a SG90 servo motor as it relates to embedded development on the Pico 2.
+This lesson will teach debugging static conditionals as well as an intro to PWM as we work a SG90 servo motor as it relates to embedded development on the Pico 2.
 
 -> Click [HERE](https://github.com/mytechnotalent/Embedded-Hacking/blob/main/textbook/Embedded-Hacking.pdf) to read the FREE pdf book.
 
 ## Lesson 313: Embedded Hacking Course (Chapter 31: Hacking Static Conditionals)
-This chapter covers hacking static conditionals as well as an intro to PWM as we work a SG90 servo motor as it relates to embedded development on the Pico 2.
+This lesson will teach hacking static conditionals as well as an intro to PWM as we work a SG90 servo motor as it relates to embedded development on the Pico 2.
 
 -> Click [HERE](https://github.com/mytechnotalent/Embedded-Hacking/blob/main/textbook/Embedded-Hacking.pdf) to read the FREE pdf book.
 
 ## Lesson 314: Embedded Hacking Course (Chapter 32: Dynamic Conditionals)
-This chapter covers dynamic conditionals as well as additional PWM examples as we work a SG90 servo motor as it relates to embedded development on the Pico 2.
+This lesson will teach dynamic conditionals as well as additional PWM examples as we work a SG90 servo motor as it relates to embedded development on the Pico 2.
 
 -> Click [HERE](https://github.com/mytechnotalent/Embedded-Hacking/blob/main/textbook/Embedded-Hacking.pdf) to read the FREE pdf book.
 
 ## Lesson 315: Embedded Hacking Course (Chapter 33: Debugging Dynamic Conditionals)
-This chapter covers debugging dynamic conditionals as well as additional PWM examples as we work a SG90 servo motor as it relates to embedded development on the Pico 2.
+This lesson will teach debugging dynamic conditionals as well as additional PWM examples as we work a SG90 servo motor as it relates to embedded development on the Pico 2.
 
 -> Click [HERE](https://github.com/mytechnotalent/Embedded-Hacking/blob/main/textbook/Embedded-Hacking.pdf) to read the FREE pdf book.
 
 ## Lesson 316: Embedded Hacking Course (Chapter 34: Hacking Dynamic Conditionals)
-This chapter covers hacking dynamic conditionals as well as additional PWM examples as we work a SG90 servo motor as it relates to embedded development on the Pico 2.
+This lesson will teach hacking dynamic conditionals as well as additional PWM examples as we work a SG90 servo motor as it relates to embedded development on the Pico 2.
 
 -> Click [HERE](https://github.com/mytechnotalent/Embedded-Hacking/blob/main/textbook/Embedded-Hacking.pdf) to read the FREE pdf book.
 
 ## Lesson 317: Embedded Hacking Course (Chapter 35: Structures)
-This chapter covers structures as well as an intro to infrared basics as we work a infrared receiver and infrared remote controller as it relates to embedded development on the Pico 2.
+This lesson will teach structures as well as an intro to infrared basics as we work a infrared receiver and infrared remote controller as it relates to embedded development on the Pico 2.
 
 -> Click [HERE](https://github.com/mytechnotalent/Embedded-Hacking/blob/main/textbook/Embedded-Hacking.pdf) to read the FREE pdf book.
 
 ## Lesson 318: Embedded Hacking Course (Chapter 36: Debugging Structures)
-This chapter covers debugging structures as well as an intro to infrared basics as we work a infrared receiver and infrared remote controller as it relates to embedded development on the Pico 2.
+This lesson will teach debugging structures as well as an intro to infrared basics as we work a infrared receiver and infrared remote controller as it relates to embedded development on the Pico 2.
 
 -> Click [HERE](https://github.com/mytechnotalent/Embedded-Hacking/blob/main/textbook/Embedded-Hacking.pdf) to read the FREE pdf book.
 
 ## Lesson 319: Embedded Hacking Course (Chapter 37: Hacking Structures)
-This chapter covers hacking structures as well as an intro to infrared basics as we work a infrared receiver and infrared remote controller as it relates to embedded development on the Pico 2.
+This lesson will teach hacking structures as well as an intro to infrared basics as we work a infrared receiver and infrared remote controller as it relates to embedded development on the Pico 2.
 
 -> Click [HERE](https://github.com/mytechnotalent/Embedded-Hacking/blob/main/textbook/Embedded-Hacking.pdf) to read the FREE pdf book.
 
 ## Lesson 320: Embedded Hacking Course (Chapter 38: Functions, w/ Param, w/ Return)
-This chapter covers functions, w/ params and w/ a return value as well as additional infrared examples as we work a infrared receiver and infrared remote controller it relates to embedded development on the Pico 2.
+This lesson will teach functions, w/ params and w/ a return value as well as additional infrared examples as we work a infrared receiver and infrared remote controller it relates to embedded development on the Pico 2.
 
 -> Click [HERE](https://github.com/mytechnotalent/Embedded-Hacking/blob/main/textbook/Embedded-Hacking.pdf) to read the FREE pdf book.
 
 ## Lesson 321: Embedded Hacking Course (Chapter 39: Debugging Functions, w/ Param, w/ Return)
-This chapter covers debugging functions, w/ params and w/ a return value as well as additional infrared examples as we work a infrared receiver and infrared remote controller as it relates to embedded development on the Pico 2.
+This lesson will teach debugging functions, w/ params and w/ a return value as well as additional infrared examples as we work a infrared receiver and infrared remote controller as it relates to embedded development on the Pico 2.
 
 -> Click [HERE](https://github.com/mytechnotalent/Embedded-Hacking/blob/main/textbook/Embedded-Hacking.pdf) to read the FREE pdf book.
 
 ## Lesson 322: Embedded Hacking Course (Chapter 40: Hacking Functions, w/ Param, w/ Return)
-This chapter covers hacking functions, w/ params and w/ a return value as it relates to embedded development on the Pico 2.
+This lesson will teach hacking functions, w/ params and w/ a return value as it relates to embedded development on the Pico 2.
 
 -> Click [HERE](https://github.com/mytechnotalent/Embedded-Hacking/blob/main/textbook/Embedded-Hacking.pdf) to read the FREE pdf book.
 
@@ -1810,52 +1813,52 @@ This chapter covers hacking functions, w/ params and w/ a return value as it rel
 # Hacking Bits Course
 
 ## Lesson 323: Hacking Bits Course (Chapter 1: Ohm's Law - The Foundation of Electronics)
-This chapter covers the basics Ohm's Law and basic electronics.
+This lesson will teach the basics Ohm's Law and basic electronics.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Bits/blob/main/hacking-bits.pdf) to read the FREE pdf book.
 
 ## Lesson 324: Hacking Bits Course (Chapter 2: The Binary Number System)
-This chapter covers the basics of the binary number system.
+This lesson will teach the basics of the binary number system.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Bits/blob/main/hacking-bits.pdf) to read the FREE pdf book.
 
 ## Lesson 325: Hacking Bits Course (Chapter 3: The Hexadecimal Number System)
-This chapter covers the basics of the hexadecimal number system.
+This lesson will teach the basics of the hexadecimal number system.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Bits/blob/main/hacking-bits.pdf) to read the FREE pdf book.
 
 ## Lesson 326: Hacking Bits Course (Chapter 4: The ATmega328P Architecture)
-This chapter covers the basics of the ATmega328P Architecture.
+This lesson will teach the basics of the ATmega328P Architecture.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Bits/blob/main/hacking-bits.pdf) to read the FREE pdf book.
 
 ## Lesson 327: Hacking Bits Course (Chapter 5: Tools)
-This chapter covers the basics of setting up a toolchain and development environment.
+This lesson will teach the basics of setting up a toolchain and development environment.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Bits/blob/main/hacking-bits.pdf) to read the FREE pdf book.
 
 ## Lesson 328: Hacking Bits Course (Chapter 6: ATmega328P Datasheet)
-This chapter covers the basics of the ATmega328P datasheet.
+This lesson will teach the basics of the ATmega328P datasheet.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Bits/blob/main/hacking-bits.pdf) to read the FREE pdf book.
 
 ## Lesson 329: Hacking Bits Course (Chapter 7: Blink Driver in C)
-This chapter covers the development and reverse engineering of a blink driver in AVR C.
+This lesson will teach the development and reverse engineering of a blink driver in AVR C.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Bits/blob/main/hacking-bits.pdf) to read the FREE pdf book.
 
 ## Lesson 330: Hacking Bits Course (Chapter 8: Blink Driver in Assembler)
-This chapter covers the development of a blink driver in AVR Assembler.
+This lesson will teach the development of a blink driver in AVR Assembler.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Bits/blob/main/hacking-bits.pdf) to read the FREE pdf book.
 
 ## Lesson 331: Hacking Bits Course (Chapter 9: IO Driver in C)
-This chapter covers the development and reverse engineering of an IO driver in C.
+This lesson will teach the development and reverse engineering of an IO driver in C.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Bits/blob/main/hacking-bits.pdf) to read the FREE pdf book.
 
 ## Lesson 332: Hacking Bits Course (Chapter 10: STUXNET)
-This chapter covers the development and reverse engineering of an servo motor in C including a mock STUXNET hack.
+This lesson will teach the development and reverse engineering of an servo motor in C including a mock STUXNET hack.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Bits/blob/main/hacking-bits.pdf) to read the FREE pdf book.
 
@@ -1864,47 +1867,47 @@ This chapter covers the development and reverse engineering of an servo motor in
 # Hacking RISC-V Course
 
 ## Lesson 333: Hacking RISC-V Course (Chapter 1: Why RISC-V)
-This chapter covers the "why" of learning RISC-V hacking as we discuss the rise of RISC-V and introduce our ESP32-C3 dev board.
+This lesson will teach the "why" of learning RISC-V hacking as we discuss the rise of RISC-V and introduce our ESP32-C3 dev board.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-RISC-V/blob/main/Hacking-RISC-V.pdf) to read the FREE pdf book.
 
 ## Lesson 334: Hacking RISC-V Course (Chapter 2: Setup Environment)
-This chapter covers setting up your development environment including everything you need to purchase and download including setup.
+This lesson will teach setting up your development environment including everything you need to purchase and download including setup.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-RISC-V/blob/main/Hacking-RISC-V.pdf) to read the FREE pdf book.
 
 ## Lesson 335: Hacking RISC-V Course (Chapter 3: Hello, World)
-This chapter covers creating your first project in PlatformIO and creating your first Assembler file to interact with your C environment.
+This lesson will teach creating your first project in PlatformIO and creating your first Assembler file to interact with your C environment.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-RISC-V/blob/main/Hacking-RISC-V.pdf) to read the FREE pdf book.
 
 ## Lesson 336: Hacking RISC-V Course (Chapter 4: Binary Numbers)
-This chapter covers the basics of binary numbers and their general application for embedded systems.
+This lesson will teach the basics of binary numbers and their general application for embedded systems.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-RISC-V/blob/main/Hacking-RISC-V.pdf) to read the FREE pdf book.
 
 ## Lesson 337: Hacking RISC-V Course (Chapter 5: Hexadecimal Numbers)
-This chapter covers the basics of hexadecimal numbers and their general application for embedded systems.
+This lesson will teach the basics of hexadecimal numbers and their general application for embedded systems.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-RISC-V/blob/main/Hacking-RISC-V.pdf) to read the FREE pdf book.
 
 ## Lesson 338: Hacking RISC-V Course (Chapter 6: Advanced OPS)
-This chapter covers the advanced operations using hex and binary in addition to memory manipulation and bit-level operations for the RISC-V ESP32-C3.
+This lesson will teach the advanced operations using hex and binary in addition to memory manipulation and bit-level operations for the RISC-V ESP32-C3.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-RISC-V/blob/main/Hacking-RISC-V.pdf) to read the FREE pdf book.
 
 ## Lesson 339: Hacking RISC-V Course (Chapter 7: Registers)
-This chapter covers the registers for the RISC-V ESP32-C3.
+This lesson will teach the registers for the RISC-V ESP32-C3.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-RISC-V/blob/main/Hacking-RISC-V.pdf) to read the FREE pdf book.
 
 ## Lesson 340: Hacking RISC-V Course (Chapter 8: ADD)
-This chapter covers how to add within the RISC-V ESP32-C3.
+This lesson will teach how to add within the RISC-V ESP32-C3.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-RISC-V/blob/main/Hacking-RISC-V.pdf) to read the FREE pdf book.
 
 ## Lesson 341: Hacking RISC-V Course (Chapter 9: Debugging ADD)
-This chapter covers how to debug add within the RISC-V ESP32-C3.
+This lesson will teach how to debug add within the RISC-V ESP32-C3.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-RISC-V/blob/main/Hacking-RISC-V.pdf) to read the FREE pdf book.
 
@@ -1913,7 +1916,7 @@ This chapter covers how to debug add within the RISC-V ESP32-C3.
 # Wasm Course
 
 ## Lesson 342: Wasm Course
-A line-by-line, function-by-function guide through every Rust source file in the Wasm project covering how a WebAssembly component is compiled, deployed, and executed on a general-purpose computer entirely Rust.
+This lesson will teach a line-by-line, function-by-function guide through every Rust source file in the Wasm project covering how a WebAssembly component is compiled, deployed, and executed on a general-purpose computer entirely Rust.
 
 -> Click [HERE](https://github.com/mytechnotalent/Wasm/blob/main/TUTORIAL.md) to read the FREE tutorial on GitHub. <br>
 -> Click [HERE](https://github.com/mytechnotalent/Wasm/blob/main/RE.md) to read the FREE Reverse Engineering tutorial on GitHub.
@@ -1921,7 +1924,7 @@ A line-by-line, function-by-function guide through every Rust source file in the
 # Embedded Wasm UART Echo Course
 
 ## Lesson 343: Embedded Wasm UART Echo Course
-A line-by-line, function-by-function guide through every Rust source file in the embedded-wasm-uart project covering how a WebAssembly component is compiled, deployed, and executed on an RP2350 microcontroller to echo UART characters entirely in bare-metal Rust with no operating system.
+This lesson will teach a line-by-line, function-by-function guide through every Rust source file in the embedded-wasm-uart project covering how a WebAssembly component is compiled, deployed, and executed on an RP2350 microcontroller to echo UART characters entirely in bare-metal Rust with no operating system.
 
 -> Click [HERE](https://github.com/mytechnotalent/embedded-wasm-uart-rp2350/blob/main/TUTORIAL.md) to read the FREE tutorial on GitHub. <br>
 -> Click [HERE](https://github.com/mytechnotalent/embedded-wasm-uart-rp2350/blob/main/RE.md) to read the FREE Reverse Engineering tutorial on GitHub.
@@ -1929,7 +1932,7 @@ A line-by-line, function-by-function guide through every Rust source file in the
 # Embedded Wasm Blinky Course
 
 ## Lesson 344: Embedded Wasm Blinky Course
-A line-by-line, function-by-function guide through every Rust source file in the embedded-wasm-blinky project covering how a WebAssembly component is compiled, deployed, and executed on an RP2350 microcontroller to blink an LED entirely in bare-metal Rust with no operating system.
+This lesson will teach a line-by-line, function-by-function guide through every Rust source file in the embedded-wasm-blinky project covering how a WebAssembly component is compiled, deployed, and executed on an RP2350 microcontroller to blink an LED entirely in bare-metal Rust with no operating system.
 
 -> Click [HERE](https://github.com/mytechnotalent/embedded-wasm-blinky-rp2350/blob/main/TUTORIAL.md) to read the FREE tutorial on GitHub. <br>
 -> Click [HERE](https://github.com/mytechnotalent/embedded-wasm-blinky-rp2350/blob/main/RE.md) to read the FREE Reverse Engineering tutorial on GitHub.
@@ -1937,7 +1940,7 @@ A line-by-line, function-by-function guide through every Rust source file in the
 # Embedded Wasm Button Course
 
 ## Lesson 345: Embedded Wasm Button Course
-A line-by-line, function-by-function guide through every Rust source file in the embedded-wasm-button project covering how a WebAssembly component is compiled, deployed, and executed on an RP2350 microcontroller to read a button and control an LED entirely in bare-metal Rust with no operating system.
+This lesson will teach a line-by-line, function-by-function guide through every Rust source file in the embedded-wasm-button project covering how a WebAssembly component is compiled, deployed, and executed on an RP2350 microcontroller to read a button and control an LED entirely in bare-metal Rust with no operating system.
 
 -> Click [HERE](https://github.com/mytechnotalent/embedded-wasm-button-rp2350/blob/main/TUTORIAL.md) to read the FREE tutorial on GitHub. <br>
 -> Click [HERE](https://github.com/mytechnotalent/embedded-wasm-button-rp2350/blob/main/RE.md) to read the FREE Reverse Engineering tutorial on GitHub.
@@ -1945,7 +1948,7 @@ A line-by-line, function-by-function guide through every Rust source file in the
 # Embedded Wasm Servo Course
 
 ## Lesson 346: Embedded Wasm Servo Course
-A line-by-line, function-by-function guide through every Rust source file in the embedded-wasm-servo project covering how a WebAssembly component is compiled, deployed, and executed on an RP2350 microcontroller to control a servo motor entirely in bare-metal Rust with no operating system.
+This lesson will teach a line-by-line, function-by-function guide through every Rust source file in the embedded-wasm-servo project covering how a WebAssembly component is compiled, deployed, and executed on an RP2350 microcontroller to control a servo motor entirely in bare-metal Rust with no operating system.
 
 -> Click [HERE](https://github.com/mytechnotalent/embedded-wasm-servo-rp2350/blob/main/TUTORIAL.md) to read the FREE tutorial on GitHub. <br>
 -> Click [HERE](https://github.com/mytechnotalent/embedded-wasm-servo-rp2350/blob/main/RE.md) to read the FREE Reverse Engineering tutorial on GitHub.
@@ -2045,7 +2048,7 @@ This lesson will teach you how to divide ADC sensor data using a "repeated subtr
 -> Click [HERE](https://github.com/mytechnotalent/Assembler/blob/main/lessons/018/lesson.md) to read the lesson and see the code.
 
 ## Lesson 365: AVR Assembler Course (Chapter 019: 7-Segment Display)
-This lesson introduces Harvard Architecture memory spaces by teaching you how to permanently bake data arrays into the ATmega328P's Flash Program Memory (`.text`) and retrieve them using 16-bit pointer arithmetic and the Z-Pointer (`LPM`) to draw numbers on a 7-Segment Display.
+This lesson will teach Harvard Architecture memory spaces, baking data arrays permanently into the ATmega328P's Flash Program Memory (`.text`) and retrieving them with 16-bit pointer arithmetic and the Z-Pointer (`LPM`) to draw numbers on a 7-Segment Display.
 
 -> Click [HERE](https://github.com/mytechnotalent/Assembler/blob/main/lessons/019/lesson.md) to read the lesson and see the code.
 
@@ -2070,7 +2073,7 @@ This lesson will teach you the physics of Stepper Motors and how to write a manu
 -> Click [HERE](https://github.com/mytechnotalent/Assembler/blob/main/lessons/023/lesson.md) to read the lesson and see the code.
 
 ## Lesson 370: AVR Assembler Course (Chapter 024: IR Controlled Stepper)
-This final lesson combines hardware interrupts, peripheral polling, and wave-drive sequence algorithms to build a completely wireless, remote-controlled motorized system in pure assembly.
+This lesson will teach combining hardware interrupts, peripheral polling, and wave-drive sequence algorithms to build a completely wireless, remote-controlled motorized system in pure assembly.
 
 -> Click [HERE](https://github.com/mytechnotalent/Assembler/blob/main/lessons/024/lesson.md) to read the lesson and see the code.
 
@@ -5368,57 +5371,57 @@ This lesson will teach you to find three planted changes in a stripped build usi
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE-Hacking/blob/main/CHAPTERS/chapter-36-the-crackme.md) to read the lesson and see the code.
 
 ## Lesson 1022: kENGINE Hacking Course (Appendix 01: Every lldb Command This Course Uses)
-This lesson is a reference appendix: Every lldb Command This Course Uses.
+This lesson will teach every lldb command this course uses.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE-Hacking/blob/main/CHAPTERS/appendix-01-lldb-commands.md) to read the lesson and see the code.
 
 ## Lesson 1023: kENGINE Hacking Course (Appendix 02: gdb for This Course)
-This lesson is a reference appendix: gdb for This Course.
+This lesson will teach gdb for this course.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE-Hacking/blob/main/CHAPTERS/appendix-02-gdb-commands.md) to read the lesson and see the code.
 
 ## Lesson 1024: kENGINE Hacking Course (Appendix 03: Ghidra for This Course)
-This lesson is a reference appendix: Ghidra for This Course.
+This lesson will teach Ghidra for this course.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE-Hacking/blob/main/CHAPTERS/appendix-03-ghidra.md) to read the lesson and see the code.
 
 ## Lesson 1025: kENGINE Hacking Course (Appendix 04: nm, otool and strings Reference)
-This lesson is a reference appendix: nm, otool and strings Reference.
+This lesson will teach the nm, otool and strings reference.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE-Hacking/blob/main/CHAPTERS/appendix-04-nm-otool-strings.md) to read the lesson and see the code.
 
 ## Lesson 1026: kENGINE Hacking Course (Appendix 05: The arm64 Instructions You Will See)
-This lesson is a reference appendix: The arm64 Instructions You Will See.
+This lesson will teach the arm64 instructions you will see.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE-Hacking/blob/main/CHAPTERS/appendix-05-arm64-instructions.md) to read the lesson and see the code.
 
 ## Lesson 1027: kENGINE Hacking Course (Appendix 06: The Mach-O Layout of the kENGINE Build)
-This lesson is a reference appendix: The Mach-O Layout of the kENGINE Build.
+This lesson will teach the Mach-O layout of the kENGINE build.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE-Hacking/blob/main/CHAPTERS/appendix-06-mach-o-layout.md) to read the lesson and see the code.
 
 ## Lesson 1028: kENGINE Hacking Course (Appendix 07: The KENG Save Format)
-This lesson is a reference appendix: The KENG Save Format.
+This lesson will teach the KENG save format.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE-Hacking/blob/main/CHAPTERS/appendix-07-save-format.md) to read the lesson and see the code.
 
 ## Lesson 1029: kENGINE Hacking Course (Appendix 08: The Demo Format)
-This lesson is a reference appendix: The Demo Format.
+This lesson will teach the demo format.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE-Hacking/blob/main/CHAPTERS/appendix-08-demo-format.md) to read the lesson and see the code.
 
 ## Lesson 1030: kENGINE Hacking Course (Appendix 09: The Checksum and the Sanity Rules)
-This lesson is a reference appendix: The Checksum and the Sanity Rules.
+This lesson will teach the checksum and the sanity rules.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE-Hacking/blob/main/CHAPTERS/appendix-09-checksum-and-rules.md) to read the lesson and see the code.
 
 ## Lesson 1031: kENGINE Hacking Course (Appendix 10: Glossary)
-This lesson is a reference appendix: Glossary.
+This lesson will teach the glossary.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE-Hacking/blob/main/CHAPTERS/appendix-10-glossary.md) to read the lesson and see the code.
 
 ## Lesson 1032: kENGINE Hacking Course (Appendix 11: Credits)
-This lesson is a reference appendix: Credits.
+This lesson will teach the credits.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE-Hacking/blob/main/CHAPTERS/appendix-11-credits.md) to read the lesson and see the code.
 
@@ -6163,330 +6166,1717 @@ This lesson will teach the kDOOM reference material for the course.
 # kGB Development Course
 
 ## Lesson 1179: kGB Development Course (Preamble 0: Setup)
+This lesson will teach installing RGBDS, PyBoy and mGBA and using them to build and run the finished kGB, so your tools work before you write a line of your own.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/preamble-00-setup.md) to read the lesson and see the code.
 
 ## Lesson 1180: kGB Development Course (Preamble 1: What Is the Game Boy?)
+This lesson will teach a working mental picture of the DMG hardware: the SM83 CPU, the PPU, the memory map and the cartridge that kGB runs on.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/preamble-01-what-is-the-game-boy.md) to read the lesson and see the code.
 
 ## Lesson 1181: kGB Development Course (Preamble 2: Binary and Hexadecimal)
+This lesson will teach reading and writing bits, bytes, nibbles, hexadecimal and twos complement fluently, the number systems every byte in this book uses.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/preamble-02-binary-and-hexadecimal.md) to read the lesson and see the code.
 
 ## Lesson 1182: kGB Development Course (Preamble 3: The Sharp SM83 CPU)
+This lesson will teach the SM83's registers and flags and how this CPU differs from the Z80 and the Intel 8080 it descends from.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/preamble-03-the-sharp-sm83-cpu.md) to read the lesson and see the code.
 
 ## Lesson 1183: kGB Development Course (Preamble 4: The Memory Map)
+This lesson will teach every region of the Game Boy's address space -- ROM, VRAM, WRAM, OAM, HRAM and the I/O registers -- and what kGB keeps in each.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/preamble-04-the-memory-map.md) to read the lesson and see the code.
 
 ## Lesson 1184: kGB Development Course (Preamble 5: SM83 Assembly Basics)
+This lesson will teach loads, arithmetic, the stack, jumps and calls well enough to read every routine in kGB.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/preamble-05-sm83-assembly-basics.md) to read the lesson and see the code.
 
 ## Lesson 1185: kGB Development Course (Preamble 6: The RGBDS Toolchain)
+This lesson will teach how rgbasm, rgblink and rgbfix turn a pile of .asm files into a bootable cartridge.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/preamble-06-the-rgbds-toolchain.md) to read the lesson and see the code.
 
 ## Lesson 1186: kGB Development Course (Preamble 7: Tiles, Sprites and Palettes)
+This lesson will teach how the Game Boy draws: 2bpp tiles, the background map, OAM sprites and the palettes that colour them.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/preamble-07-tiles-sprites-and-palettes.md) to read the lesson and see the code.
 
 ## Lesson 1187: kGB Development Course (Preamble 8: Interrupts and the Game Loop)
+This lesson will teach VBlank, the halt instruction, OAM DMA and the shape of a single frame.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/preamble-08-interrupts-and-the-game-loop.md) to read the lesson and see the code.
 
 ## Lesson 1188: kGB Development Course (Preamble 9: The Code Style)
+This lesson will teach the strict file-header, Doxygen and naming conventions every kGB source file follows, so your code reads like the rest of the engine.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/preamble-09-the-code-style.md) to read the lesson and see the code.
 
 ## Lesson 1189: kGB Development Course (Chapter 1: The Project Skeleton)
+This lesson will teach building a source tree, a build script and a Makefile that assemble a complete 32 KiB kGB ROM that boots.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/chapter-01-the-project-skeleton.md) to read the lesson and see the code.
 
 ## Lesson 1190: kGB Development Course (Chapter 2: hardware.inc)
+This lesson will teach writing hardware.inc, giving a readable name to every Game Boy register and bit the engine touches.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/chapter-02-hardware-inc.md) to read the lesson and see the code.
 
 ## Lesson 1191: kGB Development Course (Chapter 3: constants.inc)
+This lesson will teach writing constants.inc, the one file that fixes where every piece of game state lives and what every tuning number is.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/chapter-03-constants-inc.md) to read the lesson and see the code.
 
 ## Lesson 1192: kGB Development Course (Chapter 4: The Cartridge Header)
+This lesson will teach writing header.asm, placing the entry point at $0100, reserving the header region, and installing the VBlank vector.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/chapter-04-the-cartridge-header.md) to read the lesson and see the code.
 
 ## Lesson 1193: kGB Development Course (Chapter 5: OAM DMA)
+This lesson will teach writing oam_dma.asm: a routine that copies a tiny DMA-starting stub into high RAM so sprites can be pushed to the hardware every frame.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/chapter-05-oam-dma.md) to read the lesson and see the code.
 
 ## Lesson 1194: kGB Development Course (Chapter 6: Reading the Joypad)
+This lesson will teach writing input.asm: a routine that strobes the P1 register and builds a single active-high byte of button state in wInput.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/chapter-06-reading-the-joypad.md) to read the lesson and see the code.
 
 ## Lesson 1195: kGB Development Course (Chapter 7: Random Numbers)
+This lesson will teach writing rng.asm: a seeded 16-bit Galois LFSR that advances eight bits per call, giving the enemies their wander while keeping every run perfectly repeatable.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/chapter-07-random-numbers.md) to read the lesson and see the code.
 
 ## Lesson 1196: kGB Development Course (Chapter 8: Collision Math)
+This lesson will teach writing math.asm: Boxes_Overlap, an axis-aligned overlap test that uses no multiply, folds each axis gap to its absolute value, and reports the answer in the carry flag.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/chapter-08-collision-math.md) to read the lesson and see the code.
 
 ## Lesson 1197: kGB Development Course (Chapter 9: The Level Table)
+This lesson will teach writing levels.asm: a ROM data table of enemy spawn positions and Load_Level, the routine that copies the current level's row into the enemy state.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/chapter-09-the-level-table.md) to read the lesson and see the code.
 
 ## Lesson 1198: kGB Development Course (Chapter 10: Game State)
+This lesson will teach writing state.asm: Init_State, the single routine that resets a run to its starting conditions.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/chapter-10-game-state.md) to read the lesson and see the code.
 
 ## Lesson 1199: kGB Development Course (Chapter 11: The Player)
+This lesson will teach writing player.asm: Init_Player, which places the player at its start position, and Update_Player, which moves it one clamped pixel per frame and records which way it faces.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/chapter-11-the-player.md) to read the lesson and see the code.
 
 ## Lesson 1200: kGB Development Course (Chapter 12: Enemies)
+This lesson will teach writing enemy.asm: Update_Enemies, which steps over the enemy slots, and Update_One_Enemy, which gives each living enemy a clamped random-walk step and drains the player's health on contact.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/chapter-12-enemies.md) to read the lesson and see the code.
 
 ## Lesson 1201: kGB Development Course (Chapter 13: Bullets)
+This lesson will teach writing bullet.asm: Fire_Bullet, which spawns a single bullet on a fresh A press, and Update_Bullet, which travels the bullet, culls it off-screen, and defeats the first enemy it strikes.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/chapter-13-bullets.md) to read the lesson and see the code.
 
 ## Lesson 1202: kGB Development Course (Chapter 14: Win and Lose)
+This lesson will teach writing game.asm: the per-frame logic that ends the game when the player dies, advances the level when a room is cleared, and declares victory after the final level.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/chapter-14-win-and-lose.md) to read the lesson and see the code.
 
 ## Lesson 1203: kGB Development Course (Chapter 15: The Password System)
+This lesson will teach writing password.asm: an XOR-and-checksum password that encodes the player's progress, a decoder that validates and restores it, and a round-trip self-test that proves the pair are inverses.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/chapter-15-the-password-system.md) to read the lesson and see the code.
 
 ## Lesson 1204: kGB Development Course (Chapter 16: The Demo Self-Check)
+This lesson will teach writing demo.asm: a scripted run of the real game loop, played with the screen off at boot, folded into a single deterministic digest byte that any change to the game will move.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/chapter-16-the-demo-self-check.md) to read the lesson and see the code.
 
 ## Lesson 1205: kGB Development Course (Chapter 17: The HUD and Font)
+This lesson will teach writing hud.asm: a tiny bitmap font, a routine that prints a byte as three decimal digits, and a heads-up display that draws the level, score and health across the top of the screen.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/chapter-17-the-hud-and-font.md) to read the lesson and see the code.
 
 ## Lesson 1206: kGB Development Course (Chapter 18: Video)
+This lesson will teach writing video.asm: the routines that turn the LCD off and on, program the palettes, wait for VBlank, clear the background, and service the VBlank interrupt that refreshes the sprites.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/chapter-18-video.md) to read the lesson and see the code.
 
 ## Lesson 1207: kGB Development Course (Chapter 19: Sprites)
+This lesson will teach writing oam.asm: a shadow copy of OAM in work RAM, a routine to clear it, and a routine that builds the four sprite entries for the player, the two enemies and the bullet from the live game state each frame.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/chapter-19-sprites.md) to read the lesson and see the code.
 
 ## Lesson 1208: kGB Development Course (Chapter 20: Tiles)
+This lesson will teach writing tiles.asm: the four 8x8 tile graphics the game draws with, and the routine that copies them into video RAM at boot.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/chapter-20-tiles.md) to read the lesson and see the code.
 
 ## Lesson 1209: kGB Development Course (Chapter 21: main.asm and the Complete Game)
+This lesson will teach writing main.asm: the entry point that wires every module together into `Start` and the frame loop, then building and verifying the finished 32 KiB ROM.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/chapter-21-main-asm-and-the-complete-game.md) to read the lesson and see the code.
 
 ## Lesson 1210: kGB Development Course (Appendix 1: SM83 Instruction Reference)
+This lesson will teach every SM83 instruction kGB actually uses, with the flags it touches and how long it takes.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/appendix-1-sm83-instruction-reference.md) to read the lesson and see the code.
 
 ## Lesson 1211: kGB Development Course (Appendix 2: Hardware Register Reference)
+This lesson will teach every I/O register kGB touches, bit by bit, and the exact values the finished ROM writes.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/appendix-2-hardware-register-reference.md) to read the lesson and see the code.
 
 ## Lesson 1212: kGB Development Course (Appendix 3: The RGBDS Toolchain Reference)
+This lesson will teach the rgbasm, rgblink and rgbfix options the book uses to turn `.asm` files into a bootable cartridge.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/appendix-3-the-rgbds-toolchain-reference.md) to read the lesson and see the code.
 
 ## Lesson 1213: kGB Development Course (Appendix 4: The Game Boy Memory Map)
+This lesson will teach the whole Game Boy address space in one table and exactly where kGB lives in it.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/appendix-4-the-game-boy-memory-map.md) to read the lesson and see the code.
 
 ## Lesson 1214: kGB Development Course (Appendix 5: Testing with PyBoy)
+This lesson will teach how to drive the ROM headless in PyBoy and read its memory to verify the game behaves exactly as it should.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/appendix-5-testing-with-pyboy.md) to read the lesson and see the code.
 
 ## Lesson 1215: kGB Development Course (Appendix 6: Debugging with mGBA)
+This lesson will teach using mGBA for interactive debugging: breakpoints through its GDB stub, and reading state through its memory viewer.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/appendix-6-debugging-with-mgba.md) to read the lesson and see the code.
 
 ## Lesson 1216: kGB Development Course (Appendix 7: The Code Style)
+This lesson will teach the full style guide every kGB source file follows, so your code reads like the rest of the engine.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/appendix-7-the-code-style.md) to read the lesson and see the code.
 
 ## Lesson 1217: kGB Development Course (Appendix 8: Troubleshooting)
+This lesson will teach the build and runtime problems you are most likely to hit, with the cause and the fix for each.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/appendix-8-troubleshooting.md) to read the lesson and see the code.
 
 ## Lesson 1218: kGB Development Course (Appendix 9: Glossary)
+This lesson will teach the terms used throughout the book, each tied to where it shows up in kGB.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/appendix-9-glossary.md) to read the lesson and see the code.
 
 ## Lesson 1219: kGB Development Course (Appendix 10: Sources)
+This lesson will teach the references this book is built on, so you can check any claim at its source.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/appendix-10-sources.md) to read the lesson and see the code.
 
 # kGB Hacking Course
 
 ## Lesson 1220: kGB Hacking Course (Preamble 0: Setup)
+This lesson will teach installing RGBDS, PyBoy and mGBA and building a fresh kgb.gb plus its symbol map, ready to analyse.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/preamble-00-setup.md) to read the lesson and see the code.
 
 ## Lesson 1221: kGB Hacking Course (Preamble 1: What Is the Game Boy?)
+This lesson will teach the DMG hardware you are about to reverse: the SM83 CPU that runs the code, the PPU that draws the screen, and the memory map that ties them together.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/preamble-01-what-is-the-game-boy.md) to read the lesson and see the code.
 
 ## Lesson 1222: kGB Hacking Course (Preamble 2: Binary and Hexadecimal)
+This lesson will teach read the raw bytes of a ROM fluently: bits, bytes, hexadecimal, and the twos-complement trick that lets one byte hold a negative number.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/preamble-02-binary-and-hexadecimal.md) to read the lesson and see the code.
 
 ## Lesson 1223: kGB Hacking Course (Preamble 3: The Sharp SM83 CPU)
+This lesson will teach the registers and flags of the SM83 by name, so you can trace what every kGB routine does to them.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/preamble-03-the-sharp-sm83-cpu.md) to read the lesson and see the code.
 
 ## Lesson 1224: kGB Hacking Course (Preamble 4: The Memory Map)
+This lesson will teach where code, graphics and game state live in the DMG's address space, so that any address you meet in kGB tells you immediately what kind of thing it is.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/preamble-04-the-memory-map.md) to read the lesson and see the code.
 
 ## Lesson 1225: kGB Hacking Course (Preamble 5: Reading SM83 Assembly)
+This lesson will teach the handful of patterns that make up almost all SM83 code: loads, arithmetic, loops, calls and table lookups.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/preamble-05-reading-sm83-assembly.md) to read the lesson and see the code.
 
 ## Lesson 1226: kGB Hacking Course (Preamble 6: The ROM File and the Cartridge Header)
+This lesson will teach the 32 KiB file on disk, the header that sits at $0100, and the single fact that makes kGB so easy to patch: on this cartridge, file offset equals address.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/preamble-06-the-rom-file-and-the-cartridge-header.md) to read the lesson and see the code.
 
 ## Lesson 1227: kGB Hacking Course (Preamble 7: Static vs Dynamic Analysis)
+This lesson will teach the two ways to study a ROM: reading its code at rest and watching it run, and which to reach for when.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/preamble-07-static-vs-dynamic-analysis.md) to read the lesson and see the code.
 
 ## Lesson 1228: kGB Hacking Course (Preamble 8: The Code Style You Will See)
+This lesson will teach the structure and naming of the kGB code, so its patterns jump out at you instead of hiding.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/preamble-08-the-code-style-you-will-see.md) to read the lesson and see the code.
 
 ## Lesson 1229: kGB Hacking Course (Preamble 9: Your Toolkit: PyBoy and mGBA)
+This lesson will teach script PyBoy to probe memory and drive mGBA to break on live code, the two tools you will use for every dynamic check in this book.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/preamble-09-your-toolkit-pyboy-and-mgba.md) to read the lesson and see the code.
 
 ## Lesson 1230: kGB Hacking Course (Chapter 1: First Contact: Loading the ROM)
+This lesson will teach open kgb.gb, confirm its exact size and checksums, and take your first disciplined look at the bytes.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/chapter-01-first-contact-loading-the-rom.md) to read the lesson and see the code.
 
 ## Lesson 1231: kGB Hacking Course (Chapter 2: The Header and the Entry Point)
+This lesson will teach follow the jump at `$0100` into Start and read the boot sequence instruction by instruction.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/chapter-02-the-header-and-the-entry-point.md) to read the lesson and see the code.
 
 ## Lesson 1232: kGB Hacking Course (Chapter 3: Mapping WRAM)
+This lesson will teach watch the running game and build the `$C0xx` variable map from scratch, naming each byte of live state.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/chapter-03-mapping-wram.md) to read the lesson and see the code.
 
 ## Lesson 1233: kGB Hacking Course (Chapter 4: Finding the Game Loop)
+This lesson will teach locate the main loop, recognise its `halt`, and name every per-frame update call in order.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/chapter-04-finding-the-game-loop.md) to read the lesson and see the code.
 
 ## Lesson 1234: kGB Hacking Course (Chapter 5: The Joypad Handler)
+This lesson will teach reverse how raw `P1` reads become the single active-high input byte the rest of the game trusts.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/chapter-05-the-joypad-handler.md) to read the lesson and see the code.
 
 ## Lesson 1235: kGB Hacking Course (Chapter 6: The RNG)
+This lesson will teach recognise kGB's random-number generator for what it really is, recover its seed, and predict its sequence.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/chapter-06-the-rng.md) to read the lesson and see the code.
 
 ## Lesson 1236: kGB Hacking Course (Chapter 7: Collision Detection)
+This lesson will teach read kGB's box-overlap test, find the hit-range constant, and locate it in the ROM.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/chapter-07-collision-detection.md) to read the lesson and see the code.
 
 ## Lesson 1237: kGB Hacking Course (Chapter 8: The Level Table)
+This lesson will teach locating kGB's enemy spawn table in ROM and decoding its layout byte for byte.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/chapter-08-the-level-table.md) to read the lesson and see the code.
 
 ## Lesson 1238: kGB Hacking Course (Chapter 9: State Initialization)
+This lesson will teach tracing the single routine that resets a kGB run and seeing exactly how the starting health, score, level and RNG are set.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/chapter-09-state-initialization.md) to read the lesson and see the code.
 
 ## Lesson 1239: kGB Hacking Course (Chapter 10: Player Movement)
+This lesson will teach reversing kGB's one-pixel-per-frame movement, its playfield clamp and the facing it records on every step.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/chapter-10-player-movement.md) to read the lesson and see the code.
 
 ## Lesson 1240: kGB Hacking Course (Chapter 11: Enemy AI)
+This lesson will teach reversing the enemies' random walk and the contact damage they deal, and proving that their jitter drives the deterministic demo.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/chapter-11-enemy-ai.md) to read the lesson and see the code.
 
 ## Lesson 1241: kGB Hacking Course (Chapter 12: Bullets and Scoring)
+This lesson will teach reversing how the A button spawns a bullet, how that bullet travels, and how a hit turns into a point.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/chapter-12-bullets-and-scoring.md) to read the lesson and see the code.
 
 ## Lesson 1242: kGB Hacking Course (Chapter 13: Win and Lose Logic)
+This lesson will teach finding kGB's single game-mode variable and the exact conditions that flip it to won or lost.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/chapter-13-win-and-lose-logic.md) to read the lesson and see the code.
 
 ## Lesson 1243: kGB Hacking Course (Chapter 14: Cracking the Password System)
+This lesson will teach recovering kGB's four password keys, its encode formula and its checksum straight from the code, and confirming them against the live password the ROM builds at boot.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/chapter-14-cracking-the-password-system.md) to read the lesson and see the code.
 
 ## Lesson 1244: kGB Hacking Course (Chapter 15: Forging a Valid Password)
+This lesson will teach building a password the ROM has never seen and proving that its own `Check_Password` routine accepts it and decodes it to the progress you chose.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/chapter-15-forging-a-valid-password.md) to read the lesson and see the code.
 
 ## Lesson 1245: kGB Hacking Course (Chapter 16: The Demo Self-Check as a Measurement Tool)
+This lesson will teach the one-byte digest kGB computes at boot, and use it as an oscilloscope: a single number that moves whenever a patch changes how the game actually runs.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/chapter-16-the-demo-self-check-as-a-measurement-tool.md) to read the lesson and see the code.
 
 ## Lesson 1246: kGB Hacking Course (Chapter 17: Patch: Infinite Health)
+This lesson will teach finding the single instruction that drains the player's health, patching it out, and proving god mode with a live contact test.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/chapter-17-patch-infinite-health.md) to read the lesson and see the code.
 
 ## Lesson 1247: kGB Hacking Course (Chapter 18: Patch: Rewriting the Level Table)
+This lesson will teach moving kGB's enemies to new spawn points by editing raw ROM bytes, and watching the demo digest jump to confirm your edit reached the simulation.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/chapter-18-patch-rewriting-the-level-table.md) to read the lesson and see the code.
 
 ## Lesson 1248: kGB Hacking Course (Chapter 19: The HUD, Font and On-Screen Text)
+This lesson will teach how kGB turns three numbers into the "L1 S000 H100" bar across the top of the screen: where the font lives, how glyphs map to tile indices, and how a byte is split into decimal digits.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/chapter-19-the-hud-font-and-on-screen-text.md) to read the lesson and see the code.
 
 ## Lesson 1249: kGB Hacking Course (Chapter 20: A Complete Map of kGB)
+This lesson will teach holding every finding from this book in one place: an annotated map of the 32 KiB ROM, its work RAM, its golden values and the exact offsets you patched.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/chapter-20-a-complete-map-of-kgb.md) to read the lesson and see the code.
 
 ## Lesson 1250: kGB Hacking Course (Appendix 1: SM83 Instruction Reference)
+This lesson will teach every SM83 instruction kGB executes, and knowing what each one does to the flags and how long it takes.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/appendix-1-sm83-instruction-reference.md) to read the lesson and see the code.
 
 ## Lesson 1251: kGB Hacking Course (Appendix 2: Hardware Register Reference)
+This lesson will teach every I/O register kGB touches, what each bit means, and the exact values the ROM leaves behind after boot.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/appendix-2-hardware-register-reference.md) to read the lesson and see the code.
 
 ## Lesson 1252: kGB Hacking Course (Appendix 3: The RGBDS Toolchain Reference)
+This lesson will teach rebuild kGB from source and patch the finished ROM, using the same three RGBDS tools that produced it.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/appendix-3-the-rgbds-toolchain-reference.md) to read the lesson and see the code.
 
 ## Lesson 1253: kGB Hacking Course (Appendix 4: The Game Boy Memory Map)
+This lesson will teach place any address kGB uses into the Game Boy's sixteen-bit memory map and know what lives there.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/appendix-4-the-game-boy-memory-map.md) to read the lesson and see the code.
 
 ## Lesson 1254: kGB Hacking Course (Appendix 5: Analysis with PyBoy)
+This lesson will teach script PyBoy to boot kGB headless, read its memory, and run automated experiments that confirm or kill a hypothesis.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/appendix-5-analysis-with-pyboy.md) to read the lesson and see the code.
 
 ## Lesson 1255: kGB Hacking Course (Appendix 6: Debugging with mGBA)
+This lesson will teach set breakpoints, watch memory live, and single-step kGB in mGBA, so you can watch a routine run instead of only reasoning about it.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/appendix-6-debugging-with-mgba.md) to read the lesson and see the code.
 
 ## Lesson 1256: kGB Hacking Course (Appendix 7: The Code Style)
+This lesson will teach reading kGB's source the way its author wrote it, so the disassembly's structure, names and comments work for you instead of against you.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/appendix-7-the-code-style.md) to read the lesson and see the code.
 
 ## Lesson 1257: kGB Hacking Course (Appendix 8: Troubleshooting)
+This lesson will teach the common build, patch and analysis failures and know the one fix each one needs.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/appendix-8-troubleshooting.md) to read the lesson and see the code.
 
 ## Lesson 1258: kGB Hacking Course (Appendix 9: Glossary)
+This lesson will teach a one-stop reference for every term the book uses, each defined as it applies to kGB.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/appendix-9-glossary.md) to read the lesson and see the code.
 
 ## Lesson 1259: kGB Hacking Course (Appendix 10: Sources)
+This lesson will teach every reference this book is built on and when to reach for each one.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/appendix-10-sources.md) to read the lesson and see the code.
+
+# Hacking Atari Course
+
+## Lesson 1260: Hacking Atari Course (Week 1: Chapter 1: Hello, Atari)
+This lesson will teach say what a computer does, and what a program is, name the three chips of the Atari 2600 and their jobs, explain the difference between ROM and RAM, and build a real Atari game and play it.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK01/WEEK01.md) to read the lesson and see the code.
+
+## Lesson 1261: Hacking Atari Course (Week 2: Chapter 2: Counting like a computer)
+This lesson will teach read a binary number and write one, change binary into hex and back in your head, say why a byte ends at 255, and what comes after it, and edit a file in Vim, build it and run it.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK02/WEEK02.md) to read the lesson and see the code.
+
+## Lesson 1262: Hacking Atari Course (Week 3: Chapter 3: Inside the 6507 (Part 1 of 2))
+This lesson will teach name the six registers and say what each one is for, say what `#` in front of a number changes, read a short program line by line, and stop a program in Stella and watch every step.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK03/WEEK03.md) to read the lesson and see the code.
+
+## Lesson 1263: Hacking Atari Course (Week 4: Chapter 3: Inside the 6507 (Part 2 of 2))
+This lesson will teach name the six registers and say what each one is for, say what `#` in front of a number changes, read a short program line by line, and stop a program in Stella and watch every step.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK04/WEEK04.md) to read the lesson and see the code.
+
+## Lesson 1264: Hacking Atari Course (Week 5: Chapter 4: Your first ROM (Part 1 of 2))
+This lesson will teach explain how text becomes a ROM, say where the 6507 looks for the first step, write the code that cleans the memory, make a steady frame of 262 lines, and read the messages of the assembler and repair a program.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK05/WEEK05.md) to read the lesson and see the code.
+
+## Lesson 1265: Hacking Atari Course (Week 6: Chapter 4: Your first ROM (Part 2 of 2))
+This lesson will teach explain how text becomes a ROM, say where the 6507 looks for the first step, write the code that cleans the memory, make a steady frame of 262 lines, and read the messages of the assembler and repair a program.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK06/WEEK06.md) to read the lesson and see the code.
+
+## Lesson 1266: Hacking Atari Course (Week 7: Chapter 5: Moving data (Part 1 of 2))
+This lesson will teach load and store with A, X and Y, copy a number from one register into another, swap two boxes without losing anything, and say what the zero page is, and why it is fast.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK07/WEEK07.md) to read the lesson and see the code.
+
+## Lesson 1267: Hacking Atari Course (Week 8: Chapter 5: Moving data (Part 2 of 2))
+This lesson will teach load and store with A, X and Y, copy a number from one register into another, swap two boxes without losing anything, and say what the zero page is, and why it is fast.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK08/WEEK08.md) to read the lesson and see the code.
+
+## Lesson 1268: Hacking Atari Course (Week 9: Chapter 6: Adding and subtracting (Part 1 of 2))
+This lesson will teach add and subtract one byte, and say why `clc` and `sec` are needed, read a byte as a number with a sign, add numbers that are bigger than 255, and keep a score in decimal digits.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK09/WEEK09.md) to read the lesson and see the code.
+
+## Lesson 1269: Hacking Atari Course (Week 10: Chapter 6: Adding and subtracting (Part 2 of 2))
+This lesson will teach add and subtract one byte, and say why `clc` and `sec` are needed, read a byte as a number with a sign, add numbers that are bigger than 255, and keep a score in decimal digits.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK10/WEEK10.md) to read the lesson and see the code.
+
+## Lesson 1270: Hacking Atari Course (Week 11: Chapter 7: Decisions and loops (Part 1 of 2))
+This lesson will teach compare two numbers and branch in the right direction, write a loop, and a loop inside a loop, test with one comparison if two things touch, and say why a branch cannot go far, and what to do then.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK11/WEEK11.md) to read the lesson and see the code.
+
+## Lesson 1271: Hacking Atari Course (Week 12: Chapter 7: Decisions and loops (Part 2 of 2))
+This lesson will teach compare two numbers and branch in the right direction, write a loop, and a loop inside a loop, test with one comparison if two things touch, and say why a branch cannot go far, and what to do then.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK12/WEEK12.md) to read the lesson and see the code.
+
+## Lesson 1272: Hacking Atari Course (Week 13: Chapter 8: Bits and shifts (Part 1 of 2))
+This lesson will teach keep, turn on and switch single bits, multiply and divide by 2, 4 and 8 without a loop, say where the bit goes that falls off, and test a bit without changing A.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK13/WEEK13.md) to read the lesson and see the code.
+
+## Lesson 1273: Hacking Atari Course (Week 14: Chapter 8: Bits and shifts (Part 2 of 2))
+This lesson will teach keep, turn on and switch single bits, multiply and divide by 2, 4 and 8 without a loop, say where the bit goes that falls off, and test a bit without changing A.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK14/WEEK14.md) to read the lesson and see the code.
+
+## Lesson 1274: Hacking Atari Course (Week 15: Chapter 9: Tables and addressing modes (Part 1 of 2))
+This lesson will teach store lists in the ROM and pick any entry, copy a picture with a short loop, follow a pointer, and name all 13 addressing modes.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK15/WEEK15.md) to read the lesson and see the code.
+
+## Lesson 1275: Hacking Atari Course (Week 16: Chapter 9: Tables and addressing modes (Part 2 of 2))
+This lesson will teach store lists in the ROM and pick any entry, copy a picture with a short loop, follow a pointer, and name all 13 addressing modes.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK16/WEEK16.md) to read the lesson and see the code.
+
+## Lesson 1276: Hacking Atari Course (Week 17: Chapter 10: Subroutines and the stack (Part 1 of 2))
+This lesson will teach write a function and call it, describe a function so that others can use it, push and pull numbers on the stack, and say why the stack must never meet the variables.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK17/WEEK17.md) to read the lesson and see the code.
+
+## Lesson 1277: Hacking Atari Course (Week 18: Chapter 10: Subroutines and the stack (Part 2 of 2))
+This lesson will teach write a function and call it, describe a function so that others can use it, push and pull numbers on the stack, and say why the stack must never meet the variables.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK18/WEEK18.md) to read the lesson and see the code.
+
+## Lesson 1278: Hacking Atari Course (Week 19: Chapter 11: Cycles, interrupts and the rest (Part 1 of 2))
+This lesson will teach count the cycles of a few lines, measure any piece of code with the timer, explain why crossing a page costs one more cycle, and say what an interrupt is, and why the Atari has none.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK19/WEEK19.md) to read the lesson and see the code.
+
+## Lesson 1279: Hacking Atari Course (Week 20: Chapter 11: Cycles, interrupts and the rest (Part 2 of 2))
+This lesson will teach count the cycles of a few lines, measure any piece of code with the timer, explain why crossing a page costs one more cycle, and say what an interrupt is, and why the Atari has none.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK20/WEEK20.md) to read the lesson and see the code.
+
+## Lesson 1280: Hacking Atari Course (Week 21: Chapter 12: How a TV frame works (Part 1 of 2))
+This lesson will teach explain what the kernel does and why it must be fast, divide a frame into its four parts, use the timer to wait for the right line, and know in which cycles a line is still black.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK21/WEEK21.md) to read the lesson and see the code.
+
+## Lesson 1281: Hacking Atari Course (Week 22: Chapter 12: How a TV frame works (Part 2 of 2))
+This lesson will teach explain what the kernel does and why it must be fast, divide a frame into its four parts, use the timer to wait for the right line, and know in which cycles a line is still black.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK22/WEEK22.md) to read the lesson and see the code.
+
+## Lesson 1282: Hacking Atari Course (Week 23: Chapter 13: Drawing a room)
+This lesson will teach turn a drawing into playfield bytes, explain why two of the three boxes are backwards, draw a room with a kernel that uses two lines for each row, and store each part of a wall before the beam gets there.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK23/WEEK23.md) to read the lesson and see the code.
+
+## Lesson 1283: Hacking Atari Course (Week 24: Chapter 14: Drawing the keeper)
+This lesson will teach draw a sprite of eight rows with one byte in each row, find the row of the picture with a single subtraction, explain why one line thinks and the next one draws, and place a sprite with the beam.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK24/WEEK24.md) to read the lesson and see the code.
+
+## Lesson 1284: Hacking Atari Course (Week 25: Chapter 15: Placing sprites)
+This lesson will teach place a sprite in any column of the screen, explain how a loop can divide and wait at the same time, turn a rest into a fine move, and close one side of a room with the ball.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK25/WEEK25.md) to read the lesson and see the code.
+
+## Lesson 1285: Hacking Atari Course (Week 26: Chapter 16: The complete kernel (Part 1 of 2))
+This lesson will teach draw missiles, and hide them without an extra box, explain the trick with the vertical delay, count the cycles of a full line, and use one sprite twice in the same picture.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK26/WEEK26.md) to read the lesson and see the code.
+
+## Lesson 1286: Hacking Atari Course (Week 27: Chapter 16: The complete kernel (Part 2 of 2))
+This lesson will teach draw missiles, and hide them without an extra box, explain the trick with the vertical delay, count the cycles of a full line, and use one sprite twice in the same picture.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK27/WEEK27.md) to read the lesson and see the code.
+
+## Lesson 1287: Hacking Atari Course (Week 28: Chapter 17: Joystick and walking)
+This lesson will teach read the joystick with `and`, explain why a 0 means pushed, stop at the edges of the screen, and start a new game with the reset switch.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK28/WEEK28.md) to read the lesson and see the code.
+
+## Lesson 1288: Hacking Atari Course (Week 29: Chapter 18: Walls)
+This lesson will teach find the block of the wall under any pixel, fold the right half of the screen onto the left, check two corners before each step, and explain why the keeper slides along a wall.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK29/WEEK29.md) to read the lesson and see the code.
+
+## Lesson 1289: Hacking Atari Course (Week 30: Chapter 19: Eight rooms)
+This lesson will teach build a map from four small tables, enter the next room on the right side, check that doors fit together, and add rooms without new code.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK30/WEEK30.md) to read the lesson and see the code.
+
+## Lesson 1290: Hacking Atari Course (Week 31: Chapter 20: Picking up items)
+This lesson will teach keep the place of many items in small tables, find out which item the keeper touches, act on a button only once, and choose a good number for “nothing”.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK31/WEEK31.md) to read the lesson and see the code.
+
+## Lesson 1291: Hacking Atari Course (Week 32: Chapter 21: Sharing one sprite)
+This lesson will teach show many things with one sprite by taking turns, search in a circle, show a thing in another place than it really is, and hide something in the color behind it.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK32/WEEK32.md) to read the lesson and see the code.
+
+## Lesson 1292: Hacking Atari Course (Week 33: Chapter 22: Gates and keys)
+This lesson will teach build a gate from a second set of walls, change the picture and the walls with one number, plan an adventure as a chain, and put the calls of a frame into the right order.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK33/WEEK33.md) to read the lesson and see the code.
+
+## Lesson 1293: Hacking Atari Course (Week 34: Chapter 23: The crab)
+This lesson will teach move an enemy between two ends, make a fair touch test, give an answer in the carry flag, and share the sprite between enemies and items.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK34/WEEK34.md) to read the lesson and see the code.
+
+## Lesson 1294: Hacking Atari Course (Week 35: Chapter 24: Shots)
+This lesson will teach fire, move and remove a shot, use a hidden row for “there is none”, plan a button with a table of all cases, and build a shortcut for testing.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK35/WEEK35.md) to read the lesson and see the code.
+
+## Lesson 1295: Hacking Atari Course (Week 36: Chapter 25: The eel (Part 1 of 2))
+This lesson will teach plan an enemy in plain words, let something swim toward a goal, move with half the speed, and turn a flag into a number with `rol`.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK36/WEEK36.md) to read the lesson and see the code.
+
+## Lesson 1296: Hacking Atari Course (Week 37: Chapter 25: The eel (Part 2 of 2))
+This lesson will teach plan an enemy in plain words, let something swim toward a goal, move with half the speed, and turn a flag into a number with `rol`.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK37/WEEK37.md) to read the lesson and see the code.
+
+## Lesson 1297: Hacking Atari Course (Week 38: Chapter 26: Sound effects)
+This lesson will teach make a sound with three boxes of the TIA, describe a sound with four numbers, play a sound without stopping the game, and let a sound fade out by itself.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK38/WEEK38.md) to read the lesson and see the code.
+
+## Lesson 1298: Hacking Atari Course (Week 39: Chapter 27: The lamp and the winning song)
+This lesson will teach check three things before the game is won, make a slow, safe glow, write a song with two tables, and stop the game without stopping the picture.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK39/WEEK39.md) to read the lesson and see the code.
+
+## Lesson 1299: Hacking Atari Course (Week 40: Chapter 28: The full game)
+This lesson will teach prove that your game is the finished one, see one whole frame of the game at once, know where every byte of the cartridge went, and find any function in the full listing.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK40/WEEK40.md) to read the lesson and see the code.
+
+## Lesson 1300: Hacking Atari Course (Week 41: Chapter 29: An empty stage)
+This lesson will teach plan a second game, start a program in an empty folder, build a kernel that counts rows, and put a ship on the ground.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK41/WEEK41.md) to read the lesson and see the code.
+
+## Lesson 1301: Hacking Atari Course (Week 42: Chapter 30: The ship)
+This lesson will teach place an object in one row of the picture, move it with the joystick, stop at the edges, and find out why a filler must take exactly 3 cycles.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK42/WEEK42.md) to read the lesson and see the code.
+
+## Lesson 1302: Hacking Atari Course (Week 43: Chapter 31: The laser)
+This lesson will teach draw a shot in any row, work out the next row in advance, let one function run into the next, and fire, fly and remove a shot.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK43/WEEK43.md) to read the lesson and see the code.
+
+## Lesson 1303: Hacking Atari Course (Week 44: Chapter 32: The swarm)
+This lesson will teach draw three daemons with one sprite, use the same sprite again for each band, give the kernel finished tables, and draw a picture 8 rows high in any row.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK44/WEEK44.md) to read the lesson and see the code.
+
+## Lesson 1304: Hacking Atari Course (Week 45: Chapter 33: The swarm marches)
+This lesson will teach move many things as one, turn around at the edges and come closer, change between two pictures, and let a table sway the bands.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK45/WEEK45.md) to read the lesson and see the code.
+
+## Lesson 1305: Hacking Atari Course (Week 46: Chapter 34: Direct hits (Part 1 of 2))
+This lesson will teach store fifteen daemons in five bytes, draw every pattern of survivors, let the TIA find the hits, and borrow the ship’s sprite for an explosion.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK46/WEEK46.md) to read the lesson and see the code.
+
+## Lesson 1306: Hacking Atari Course (Week 47: Chapter 34: Direct hits (Part 2 of 2))
+This lesson will teach store fifteen daemons in five bytes, draw every pattern of survivors, let the TIA find the hits, and borrow the ship’s sprite for an explosion.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK47/WEEK47.md) to read the lesson and see the code.
+
+## Lesson 1307: Hacking Atari Course (Week 48: Chapter 35: Bombs and lives (Part 1 of 2))
+This lesson will teach make random numbers, let the lowest daemon drop a bomb, use the ball as a third shot, and lose a ship, and lose the game.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK48/WEEK48.md) to read the lesson and see the code.
+
+## Lesson 1308: Hacking Atari Course (Week 49: Chapter 35: Bombs and lives (Part 2 of 2))
+This lesson will teach make random numbers, let the lowest daemon drop a bomb, use the ball as a third shot, and lose a ship, and lose the game.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK49/WEEK49.md) to read the lesson and see the code.
+
+## Lesson 1309: Hacking Atari Course (Week 50: Chapter 36: The score)
+This lesson will teach count in decimal numbers, find the picture of a digit with an address, draw six digits with two sprites, and use the delay of the TIA as a pocket.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK50/WEEK50.md) to read the lesson and see the code.
+
+## Lesson 1310: Hacking Atari Course (Week 51: Chapter 37: Waves and noise)
+This lesson will teach wait for the player, make each wave harder with one number, play a march that gets faster, and write a sound as four numbers.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK51/WEEK51.md) to read the lesson and see the code.
+
+## Lesson 1311: Hacking Atari Course (Week 52: Chapter 38: Daemonfall, the full game)
+This lesson will teach see the whole program at once, know where every byte went, change the game into your own, and decide what you make next.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK52/WEEK52.md) to read the lesson and see the code.
+
+# Assembler from Zero (Linux Edition) Course
+
+## Lesson 1312: Assembler from Zero (Linux Edition) Course (Week 1: Chapter 1: Your workshop)
+This lesson will teach install an assembler, a linker and an editor, use the terminal, turn a text file into a program and run it, and say what each tool does with your file.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK001/WEEK001.md) to read the lesson and see the code.
+
+## Lesson 1313: Assembler from Zero (Linux Edition) Course (Week 2: Chapter 2: Electricity and switches)
+This lesson will teach explain what electricity in a wire is, explain how a transistor works, down to the atoms, say what a bit is, and what it is not, and say why a computer uses exactly two states.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK002/WEEK002.md) to read the lesson and see the code.
+
+## Lesson 1314: Assembler from Zero (Linux Edition) Course (Week 3: Chapter 3: Binary: counting with two digits)
+This lesson will teach read a binary number, write any number in binary, say how many numbers fit into 8, 16, 32 and 64 bits, and name the bits of a byte.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK003/WEEK003.md) to read the lesson and see the code.
+
+## Lesson 1315: Assembler from Zero (Linux Edition) Course (Week 4: Chapter 4: Hex: binary for people)
+This lesson will teach read and write hex numbers, turn hex into binary without calculating, and read a dump of memory.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK004/WEEK004.md) to read the lesson and see the code.
+
+## Lesson 1316: Assembler from Zero (Linux Edition) Course (Week 5: Chapter 5: Gates: switches that decide (Part 1 of 2))
+This lesson will teach build a NOT and a NAND gate from transistors, read the table of a gate, build AND, OR and XOR from nothing but NAND, and explain how a circuit chooses between two inputs.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK005/WEEK005.md) to read the lesson and see the code.
+
+## Lesson 1317: Assembler from Zero (Linux Edition) Course (Week 6: Chapter 5: Gates: switches that decide (Part 2 of 2))
+This lesson will teach build a NOT and a NAND gate from transistors, read the table of a gate, build AND, OR and XOR from nothing but NAND, and explain how a circuit chooses between two inputs.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK006/WEEK006.md) to read the lesson and see the code.
+
+## Lesson 1318: Assembler from Zero (Linux Edition) Course (Week 7: Chapter 6: A machine that adds)
+This lesson will teach add two binary numbers on paper, build a circuit that adds, explain what a carry is, and what happens when a number gets too large, and say what the ALU of a processor does.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK007/WEEK007.md) to read the lesson and see the code.
+
+## Lesson 1319: Assembler from Zero (Linux Edition) Course (Week 8: Chapter 7: A machine that remembers)
+This lesson will teach explain how two gates can hold a bit, explain what the clock of a processor does, and say what a register is made of.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK008/WEEK008.md) to read the lesson and see the code.
+
+## Lesson 1320: Assembler from Zero (Linux Edition) Course (Week 9: Chapter 8: Memory, byte by byte)
+This lesson will teach explain how main memory keeps a bit, explain how an address finds its byte, say in which order the bytes of a number lie in memory, and say why memory does not know what its bytes mean.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK009/WEEK009.md) to read the lesson and see the code.
+
+## Lesson 1321: Assembler from Zero (Linux Edition) Course (Week 10: Chapter 9: The processor, step by step (Part 1 of 2))
+This lesson will teach name the parts of a processor and say what each one does, follow three real instructions byte by byte, name the sixteen registers, and explain what `rip`, `rsp` and the flags are for.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK010/WEEK010.md) to read the lesson and see the code.
+
+## Lesson 1322: Assembler from Zero (Linux Edition) Course (Week 11: Chapter 9: The processor, step by step (Part 2 of 2))
+This lesson will teach name the parts of a processor and say what each one does, follow three real instructions byte by byte, name the sixteen registers, and explain what `rip`, `rsp` and the flags are for.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK011/WEEK011.md) to read the lesson and see the code.
+
+## Lesson 1323: Assembler from Zero (Linux Edition) Course (Week 12: Chapter 10: Why memory is slow and processors are fast)
+This lesson will teach explain why memory is slow and what a cache does, say what a cache line is, explain how a processor works on many instructions at once, and measure the speed of memory yourself.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK012/WEEK012.md) to read the lesson and see the code.
+
+## Lesson 1324: Assembler from Zero (Linux Edition) Course (Week 13: Chapter 11: Linux, memory and your program (Part 1 of 2))
+This lesson will teach say what an operating system does and how a program asks it for something, turn an address of your program into a real place in memory, say what lies in the sections, on the stack and on the heap, and follow `push`, `pop`, `call` and `ret` in memory.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK013/WEEK013.md) to read the lesson and see the code.
+
+## Lesson 1325: Assembler from Zero (Linux Edition) Course (Week 14: Chapter 11: Linux, memory and your program (Part 2 of 2))
+This lesson will teach say what an operating system does and how a program asks it for something, turn an address of your program into a real place in memory, say what lies in the sections, on the stack and on the heap, and follow `push`, `pop`, `call` and `ret` in memory.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK014/WEEK014.md) to read the lesson and see the code.
+
+## Lesson 1326: Assembler from Zero (Linux Edition) Course (Week 15: Chapter 12: Your first program (Part 1 of 2))
+This lesson will teach write a program, build it and run it, explain what `mov` and `ret` do, say which number stands in a box after every line, run a program one instruction at a time in the debugger, and read the messages of NASM and repair a broken program.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK015/WEEK015.md) to read the lesson and see the code.
+
+## Lesson 1327: Assembler from Zero (Linux Edition) Course (Week 16: Chapter 12: Your first program (Part 2 of 2))
+This lesson will teach write a program, build it and run it, explain what `mov` and `ret` do, say which number stands in a box after every line, run a program one instruction at a time in the debugger, and read the messages of NASM and repair a broken program.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK016/WEEK016.md) to read the lesson and see the code.
+
+## Lesson 1328: Assembler from Zero (Linux Edition) Course (Week 17: Chapter 13: Every register and all of its names)
+This lesson will teach name all sixteen registers in every size, say which bits `rax`, `eax`, `ax`, `al` and `ah` mean, say what happens to the rest of a register when you write a part of it, and choose the right size for a number.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK017/WEEK017.md) to read the lesson and see the code.
+
+## Lesson 1329: Assembler from Zero (Linux Edition) Course (Week 18: Chapter 14: How an instruction becomes bytes)
+This lesson will teach take the bytes of an instruction apart, read a ModRM byte and a REX byte, write a small program without NASM’s help, and explain why some instructions are shorter than others.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK018/WEEK018.md) to read the lesson and see the code.
+
+## Lesson 1330: Assembler from Zero (Linux Edition) Course (Week 19: Chapter 15: Adding and subtracting)
+This lesson will teach add and subtract with registers and numbers, use `inc`, `dec` and `neg`, trace a program that calculates, and say what happens when a number leaves its box.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK019/WEEK019.md) to read the lesson and see the code.
+
+## Lesson 1331: Assembler from Zero (Linux Edition) Course (Week 20: Chapter 16: Numbers below zero)
+This lesson will teach explain how a computer stores numbers below zero, turn a number into its negative on paper, say which numbers fit into 8, 16, 32 and 64 bits with a sign, and use `neg`, `movsx` and `movzx`.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK020/WEEK020.md) to read the lesson and see the code.
+
+## Lesson 1332: Assembler from Zero (Linux Edition) Course (Week 21: Chapter 17: Flags: what the processor remembers about a result (Part 1 of 2))
+This lesson will teach name the four most important flags, say how each one is made from the gates, say which flags an addition or a subtraction sets, and explain the difference between carry and overflow.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK021/WEEK021.md) to read the lesson and see the code.
+
+## Lesson 1333: Assembler from Zero (Linux Edition) Course (Week 22: Chapter 17: Flags: what the processor remembers about a result (Part 2 of 2))
+This lesson will teach name the four most important flags, say how each one is made from the gates, say which flags an addition or a subtraction sets, and explain the difference between carry and overflow.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK022/WEEK022.md) to read the lesson and see the code.
+
+## Lesson 1334: Assembler from Zero (Linux Edition) Course (Week 23: Chapter 18: Looking inside with the debugger)
+This lesson will teach start a program in the debugger, run it one instruction at a time, look at registers, flags, memory and the stack, and find the place where a program crashed.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK023/WEEK023.md) to read the lesson and see the code.
+
+## Lesson 1335: Assembler from Zero (Linux Edition) Course (Week 24: Chapter 19: Reading and writing memory (Part 1 of 2))
+This lesson will teach put numbers into memory with a name, read them, change them and write them back, say what the square brackets do, and choose between a register and memory.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK024/WEEK024.md) to read the lesson and see the code.
+
+## Lesson 1336: Assembler from Zero (Linux Edition) Course (Week 25: Chapter 19: Reading and writing memory (Part 2 of 2))
+This lesson will teach put numbers into memory with a name, read them, change them and write them back, say what the square brackets do, and choose between a register and memory.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK025/WEEK025.md) to read the lesson and see the code.
+
+## Lesson 1337: Assembler from Zero (Linux Edition) Course (Week 26: Chapter 20: Multiplying and dividing (Part 1 of 2))
+This lesson will teach multiply with `imul`, divide with `div` and use what is left over, explain why `edx` must be prepared, and say why a division by zero ends your program.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK026/WEEK026.md) to read the lesson and see the code.
+
+## Lesson 1338: Assembler from Zero (Linux Edition) Course (Week 27: Chapter 20: Multiplying and dividing (Part 2 of 2))
+This lesson will teach multiply with `imul`, divide with `div` and use what is left over, explain why `edx` must be prepared, and say why a division by zero ends your program.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK027/WEEK027.md) to read the lesson and see the code.
+
+## Lesson 1339: Assembler from Zero (Linux Edition) Course (Week 28: Chapter 21: Bits: and, or, xor, not and shifts (Part 1 of 2))
+This lesson will teach take single bits out of a number and put them in, use masks, multiply and divide with shifts, and store several small things in one number.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK028/WEEK028.md) to read the lesson and see the code.
+
+## Lesson 1340: Assembler from Zero (Linux Edition) Course (Week 29: Chapter 21: Bits: and, or, xor, not and shifts (Part 2 of 2))
+This lesson will teach take single bits out of a number and put them in, use masks, multiply and divide with shifts, and store several small things in one number.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK029/WEEK029.md) to read the lesson and see the code.
+
+## Lesson 1341: Assembler from Zero (Linux Edition) Course (Week 30: Chapter 22: Comparing and jumping (Part 1 of 2))
+This lesson will teach jump to another line, always or only sometimes, compare numbers with a sign and without one, write “if”, “else”, “and” and “or”, and keep a number between two limits.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK030/WEEK030.md) to read the lesson and see the code.
+
+## Lesson 1342: Assembler from Zero (Linux Edition) Course (Week 31: Chapter 22: Comparing and jumping (Part 2 of 2))
+This lesson will teach jump to another line, always or only sometimes, compare numbers with a sign and without one, write “if”, “else”, “and” and “or”, and keep a number between two limits.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK031/WEEK031.md) to read the lesson and see the code.
+
+## Lesson 1343: Assembler from Zero (Linux Edition) Course (Week 32: Chapter 23: Loops)
+This lesson will teach repeat a part of a program, say which four things every loop needs, count up, count down, and stop at something you don’t know before, and put one loop into another and draw a room.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK032/WEEK032.md) to read the lesson and see the code.
+
+## Lesson 1344: Assembler from Zero (Linux Edition) Course (Week 33: Chapter 24: The stack, byte by byte (Part 1 of 2))
+This lesson will teach say exactly what `push` and `pop` do, byte by byte, use the stack to keep numbers safe and to turn an order around, make room on the stack for your own data, and explain what a stack overflow is.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK033/WEEK033.md) to read the lesson and see the code.
+
+## Lesson 1345: Assembler from Zero (Linux Edition) Course (Week 34: Chapter 24: The stack, byte by byte (Part 2 of 2))
+This lesson will teach say exactly what `push` and `pop` do, byte by byte, use the stack to keep numbers safe and to turn an order around, make room on the stack for your own data, and explain what a stack overflow is.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK034/WEEK034.md) to read the lesson and see the code.
+
+## Lesson 1346: Assembler from Zero (Linux Edition) Course (Week 35: Chapter 25: Functions: call and ret)
+This lesson will teach write a function and call it, follow the return address on the stack, give numbers to a function and get one back, and read every program of this book from the first line to the last.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK035/WEEK035.md) to read the lesson and see the code.
+
+## Lesson 1347: Assembler from Zero (Linux Edition) Course (Week 36: Chapter 26: Frames: where a function keeps its things (Part 1 of 2))
+This lesson will teach give a function room for its own numbers, use `rbp` as a fixed point, explain how one function can change the numbers of another one, and see how a list can destroy what lies next to it.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK036/WEEK036.md) to read the lesson and see the code.
+
+## Lesson 1348: Assembler from Zero (Linux Edition) Course (Week 37: Chapter 26: Frames: where a function keeps its things (Part 2 of 2))
+This lesson will teach give a function room for its own numbers, use `rbp` as a fixed point, explain how one function can change the numbers of another one, and see how a list can destroy what lies next to it.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK037/WEEK037.md) to read the lesson and see the code.
+
+## Lesson 1349: Assembler from Zero (Linux Edition) Course (Week 38: Chapter 27: The rules for calling Linux (Part 1 of 2))
+This lesson will teach name the registers for the parameters, in the right order, say which registers a function may change, and which not, explain every number behind `sub rsp`, and call any function of the C library.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK038/WEEK038.md) to read the lesson and see the code.
+
+## Lesson 1350: Assembler from Zero (Linux Edition) Course (Week 39: Chapter 27: The rules for calling Linux (Part 2 of 2))
+This lesson will teach name the registers for the parameters, in the right order, say which registers a function may change, and which not, explain every number behind `sub rsp`, and call any function of the C library.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK039/WEEK039.md) to read the lesson and see the code.
+
+## Lesson 1351: Assembler from Zero (Linux Edition) Course (Week 40: Chapter 28: Text on the screen)
+This lesson will teach use the holes in the text of `printf`, write text without any library, straight to the system, find the length of a text, and write in color and draw with letters.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK040/WEEK040.md) to read the lesson and see the code.
+
+## Lesson 1352: Assembler from Zero (Linux Edition) Course (Week 41: Chapter 29: Input from the keyboard)
+This lesson will teach tell the way of a key from your finger to your program, read numbers with `scanf`, and check if it worked, read a line of text without ever writing too much, and turn digits into a number by hand.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK041/WEEK041.md) to read the lesson and see the code.
+
+## Lesson 1353: Assembler from Zero (Linux Edition) Course (Week 42: Chapter 30: Functions that call themselves)
+This lesson will teach explain how a function can call itself, find the smallest case and the smaller task, follow the way down and the way up on the stack, and say when recursion is a good idea, and when a loop is better.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK042/WEEK042.md) to read the lesson and see the code.
+
+## Lesson 1354: Assembler from Zero (Linux Edition) Course (Week 43: Chapter 31: Project: guess the number)
+This lesson will teach plan a program before you write it, make numbers that look like chance, build a game in small steps that always run, and find a number between 1 and 100 with seven questions.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK043/WEEK043.md) to read the lesson and see the code.
+
+## Lesson 1355: Assembler from Zero (Linux Edition) Course (Week 44: Chapter 32: Finding mistakes like a professional)
+This lesson will teach find a mistake with seven steps, and not by luck, stop a program exactly in the round that interests you, catch the instruction that changes a register, and write a program that tests your program.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK044/WEEK044.md) to read the lesson and see the code.
+
+## Lesson 1356: Assembler from Zero (Linux Edition) Course (Week 45: Chapter 33: Project: a text adventure (Part 1 of 2))
+This lesson will teach build a program with seven functions, store a whole world in tables, explain why a good engine knows nothing about the world, and make the world larger without touching the code.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK045/WEEK045.md) to read the lesson and see the code.
+
+## Lesson 1357: Assembler from Zero (Linux Edition) Course (Week 46: Chapter 33: Project: a text adventure (Part 2 of 2))
+This lesson will teach build a program with seven functions, store a whole world in tables, explain why a good engine knows nothing about the world, and make the world larger without touching the code.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK046/WEEK046.md) to read the lesson and see the code.
+
+## Lesson 1358: Assembler from Zero (Linux Edition) Course (Week 47: Chapter 34: Lists of numbers)
+This lesson will teach store many numbers in one list, and find each one with a calculation, choose the right step for bytes, words, dwords and qwords, walk through a list, search in it and insert something, and put a map with rows and columns into memory.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK047/WEEK047.md) to read the lesson and see the code.
+
+## Lesson 1359: Assembler from Zero (Linux Edition) Course (Week 48: Chapter 35: Text: ASCII, UTF-8 and UTF-16)
+This lesson will teach explain ASCII, UTF-8 and UTF-16 bit by bit, change, compare and search texts, turn a number into text with your own function, and say how long a text is, and why there are two answers.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK048/WEEK048.md) to read the lesson and see the code.
+
+## Lesson 1360: Assembler from Zero (Linux Edition) Course (Week 49: Chapter 36: Structs: things with several parts)
+This lesson will teach put different data of one thing together, give names to distances, and let NASM count them, explain why a struct sometimes has empty bytes, and let every enemy have its own behavior.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK049/WEEK049.md) to read the lesson and see the code.
+
+## Lesson 1361: Assembler from Zero (Linux Edition) Course (Week 50: Chapter 37: Pages: asking Linux for memory)
+This lesson will teach explain what an address really is, down to the memory chip, cut an address into its five parts, ask the system for memory and give it back, and write a function into memory while the program runs, and call it.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK050/WEEK050.md) to read the lesson and see the code.
+
+## Lesson 1362: Assembler from Zero (Linux Edition) Course (Week 51: Chapter 38: The heap)
+This lesson will teach ask for a room of any size while the program runs, say who owns a room, and when it must be given back, build a list that grows by itself, and recognize the four classic mistakes with memory.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK051/WEEK051.md) to read the lesson and see the code.
+
+## Lesson 1363: Assembler from Zero (Linux Edition) Course (Week 52: Chapter 39: Build your own heap (Part 1 of 2))
+This lesson will teach write a tiny heap in a dozen instructions, explain what lies in front of every room, cut free pieces and glue them together again, and say why games like to throw everything away at once.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK052/WEEK052.md) to read the lesson and see the code.
+
+## Lesson 1364: Assembler from Zero (Linux Edition) Course (Week 53: Chapter 39: Build your own heap (Part 2 of 2))
+This lesson will teach write a tiny heap in a dozen instructions, explain what lies in front of every room, cut free pieces and glue them together again, and say why games like to throw everything away at once.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK053/WEEK053.md) to read the lesson and see the code.
+
+## Lesson 1365: Assembler from Zero (Linux Edition) Course (Week 54: Chapter 40: Reading and writing files)
+This lesson will teach write data into a file and read it again, look into any file byte by byte, with your own tool, load a whole file, whatever its size is, and keep a high score, and load a level.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK054/WEEK054.md) to read the lesson and see the code.
+
+## Lesson 1366: Assembler from Zero (Linux Edition) Course (Week 55: Chapter 41: Linked lists, trees and hash tables (Part 1 of 2))
+This lesson will teach build a chain in which nothing has to be moved, build a tree that is always sorted, turn a word into a place, and find it with one look, and choose the right form for your data.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK055/WEEK055.md) to read the lesson and see the code.
+
+## Lesson 1367: Assembler from Zero (Linux Edition) Course (Week 56: Chapter 41: Linked lists, trees and hash tables (Part 2 of 2))
+This lesson will teach build a chain in which nothing has to be moved, build a tree that is always sorted, turn a word into a place, and find it with one look, and choose the right form for your data.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK056/WEEK056.md) to read the lesson and see the code.
+
+## Lesson 1368: Assembler from Zero (Linux Edition) Course (Week 57: Chapter 42: Sorting, searching and speed (Part 1 of 2))
+This lesson will teach sort a list in two very different ways, count the steps of a program and say how it grows, find a number among a million with twenty questions, and choose the right way for a game.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK057/WEEK057.md) to read the lesson and see the code.
+
+## Lesson 1369: Assembler from Zero (Linux Edition) Course (Week 58: Chapter 42: Sorting, searching and speed (Part 2 of 2))
+This lesson will teach sort a list in two very different ways, count the steps of a program and say how it grows, find a number among a million with twenty questions, and choose the right way for a game.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK058/WEEK058.md) to read the lesson and see the code.
+
+## Lesson 1370: Assembler from Zero (Linux Edition) Course (Week 59: Chapter 43: Numbers with a point, bit by bit (Part 1 of 2))
+This lesson will teach cut a number with a point into sign, exponent and fraction, calculate with the xmm registers, say why ten times 0.1 is not 1, and convert between whole numbers and floats without surprises.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK059/WEEK059.md) to read the lesson and see the code.
+
+## Lesson 1371: Assembler from Zero (Linux Edition) Course (Week 60: Chapter 43: Numbers with a point, bit by bit (Part 2 of 2))
+This lesson will teach cut a number with a point into sign, exponent and fraction, calculate with the xmm registers, say why ten times 0.1 is not 1, and convert between whole numbers and floats without surprises.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK060/WEEK060.md) to read the lesson and see the code.
+
+## Lesson 1372: Assembler from Zero (Linux Edition) Course (Week 61: Chapter 44: Many numbers at once: SSE (Part 1 of 2))
+This lesson will teach add four numbers with one instruction, put data in memory so that the processor likes it, make a picture brighter without a single jump, and measure how much faster your program became.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK061/WEEK061.md) to read the lesson and see the code.
+
+## Lesson 1373: Assembler from Zero (Linux Edition) Course (Week 62: Chapter 44: Many numbers at once: SSE (Part 2 of 2))
+This lesson will teach add four numbers with one instruction, put data in memory so that the processor likes it, make a picture brighter without a single jump, and measure how much faster your program became.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK062/WEEK062.md) to read the lesson and see the code.
+
+## Lesson 1374: Assembler from Zero (Linux Edition) Course (Week 63: Chapter 45: Several things at once: threads (Part 1 of 2))
+This lesson will teach start a second worker inside your program, see with your own eyes how steps get lost, protect data with one single instruction, and load a level while the game goes on.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK063/WEEK063.md) to read the lesson and see the code.
+
+## Lesson 1375: Assembler from Zero (Linux Edition) Course (Week 64: Chapter 45: Several things at once: threads (Part 2 of 2))
+This lesson will teach start a second worker inside your program, see with your own eyes how steps get lost, protect data with one single instruction, and load a level while the game goes on.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK064/WEEK064.md) to read the lesson and see the code.
+
+## Lesson 1376: Assembler from Zero (Linux Edition) Course (Week 65: Chapter 46: Inside a program file)
+This lesson will teach read the first bytes of a program, say what the linker does, byte by byte, list the sections of your own program from inside, and follow the way from the file to the first instruction.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK065/WEEK065.md) to read the lesson and see the code.
+
+## Lesson 1377: Assembler from Zero (Linux Edition) Course (Week 66: Chapter 47: A window with raylib (Part 1 of 2))
+This lesson will teach open a window of your own, say what happens sixty times per second, mix any color out of three bytes, and draw a picture from a list in memory.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK066/WEEK066.md) to read the lesson and see the code.
+
+## Lesson 1378: Assembler from Zero (Linux Edition) Course (Week 67: Chapter 47: A window with raylib (Part 2 of 2))
+This lesson will teach open a window of your own, say what happens sixty times per second, mix any color out of three bytes, and draw a picture from a list in memory.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK067/WEEK067.md) to read the lesson and see the code.
+
+## Lesson 1379: Assembler from Zero (Linux Edition) Course (Week 68: Chapter 48: Time, keys and movement)
+This lesson will teach move things with a speed in pixels per second, ask for keys in two different ways, use a timer for everything that needs a pause, and build a jump out of two additions.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK068/WEEK068.md) to read the lesson and see the code.
+
+## Lesson 1380: Assembler from Zero (Linux Edition) Course (Week 69: Chapter 49: Project: a 2D game (Part 1 of 2))
+This lesson will teach build a complete game out of small functions, make a map from letters, stop the player at walls, and let them slide along, and let guards walk, and end the game in the right way.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK069/WEEK069.md) to read the lesson and see the code.
+
+## Lesson 1381: Assembler from Zero (Linux Edition) Course (Week 70: Chapter 49: Project: a 2D game (Part 2 of 2))
+This lesson will teach build a complete game out of small functions, make a map from letters, stop the player at walls, and let them slide along, and let guards walk, and end the game in the right way.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK070/WEEK070.md) to read the lesson and see the code.
+
+## Lesson 1382: Assembler from Zero (Linux Edition) Course (Week 71: Chapter 50: The plan of the engine)
+This lesson will teach see the whole plan of a 3D engine on one page, split a program into several files that work together, write a script that builds everything with one command, and open a window with the first part of your engine.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK071/WEEK071.md) to read the lesson and see the code.
+
+## Lesson 1383: Assembler from Zero (Linux Edition) Course (Week 72: Chapter 51: Angles, sine and cosine from zero (Part 1 of 2))
+This lesson will teach say every direction with one number, explain sine and cosine with a circle, calculate a sine with nothing but plus and times, and find the angle from an enemy to the player.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK072/WEEK072.md) to read the lesson and see the code.
+
+## Lesson 1384: Assembler from Zero (Linux Edition) Course (Week 73: Chapter 51: Angles, sine and cosine from zero (Part 2 of 2))
+This lesson will teach say every direction with one number, explain sine and cosine with a circle, calculate a sine with nothing but plus and times, and find the angle from an enemy to the player.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK073/WEEK073.md) to read the lesson and see the code.
+
+## Lesson 1385: Assembler from Zero (Linux Edition) Course (Week 74: Chapter 52: Vectors: arrows made of numbers)
+This lesson will teach say what a vector is, and calculate with it, measure how long an arrow is, find out whether an enemy looks at you, and tell left from right with one multiplication more.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK074/WEEK074.md) to read the lesson and see the code.
+
+## Lesson 1386: Assembler from Zero (Linux Edition) Course (Week 75: Chapter 53: How 3D becomes a flat picture (Part 1 of 2))
+This lesson will teach explain why far things look small, with one division, turn a place on the map into a point on the screen, draw a cube and walk around it, and say what the graphics card gets from you.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK075/WEEK075.md) to read the lesson and see the code.
+
+## Lesson 1387: Assembler from Zero (Linux Edition) Course (Week 76: Chapter 53: How 3D becomes a flat picture (Part 2 of 2))
+This lesson will teach explain why far things look small, with one division, turn a place on the map into a point on the screen, draw a cube and walk around it, and say what the graphics card gets from you.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK076/WEEK076.md) to read the lesson and see the code.
+
+## Lesson 1388: Assembler from Zero (Linux Edition) Course (Week 77: Chapter 54: The WAD file and its lumps)
+This lesson will teach say how a WAD file is built, byte by byte, read the directory of a WAD, turn a name into a single number, and compare it at once, and refuse files that lie to you.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK077/WEEK077.md) to read the lesson and see the code.
+
+## Lesson 1389: Assembler from Zero (Linux Edition) Course (Week 78: Chapter 55: The map: points, lines, sides and sectors (Part 1 of 2))
+This lesson will teach say what vertexes, linedefs, sidedefs, sectors and things are, read all five lists with one single function, draw a map from above, and let the map stand up.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK078/WEEK078.md) to read the lesson and see the code.
+
+## Lesson 1390: Assembler from Zero (Linux Edition) Course (Week 79: Chapter 55: The map: points, lines, sides and sectors (Part 2 of 2))
+This lesson will teach say what vertexes, linedefs, sidedefs, sectors and things are, read all five lists with one single function, draw a map from above, and let the map stand up.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK079/WEEK079.md) to read the lesson and see the code.
+
+## Lesson 1391: Assembler from Zero (Linux Edition) Course (Week 80: Chapter 56: Colors, patches and textures)
+This lesson will teach explain how 256 colors can be enough, paint a picture from columns and posts, put a wall picture together from patches, and send a picture to the graphics card.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK080/WEEK080.md) to read the lesson and see the code.
+
+## Lesson 1392: Assembler from Zero (Linux Edition) Course (Week 81: Chapter 57: Walls (Part 1 of 2))
+This lesson will teach say what the graphics card wants to know about a corner, lay a picture on a wall, once or a hundred times, cut a line of the map into its three pieces, and open a door by changing one single number.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK081/WEEK081.md) to read the lesson and see the code.
+
+## Lesson 1393: Assembler from Zero (Linux Edition) Course (Week 82: Chapter 57: Walls (Part 2 of 2))
+This lesson will teach say what the graphics card wants to know about a corner, lay a picture on a wall, once or a hundred times, cut a line of the map into its three pieces, and open a door by changing one single number.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK082/WEEK082.md) to read the lesson and see the code.
+
+## Lesson 1394: Assembler from Zero (Linux Edition) Course (Week 83: Chapter 58: Floors and ceilings (Part 1 of 2))
+This lesson will teach say what convex means, and why the card needs it, read a tree of cuts, cut a shape along a line, and ask in which room you are, and get the answer in a few steps.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK083/WEEK083.md) to read the lesson and see the code.
+
+## Lesson 1395: Assembler from Zero (Linux Edition) Course (Week 84: Chapter 58: Floors and ceilings (Part 2 of 2))
+This lesson will teach say what convex means, and why the card needs it, read a tree of cuts, cut a shape along a line, and ask in which room you are, and get the answer in a few steps.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK084/WEEK084.md) to read the lesson and see the code.
+
+## Lesson 1396: Assembler from Zero (Linux Edition) Course (Week 85: Chapter 59: Light and shaders)
+This lesson will teach say what a graphics card is, and why it is so quick, write a small program for it, make far things dark and near ones bright, and build fog, night vision and flickering lamps.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK085/WEEK085.md) to read the lesson and see the code.
+
+## Lesson 1397: Assembler from Zero (Linux Edition) Course (Week 86: Chapter 60: Looking and walking)
+This lesson will teach turn two keys into one number, walk forward and sideways from an angle, explain why games go too fast on a diagonal, and prevent it, and read the mouse.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK086/WEEK086.md) to read the lesson and see the code.
+
+## Lesson 1398: Assembler from Zero (Linux Edition) Course (Week 87: Chapter 61: Walls that stop you, and stairs)
+This lesson will teach find the place on a wall that is nearest, say whether a body fits between a floor and a ceiling, slide along a wall instead of sticking to it, and let things fall like in reality.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK087/WEEK087.md) to read the lesson and see the code.
+
+## Lesson 1399: Assembler from Zero (Linux Edition) Course (Week 88: Chapter 62: Doors and lifts (Part 1 of 2))
+This lesson will teach find what a straight line hits first, use the same function for hands, eyes and bullets, move doors and lifts with a small state machine, and run actions that somebody chose in the editor.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK088/WEEK088.md) to read the lesson and see the code.
+
+## Lesson 1400: Assembler from Zero (Linux Edition) Course (Week 89: Chapter 62: Doors and lifts (Part 2 of 2))
+This lesson will teach find what a straight line hits first, use the same function for hands, eyes and bullets, move doors and lifts with a small state machine, and run actions that somebody chose in the editor.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK089/WEEK089.md) to read the lesson and see the code.
+
+## Lesson 1401: Assembler from Zero (Linux Edition) Course (Week 90: Chapter 63: Things: pictures that face you (Part 1 of 2))
+This lesson will teach explain why a flat picture always faces you, describe all kinds of things in one table, choose one of eight pictures from two angles, and add things to a world while it runs.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK090/WEEK090.md) to read the lesson and see the code.
+
+## Lesson 1402: Assembler from Zero (Linux Edition) Course (Week 91: Chapter 63: Things: pictures that face you (Part 2 of 2))
+This lesson will teach explain why a flat picture always faces you, describe all kinds of things in one table, choose one of eight pictures from two angles, and add things to a world while it runs.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK091/WEEK091.md) to read the lesson and see the code.
+
+## Lesson 1403: Assembler from Zero (Linux Edition) Course (Week 92: Chapter 64: A weapon)
+This lesson will teach find out who is in the way of a bullet, describe weapons as rows of a table, make a weapon wait until it is ready, and draw flat pictures over the world.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK092/WEEK092.md) to read the lesson and see the code.
+
+## Lesson 1404: Assembler from Zero (Linux Edition) Course (Week 93: Chapter 65: An enemy that thinks (Part 1 of 2))
+This lesson will teach build a mind out of states, let somebody see, hear and forget, give the player a fair chance, and explain why simple rules look clever.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK093/WEEK093.md) to read the lesson and see the code.
+
+## Lesson 1405: Assembler from Zero (Linux Edition) Course (Week 94: Chapter 65: An enemy that thinks (Part 2 of 2))
+This lesson will teach build a mind out of states, let somebody see, hear and forget, give the player a fair chance, and explain why simple rules look clever.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK094/WEEK094.md) to read the lesson and see the code.
+
+## Lesson 1406: Assembler from Zero (Linux Edition) Course (Week 95: Chapter 66: Health, damage and the end of a level)
+This lesson will teach let the player take items, write numbers and text with pictures, begin, win, lose and repeat a level, and put the whole game into two calls.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK095/WEEK095.md) to read the lesson and see the code.
+
+## Lesson 1407: Assembler from Zero (Linux Edition) Course (Week 96: Chapter 67: Sound and music)
+This lesson will teach explain how a sound becomes a list of numbers, read a sound from a WAD, make a tone out of a sine, and play music without waiting for it.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK096/WEEK096.md) to read the lesson and see the code.
+
+## Lesson 1408: Assembler from Zero (Linux Edition) Course (Week 97: Chapter 68: A tour of the real FighterVex)
+This lesson will teach find your way in 23,000 lines of assembler, explain how a large map stays quick, say how four computers play in the same world, and read code that you didn’t write.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK097/WEEK097.md) to read the lesson and see the code.
+
+## Lesson 1409: Assembler from Zero (Linux Edition) Course (Week 98: Chapter 69: Ultimate Doom Builder, OTEX and Freedoom)
+This lesson will teach say which program does what: editor, WADs, engine, set up Ultimate Doom Builder, find textures by their names, and explain what you may do with the work of others.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK098/WEEK098.md) to read the lesson and see the code.
+
+## Lesson 1410: Assembler from Zero (Linux Edition) Course (Week 99: Chapter 70: A first room)
+This lesson will teach draw a sector, set height, light and textures, set the start of the player, and play your own map in your own engine.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK099/WEEK099.md) to read the lesson and see the code.
+
+## Lesson 1411: Assembler from Zero (Linux Edition) Course (Week 100: Chapter 71: A second room, a door and stairs (Part 1 of 2))
+This lesson will teach connect two rooms, build a door with one command, build stairs that you can walk up, and cut a window into a wall.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK100/WEEK100.md) to read the lesson and see the code.
+
+## Lesson 1412: Assembler from Zero (Linux Edition) Course (Week 101: Chapter 71: A second room, a door and stairs (Part 2 of 2))
+This lesson will teach connect two rooms, build a door with one command, build stairs that you can walk up, and cut a window into a wall.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK101/WEEK101.md) to read the lesson and see the code.
+
+## Lesson 1413: Assembler from Zero (Linux Edition) Course (Week 102: Chapter 72: Items, an enemy, light and the exit (Part 1 of 2))
+This lesson will teach place weapons, ammunition and health, place enemies so that a fight is fair, guide the player with light, and build the exit.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK102/WEEK102.md) to read the lesson and see the code.
+
+## Lesson 1414: Assembler from Zero (Linux Edition) Course (Week 103: Chapter 72: Items, an enemy, light and the exit (Part 2 of 2))
+This lesson will teach place weapons, ammunition and health, place enemies so that a fight is fair, guide the player with light, and build the exit.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK103/WEEK103.md) to read the lesson and see the code.
+
+## Lesson 1415: Assembler from Zero (Linux Edition) Course (Week 104: Chapter 73: Testing the map in your own engine)
+This lesson will teach test a map like a professional, start your engine with any map, let a program of your own check a map, and see how far you have come.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK104/WEEK104.md) to read the lesson and see the code.
+
+# Assembler from Zero (Windows Edition) Course
+
+## Lesson 1416: Assembler from Zero (Windows Edition) Course (Week 1: Chapter 1: Your workshop)
+This lesson will teach install an assembler, a linker and an editor, use the terminal, turn a text file into a program and run it, and say what each tool does with your file.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK001/WEEK001.md) to read the lesson and see the code.
+
+## Lesson 1417: Assembler from Zero (Windows Edition) Course (Week 2: Chapter 2: Electricity and switches)
+This lesson will teach explain what electricity in a wire is, explain how a transistor works, down to the atoms, say what a bit is, and what it is not, and say why a computer uses exactly two states.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK002/WEEK002.md) to read the lesson and see the code.
+
+## Lesson 1418: Assembler from Zero (Windows Edition) Course (Week 3: Chapter 3: Binary: counting with two digits)
+This lesson will teach read a binary number, write any number in binary, say how many numbers fit into 8, 16, 32 and 64 bits, and name the bits of a byte.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK003/WEEK003.md) to read the lesson and see the code.
+
+## Lesson 1419: Assembler from Zero (Windows Edition) Course (Week 4: Chapter 4: Hex: binary for people)
+This lesson will teach read and write hex numbers, turn hex into binary without calculating, and read a dump of memory.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK004/WEEK004.md) to read the lesson and see the code.
+
+## Lesson 1420: Assembler from Zero (Windows Edition) Course (Week 5: Chapter 5: Gates: switches that decide (Part 1 of 2))
+This lesson will teach build a NOT and a NAND gate from transistors, read the table of a gate, build AND, OR and XOR from nothing but NAND, and explain how a circuit chooses between two inputs.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK005/WEEK005.md) to read the lesson and see the code.
+
+## Lesson 1421: Assembler from Zero (Windows Edition) Course (Week 6: Chapter 5: Gates: switches that decide (Part 2 of 2))
+This lesson will teach build a NOT and a NAND gate from transistors, read the table of a gate, build AND, OR and XOR from nothing but NAND, and explain how a circuit chooses between two inputs.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK006/WEEK006.md) to read the lesson and see the code.
+
+## Lesson 1422: Assembler from Zero (Windows Edition) Course (Week 7: Chapter 6: A machine that adds)
+This lesson will teach add two binary numbers on paper, build a circuit that adds, explain what a carry is, and what happens when a number gets too large, and say what the ALU of a processor does.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK007/WEEK007.md) to read the lesson and see the code.
+
+## Lesson 1423: Assembler from Zero (Windows Edition) Course (Week 8: Chapter 7: A machine that remembers)
+This lesson will teach explain how two gates can hold a bit, explain what the clock of a processor does, and say what a register is made of.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK008/WEEK008.md) to read the lesson and see the code.
+
+## Lesson 1424: Assembler from Zero (Windows Edition) Course (Week 9: Chapter 8: Memory, byte by byte)
+This lesson will teach explain how main memory keeps a bit, explain how an address finds its byte, say in which order the bytes of a number lie in memory, and say why memory does not know what its bytes mean.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK009/WEEK009.md) to read the lesson and see the code.
+
+## Lesson 1425: Assembler from Zero (Windows Edition) Course (Week 10: Chapter 9: The processor, step by step (Part 1 of 2))
+This lesson will teach name the parts of a processor and say what each one does, follow three real instructions byte by byte, name the sixteen registers, and explain what `rip`, `rsp` and the flags are for.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK010/WEEK010.md) to read the lesson and see the code.
+
+## Lesson 1426: Assembler from Zero (Windows Edition) Course (Week 11: Chapter 9: The processor, step by step (Part 2 of 2))
+This lesson will teach name the parts of a processor and say what each one does, follow three real instructions byte by byte, name the sixteen registers, and explain what `rip`, `rsp` and the flags are for.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK011/WEEK011.md) to read the lesson and see the code.
+
+## Lesson 1427: Assembler from Zero (Windows Edition) Course (Week 12: Chapter 10: Why memory is slow and processors are fast)
+This lesson will teach explain why memory is slow and what a cache does, say what a cache line is, explain how a processor works on many instructions at once, and measure the speed of memory yourself.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK012/WEEK012.md) to read the lesson and see the code.
+
+## Lesson 1428: Assembler from Zero (Windows Edition) Course (Week 13: Chapter 11: Windows, memory and your program (Part 1 of 2))
+This lesson will teach say what an operating system does and how a program asks it for something, turn an address of your program into a real place in memory, say what lies in the sections, on the stack and on the heap, and follow `push`, `pop`, `call` and `ret` in memory.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK013/WEEK013.md) to read the lesson and see the code.
+
+## Lesson 1429: Assembler from Zero (Windows Edition) Course (Week 14: Chapter 11: Windows, memory and your program (Part 2 of 2))
+This lesson will teach say what an operating system does and how a program asks it for something, turn an address of your program into a real place in memory, say what lies in the sections, on the stack and on the heap, and follow `push`, `pop`, `call` and `ret` in memory.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK014/WEEK014.md) to read the lesson and see the code.
+
+## Lesson 1430: Assembler from Zero (Windows Edition) Course (Week 15: Chapter 12: Your first program (Part 1 of 2))
+This lesson will teach write a program, build it and run it, explain what `mov` and `ret` do, say which number stands in a box after every line, run a program one instruction at a time in the debugger, and read the messages of NASM and repair a broken program.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK015/WEEK015.md) to read the lesson and see the code.
+
+## Lesson 1431: Assembler from Zero (Windows Edition) Course (Week 16: Chapter 12: Your first program (Part 2 of 2))
+This lesson will teach write a program, build it and run it, explain what `mov` and `ret` do, say which number stands in a box after every line, run a program one instruction at a time in the debugger, and read the messages of NASM and repair a broken program.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK016/WEEK016.md) to read the lesson and see the code.
+
+## Lesson 1432: Assembler from Zero (Windows Edition) Course (Week 17: Chapter 13: Every register and all of its names)
+This lesson will teach name all sixteen registers in every size, say which bits `rax`, `eax`, `ax`, `al` and `ah` mean, say what happens to the rest of a register when you write a part of it, and choose the right size for a number.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK017/WEEK017.md) to read the lesson and see the code.
+
+## Lesson 1433: Assembler from Zero (Windows Edition) Course (Week 18: Chapter 14: How an instruction becomes bytes)
+This lesson will teach take the bytes of an instruction apart, read a ModRM byte and a REX byte, write a small program without NASM’s help, and explain why some instructions are shorter than others.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK018/WEEK018.md) to read the lesson and see the code.
+
+## Lesson 1434: Assembler from Zero (Windows Edition) Course (Week 19: Chapter 15: Adding and subtracting)
+This lesson will teach add and subtract with registers and numbers, use `inc`, `dec` and `neg`, trace a program that calculates, and say what happens when a number leaves its box.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK019/WEEK019.md) to read the lesson and see the code.
+
+## Lesson 1435: Assembler from Zero (Windows Edition) Course (Week 20: Chapter 16: Numbers below zero)
+This lesson will teach explain how a computer stores numbers below zero, turn a number into its negative on paper, say which numbers fit into 8, 16, 32 and 64 bits with a sign, and use `neg`, `movsx` and `movzx`.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK020/WEEK020.md) to read the lesson and see the code.
+
+## Lesson 1436: Assembler from Zero (Windows Edition) Course (Week 21: Chapter 17: Flags: what the processor remembers about a result (Part 1 of 2))
+This lesson will teach name the four most important flags, say how each one is made from the gates, say which flags an addition or a subtraction sets, and explain the difference between carry and overflow.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK021/WEEK021.md) to read the lesson and see the code.
+
+## Lesson 1437: Assembler from Zero (Windows Edition) Course (Week 22: Chapter 17: Flags: what the processor remembers about a result (Part 2 of 2))
+This lesson will teach name the four most important flags, say how each one is made from the gates, say which flags an addition or a subtraction sets, and explain the difference between carry and overflow.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK022/WEEK022.md) to read the lesson and see the code.
+
+## Lesson 1438: Assembler from Zero (Windows Edition) Course (Week 23: Chapter 18: Looking inside with the debugger)
+This lesson will teach start a program in the debugger, run it one instruction at a time, look at registers, flags, memory and the stack, and find the place where a program crashed.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK023/WEEK023.md) to read the lesson and see the code.
+
+## Lesson 1439: Assembler from Zero (Windows Edition) Course (Week 24: Chapter 19: Reading and writing memory (Part 1 of 2))
+This lesson will teach put numbers into memory with a name, read them, change them and write them back, say what the square brackets do, and choose between a register and memory.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK024/WEEK024.md) to read the lesson and see the code.
+
+## Lesson 1440: Assembler from Zero (Windows Edition) Course (Week 25: Chapter 19: Reading and writing memory (Part 2 of 2))
+This lesson will teach put numbers into memory with a name, read them, change them and write them back, say what the square brackets do, and choose between a register and memory.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK025/WEEK025.md) to read the lesson and see the code.
+
+## Lesson 1441: Assembler from Zero (Windows Edition) Course (Week 26: Chapter 20: Multiplying and dividing (Part 1 of 2))
+This lesson will teach multiply with `imul`, divide with `div` and use what is left over, explain why `edx` must be prepared, and say why a division by zero ends your program.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK026/WEEK026.md) to read the lesson and see the code.
+
+## Lesson 1442: Assembler from Zero (Windows Edition) Course (Week 27: Chapter 20: Multiplying and dividing (Part 2 of 2))
+This lesson will teach multiply with `imul`, divide with `div` and use what is left over, explain why `edx` must be prepared, and say why a division by zero ends your program.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK027/WEEK027.md) to read the lesson and see the code.
+
+## Lesson 1443: Assembler from Zero (Windows Edition) Course (Week 28: Chapter 21: Bits: and, or, xor, not and shifts (Part 1 of 2))
+This lesson will teach take single bits out of a number and put them in, use masks, multiply and divide with shifts, and store several small things in one number.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK028/WEEK028.md) to read the lesson and see the code.
+
+## Lesson 1444: Assembler from Zero (Windows Edition) Course (Week 29: Chapter 21: Bits: and, or, xor, not and shifts (Part 2 of 2))
+This lesson will teach take single bits out of a number and put them in, use masks, multiply and divide with shifts, and store several small things in one number.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK029/WEEK029.md) to read the lesson and see the code.
+
+## Lesson 1445: Assembler from Zero (Windows Edition) Course (Week 30: Chapter 22: Comparing and jumping (Part 1 of 2))
+This lesson will teach jump to another line, always or only sometimes, compare numbers with a sign and without one, write “if”, “else”, “and” and “or”, and keep a number between two limits.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK030/WEEK030.md) to read the lesson and see the code.
+
+## Lesson 1446: Assembler from Zero (Windows Edition) Course (Week 31: Chapter 22: Comparing and jumping (Part 2 of 2))
+This lesson will teach jump to another line, always or only sometimes, compare numbers with a sign and without one, write “if”, “else”, “and” and “or”, and keep a number between two limits.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK031/WEEK031.md) to read the lesson and see the code.
+
+## Lesson 1447: Assembler from Zero (Windows Edition) Course (Week 32: Chapter 23: Loops)
+This lesson will teach repeat a part of a program, say which four things every loop needs, count up, count down, and stop at something you don’t know before, and put one loop into another and draw a room.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK032/WEEK032.md) to read the lesson and see the code.
+
+## Lesson 1448: Assembler from Zero (Windows Edition) Course (Week 33: Chapter 24: The stack, byte by byte (Part 1 of 2))
+This lesson will teach say exactly what `push` and `pop` do, byte by byte, use the stack to keep numbers safe and to turn an order around, make room on the stack for your own data, and explain what a stack overflow is.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK033/WEEK033.md) to read the lesson and see the code.
+
+## Lesson 1449: Assembler from Zero (Windows Edition) Course (Week 34: Chapter 24: The stack, byte by byte (Part 2 of 2))
+This lesson will teach say exactly what `push` and `pop` do, byte by byte, use the stack to keep numbers safe and to turn an order around, make room on the stack for your own data, and explain what a stack overflow is.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK034/WEEK034.md) to read the lesson and see the code.
+
+## Lesson 1450: Assembler from Zero (Windows Edition) Course (Week 35: Chapter 25: Functions: call and ret)
+This lesson will teach write a function and call it, follow the return address on the stack, give numbers to a function and get one back, and read every program of this book from the first line to the last.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK035/WEEK035.md) to read the lesson and see the code.
+
+## Lesson 1451: Assembler from Zero (Windows Edition) Course (Week 36: Chapter 26: Frames: where a function keeps its things (Part 1 of 2))
+This lesson will teach give a function room for its own numbers, use `rbp` as a fixed point, explain how one function can change the numbers of another one, and see how a list can destroy what lies next to it.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK036/WEEK036.md) to read the lesson and see the code.
+
+## Lesson 1452: Assembler from Zero (Windows Edition) Course (Week 37: Chapter 26: Frames: where a function keeps its things (Part 2 of 2))
+This lesson will teach give a function room for its own numbers, use `rbp` as a fixed point, explain how one function can change the numbers of another one, and see how a list can destroy what lies next to it.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK037/WEEK037.md) to read the lesson and see the code.
+
+## Lesson 1453: Assembler from Zero (Windows Edition) Course (Week 38: Chapter 27: The rules for calling Windows (Part 1 of 2))
+This lesson will teach name the registers for the parameters, in the right order, say which registers a function may change, and which not, explain every number behind `sub rsp`, and call any function of the C library.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK038/WEEK038.md) to read the lesson and see the code.
+
+## Lesson 1454: Assembler from Zero (Windows Edition) Course (Week 39: Chapter 27: The rules for calling Windows (Part 2 of 2))
+This lesson will teach name the registers for the parameters, in the right order, say which registers a function may change, and which not, explain every number behind `sub rsp`, and call any function of the C library.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK039/WEEK039.md) to read the lesson and see the code.
+
+## Lesson 1455: Assembler from Zero (Windows Edition) Course (Week 40: Chapter 28: Text on the screen)
+This lesson will teach use the holes in the text of `printf`, write text without any library, straight to the system, find the length of a text, and write in color and draw with letters.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK040/WEEK040.md) to read the lesson and see the code.
+
+## Lesson 1456: Assembler from Zero (Windows Edition) Course (Week 41: Chapter 29: Input from the keyboard)
+This lesson will teach tell the way of a key from your finger to your program, read numbers with `scanf`, and check if it worked, read a line of text without ever writing too much, and turn digits into a number by hand.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK041/WEEK041.md) to read the lesson and see the code.
+
+## Lesson 1457: Assembler from Zero (Windows Edition) Course (Week 42: Chapter 30: Functions that call themselves)
+This lesson will teach explain how a function can call itself, find the smallest case and the smaller task, follow the way down and the way up on the stack, and say when recursion is a good idea, and when a loop is better.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK042/WEEK042.md) to read the lesson and see the code.
+
+## Lesson 1458: Assembler from Zero (Windows Edition) Course (Week 43: Chapter 31: Project: guess the number)
+This lesson will teach plan a program before you write it, make numbers that look like chance, build a game in small steps that always run, and find a number between 1 and 100 with seven questions.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK043/WEEK043.md) to read the lesson and see the code.
+
+## Lesson 1459: Assembler from Zero (Windows Edition) Course (Week 44: Chapter 32: Finding mistakes like a professional)
+This lesson will teach find a mistake with seven steps, and not by luck, stop a program exactly in the round that interests you, catch the instruction that changes a register, and write a program that tests your program.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK044/WEEK044.md) to read the lesson and see the code.
+
+## Lesson 1460: Assembler from Zero (Windows Edition) Course (Week 45: Chapter 33: Project: a text adventure (Part 1 of 2))
+This lesson will teach build a program with seven functions, store a whole world in tables, explain why a good engine knows nothing about the world, and make the world larger without touching the code.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK045/WEEK045.md) to read the lesson and see the code.
+
+## Lesson 1461: Assembler from Zero (Windows Edition) Course (Week 46: Chapter 33: Project: a text adventure (Part 2 of 2))
+This lesson will teach build a program with seven functions, store a whole world in tables, explain why a good engine knows nothing about the world, and make the world larger without touching the code.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK046/WEEK046.md) to read the lesson and see the code.
+
+## Lesson 1462: Assembler from Zero (Windows Edition) Course (Week 47: Chapter 34: Lists of numbers)
+This lesson will teach store many numbers in one list, and find each one with a calculation, choose the right step for bytes, words, dwords and qwords, walk through a list, search in it and insert something, and put a map with rows and columns into memory.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK047/WEEK047.md) to read the lesson and see the code.
+
+## Lesson 1463: Assembler from Zero (Windows Edition) Course (Week 48: Chapter 35: Text: ASCII, UTF-8 and UTF-16)
+This lesson will teach explain ASCII, UTF-8 and UTF-16 bit by bit, change, compare and search texts, turn a number into text with your own function, and say how long a text is, and why there are two answers.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK048/WEEK048.md) to read the lesson and see the code.
+
+## Lesson 1464: Assembler from Zero (Windows Edition) Course (Week 49: Chapter 36: Structs: things with several parts)
+This lesson will teach put different data of one thing together, give names to distances, and let NASM count them, explain why a struct sometimes has empty bytes, and let every enemy have its own behavior.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK049/WEEK049.md) to read the lesson and see the code.
+
+## Lesson 1465: Assembler from Zero (Windows Edition) Course (Week 50: Chapter 37: Pages: asking Windows for memory)
+This lesson will teach explain what an address really is, down to the memory chip, cut an address into its five parts, ask the system for memory and give it back, and write a function into memory while the program runs, and call it.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK050/WEEK050.md) to read the lesson and see the code.
+
+## Lesson 1466: Assembler from Zero (Windows Edition) Course (Week 51: Chapter 38: The heap)
+This lesson will teach ask for a room of any size while the program runs, say who owns a room, and when it must be given back, build a list that grows by itself, and recognize the four classic mistakes with memory.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK051/WEEK051.md) to read the lesson and see the code.
+
+## Lesson 1467: Assembler from Zero (Windows Edition) Course (Week 52: Chapter 39: Build your own heap (Part 1 of 2))
+This lesson will teach write a tiny heap in a dozen instructions, explain what lies in front of every room, cut free pieces and glue them together again, and say why games like to throw everything away at once.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK052/WEEK052.md) to read the lesson and see the code.
+
+## Lesson 1468: Assembler from Zero (Windows Edition) Course (Week 53: Chapter 39: Build your own heap (Part 2 of 2))
+This lesson will teach write a tiny heap in a dozen instructions, explain what lies in front of every room, cut free pieces and glue them together again, and say why games like to throw everything away at once.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK053/WEEK053.md) to read the lesson and see the code.
+
+## Lesson 1469: Assembler from Zero (Windows Edition) Course (Week 54: Chapter 40: Reading and writing files)
+This lesson will teach write data into a file and read it again, look into any file byte by byte, with your own tool, load a whole file, whatever its size is, and keep a high score, and load a level.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK054/WEEK054.md) to read the lesson and see the code.
+
+## Lesson 1470: Assembler from Zero (Windows Edition) Course (Week 55: Chapter 41: Linked lists, trees and hash tables (Part 1 of 2))
+This lesson will teach build a chain in which nothing has to be moved, build a tree that is always sorted, turn a word into a place, and find it with one look, and choose the right form for your data.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK055/WEEK055.md) to read the lesson and see the code.
+
+## Lesson 1471: Assembler from Zero (Windows Edition) Course (Week 56: Chapter 41: Linked lists, trees and hash tables (Part 2 of 2))
+This lesson will teach build a chain in which nothing has to be moved, build a tree that is always sorted, turn a word into a place, and find it with one look, and choose the right form for your data.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK056/WEEK056.md) to read the lesson and see the code.
+
+## Lesson 1472: Assembler from Zero (Windows Edition) Course (Week 57: Chapter 42: Sorting, searching and speed (Part 1 of 2))
+This lesson will teach sort a list in two very different ways, count the steps of a program and say how it grows, find a number among a million with twenty questions, and choose the right way for a game.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK057/WEEK057.md) to read the lesson and see the code.
+
+## Lesson 1473: Assembler from Zero (Windows Edition) Course (Week 58: Chapter 42: Sorting, searching and speed (Part 2 of 2))
+This lesson will teach sort a list in two very different ways, count the steps of a program and say how it grows, find a number among a million with twenty questions, and choose the right way for a game.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK058/WEEK058.md) to read the lesson and see the code.
+
+## Lesson 1474: Assembler from Zero (Windows Edition) Course (Week 59: Chapter 43: Numbers with a point, bit by bit (Part 1 of 2))
+This lesson will teach cut a number with a point into sign, exponent and fraction, calculate with the xmm registers, say why ten times 0.1 is not 1, and convert between whole numbers and floats without surprises.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK059/WEEK059.md) to read the lesson and see the code.
+
+## Lesson 1475: Assembler from Zero (Windows Edition) Course (Week 60: Chapter 43: Numbers with a point, bit by bit (Part 2 of 2))
+This lesson will teach cut a number with a point into sign, exponent and fraction, calculate with the xmm registers, say why ten times 0.1 is not 1, and convert between whole numbers and floats without surprises.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK060/WEEK060.md) to read the lesson and see the code.
+
+## Lesson 1476: Assembler from Zero (Windows Edition) Course (Week 61: Chapter 44: Many numbers at once: SSE (Part 1 of 2))
+This lesson will teach add four numbers with one instruction, put data in memory so that the processor likes it, make a picture brighter without a single jump, and measure how much faster your program became.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK061/WEEK061.md) to read the lesson and see the code.
+
+## Lesson 1477: Assembler from Zero (Windows Edition) Course (Week 62: Chapter 44: Many numbers at once: SSE (Part 2 of 2))
+This lesson will teach add four numbers with one instruction, put data in memory so that the processor likes it, make a picture brighter without a single jump, and measure how much faster your program became.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK062/WEEK062.md) to read the lesson and see the code.
+
+## Lesson 1478: Assembler from Zero (Windows Edition) Course (Week 63: Chapter 45: Several things at once: threads (Part 1 of 2))
+This lesson will teach start a second worker inside your program, see with your own eyes how steps get lost, protect data with one single instruction, and load a level while the game goes on.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK063/WEEK063.md) to read the lesson and see the code.
+
+## Lesson 1479: Assembler from Zero (Windows Edition) Course (Week 64: Chapter 45: Several things at once: threads (Part 2 of 2))
+This lesson will teach start a second worker inside your program, see with your own eyes how steps get lost, protect data with one single instruction, and load a level while the game goes on.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK064/WEEK064.md) to read the lesson and see the code.
+
+## Lesson 1480: Assembler from Zero (Windows Edition) Course (Week 65: Chapter 46: Inside a program file)
+This lesson will teach read the first bytes of a program, say what the linker does, byte by byte, list the sections of your own program from inside, and follow the way from the file to the first instruction.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK065/WEEK065.md) to read the lesson and see the code.
+
+## Lesson 1481: Assembler from Zero (Windows Edition) Course (Week 66: Chapter 47: A window with raylib (Part 1 of 2))
+This lesson will teach open a window of your own, say what happens sixty times per second, mix any color out of three bytes, and draw a picture from a list in memory.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK066/WEEK066.md) to read the lesson and see the code.
+
+## Lesson 1482: Assembler from Zero (Windows Edition) Course (Week 67: Chapter 47: A window with raylib (Part 2 of 2))
+This lesson will teach open a window of your own, say what happens sixty times per second, mix any color out of three bytes, and draw a picture from a list in memory.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK067/WEEK067.md) to read the lesson and see the code.
+
+## Lesson 1483: Assembler from Zero (Windows Edition) Course (Week 68: Chapter 48: Time, keys and movement)
+This lesson will teach move things with a speed in pixels per second, ask for keys in two different ways, use a timer for everything that needs a pause, and build a jump out of two additions.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK068/WEEK068.md) to read the lesson and see the code.
+
+## Lesson 1484: Assembler from Zero (Windows Edition) Course (Week 69: Chapter 49: Project: a 2D game (Part 1 of 2))
+This lesson will teach build a complete game out of small functions, make a map from letters, stop the player at walls, and let them slide along, and let guards walk, and end the game in the right way.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK069/WEEK069.md) to read the lesson and see the code.
+
+## Lesson 1485: Assembler from Zero (Windows Edition) Course (Week 70: Chapter 49: Project: a 2D game (Part 2 of 2))
+This lesson will teach build a complete game out of small functions, make a map from letters, stop the player at walls, and let them slide along, and let guards walk, and end the game in the right way.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK070/WEEK070.md) to read the lesson and see the code.
+
+## Lesson 1486: Assembler from Zero (Windows Edition) Course (Week 71: Chapter 50: The plan of the engine)
+This lesson will teach see the whole plan of a 3D engine on one page, split a program into several files that work together, write a script that builds everything with one command, and open a window with the first part of your engine.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK071/WEEK071.md) to read the lesson and see the code.
+
+## Lesson 1487: Assembler from Zero (Windows Edition) Course (Week 72: Chapter 51: Angles, sine and cosine from zero (Part 1 of 2))
+This lesson will teach say every direction with one number, explain sine and cosine with a circle, calculate a sine with nothing but plus and times, and find the angle from an enemy to the player.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK072/WEEK072.md) to read the lesson and see the code.
+
+## Lesson 1488: Assembler from Zero (Windows Edition) Course (Week 73: Chapter 51: Angles, sine and cosine from zero (Part 2 of 2))
+This lesson will teach say every direction with one number, explain sine and cosine with a circle, calculate a sine with nothing but plus and times, and find the angle from an enemy to the player.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK073/WEEK073.md) to read the lesson and see the code.
+
+## Lesson 1489: Assembler from Zero (Windows Edition) Course (Week 74: Chapter 52: Vectors: arrows made of numbers)
+This lesson will teach say what a vector is, and calculate with it, measure how long an arrow is, find out whether an enemy looks at you, and tell left from right with one multiplication more.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK074/WEEK074.md) to read the lesson and see the code.
+
+## Lesson 1490: Assembler from Zero (Windows Edition) Course (Week 75: Chapter 53: How 3D becomes a flat picture (Part 1 of 2))
+This lesson will teach explain why far things look small, with one division, turn a place on the map into a point on the screen, draw a cube and walk around it, and say what the graphics card gets from you.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK075/WEEK075.md) to read the lesson and see the code.
+
+## Lesson 1491: Assembler from Zero (Windows Edition) Course (Week 76: Chapter 53: How 3D becomes a flat picture (Part 2 of 2))
+This lesson will teach explain why far things look small, with one division, turn a place on the map into a point on the screen, draw a cube and walk around it, and say what the graphics card gets from you.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK076/WEEK076.md) to read the lesson and see the code.
+
+## Lesson 1492: Assembler from Zero (Windows Edition) Course (Week 77: Chapter 54: The WAD file and its lumps)
+This lesson will teach say how a WAD file is built, byte by byte, read the directory of a WAD, turn a name into a single number, and compare it at once, and refuse files that lie to you.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK077/WEEK077.md) to read the lesson and see the code.
+
+## Lesson 1493: Assembler from Zero (Windows Edition) Course (Week 78: Chapter 55: The map: points, lines, sides and sectors (Part 1 of 2))
+This lesson will teach say what vertexes, linedefs, sidedefs, sectors and things are, read all five lists with one single function, draw a map from above, and let the map stand up.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK078/WEEK078.md) to read the lesson and see the code.
+
+## Lesson 1494: Assembler from Zero (Windows Edition) Course (Week 79: Chapter 55: The map: points, lines, sides and sectors (Part 2 of 2))
+This lesson will teach say what vertexes, linedefs, sidedefs, sectors and things are, read all five lists with one single function, draw a map from above, and let the map stand up.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK079/WEEK079.md) to read the lesson and see the code.
+
+## Lesson 1495: Assembler from Zero (Windows Edition) Course (Week 80: Chapter 56: Colors, patches and textures)
+This lesson will teach explain how 256 colors can be enough, paint a picture from columns and posts, put a wall picture together from patches, and send a picture to the graphics card.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK080/WEEK080.md) to read the lesson and see the code.
+
+## Lesson 1496: Assembler from Zero (Windows Edition) Course (Week 81: Chapter 57: Walls (Part 1 of 2))
+This lesson will teach say what the graphics card wants to know about a corner, lay a picture on a wall, once or a hundred times, cut a line of the map into its three pieces, and open a door by changing one single number.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK081/WEEK081.md) to read the lesson and see the code.
+
+## Lesson 1497: Assembler from Zero (Windows Edition) Course (Week 82: Chapter 57: Walls (Part 2 of 2))
+This lesson will teach say what the graphics card wants to know about a corner, lay a picture on a wall, once or a hundred times, cut a line of the map into its three pieces, and open a door by changing one single number.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK082/WEEK082.md) to read the lesson and see the code.
+
+## Lesson 1498: Assembler from Zero (Windows Edition) Course (Week 83: Chapter 58: Floors and ceilings (Part 1 of 2))
+This lesson will teach say what convex means, and why the card needs it, read a tree of cuts, cut a shape along a line, and ask in which room you are, and get the answer in a few steps.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK083/WEEK083.md) to read the lesson and see the code.
+
+## Lesson 1499: Assembler from Zero (Windows Edition) Course (Week 84: Chapter 58: Floors and ceilings (Part 2 of 2))
+This lesson will teach say what convex means, and why the card needs it, read a tree of cuts, cut a shape along a line, and ask in which room you are, and get the answer in a few steps.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK084/WEEK084.md) to read the lesson and see the code.
+
+## Lesson 1500: Assembler from Zero (Windows Edition) Course (Week 85: Chapter 59: Light and shaders)
+This lesson will teach say what a graphics card is, and why it is so quick, write a small program for it, make far things dark and near ones bright, and build fog, night vision and flickering lamps.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK085/WEEK085.md) to read the lesson and see the code.
+
+## Lesson 1501: Assembler from Zero (Windows Edition) Course (Week 86: Chapter 60: Looking and walking)
+This lesson will teach turn two keys into one number, walk forward and sideways from an angle, explain why games go too fast on a diagonal, and prevent it, and read the mouse.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK086/WEEK086.md) to read the lesson and see the code.
+
+## Lesson 1502: Assembler from Zero (Windows Edition) Course (Week 87: Chapter 61: Walls that stop you, and stairs)
+This lesson will teach find the place on a wall that is nearest, say whether a body fits between a floor and a ceiling, slide along a wall instead of sticking to it, and let things fall like in reality.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK087/WEEK087.md) to read the lesson and see the code.
+
+## Lesson 1503: Assembler from Zero (Windows Edition) Course (Week 88: Chapter 62: Doors and lifts (Part 1 of 2))
+This lesson will teach find what a straight line hits first, use the same function for hands, eyes and bullets, move doors and lifts with a small state machine, and run actions that somebody chose in the editor.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK088/WEEK088.md) to read the lesson and see the code.
+
+## Lesson 1504: Assembler from Zero (Windows Edition) Course (Week 89: Chapter 62: Doors and lifts (Part 2 of 2))
+This lesson will teach find what a straight line hits first, use the same function for hands, eyes and bullets, move doors and lifts with a small state machine, and run actions that somebody chose in the editor.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK089/WEEK089.md) to read the lesson and see the code.
+
+## Lesson 1505: Assembler from Zero (Windows Edition) Course (Week 90: Chapter 63: Things: pictures that face you (Part 1 of 2))
+This lesson will teach explain why a flat picture always faces you, describe all kinds of things in one table, choose one of eight pictures from two angles, and add things to a world while it runs.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK090/WEEK090.md) to read the lesson and see the code.
+
+## Lesson 1506: Assembler from Zero (Windows Edition) Course (Week 91: Chapter 63: Things: pictures that face you (Part 2 of 2))
+This lesson will teach explain why a flat picture always faces you, describe all kinds of things in one table, choose one of eight pictures from two angles, and add things to a world while it runs.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK091/WEEK091.md) to read the lesson and see the code.
+
+## Lesson 1507: Assembler from Zero (Windows Edition) Course (Week 92: Chapter 64: A weapon)
+This lesson will teach find out who is in the way of a bullet, describe weapons as rows of a table, make a weapon wait until it is ready, and draw flat pictures over the world.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK092/WEEK092.md) to read the lesson and see the code.
+
+## Lesson 1508: Assembler from Zero (Windows Edition) Course (Week 93: Chapter 65: An enemy that thinks (Part 1 of 2))
+This lesson will teach build a mind out of states, let somebody see, hear and forget, give the player a fair chance, and explain why simple rules look clever.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK093/WEEK093.md) to read the lesson and see the code.
+
+## Lesson 1509: Assembler from Zero (Windows Edition) Course (Week 94: Chapter 65: An enemy that thinks (Part 2 of 2))
+This lesson will teach build a mind out of states, let somebody see, hear and forget, give the player a fair chance, and explain why simple rules look clever.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK094/WEEK094.md) to read the lesson and see the code.
+
+## Lesson 1510: Assembler from Zero (Windows Edition) Course (Week 95: Chapter 66: Health, damage and the end of a level)
+This lesson will teach let the player take items, write numbers and text with pictures, begin, win, lose and repeat a level, and put the whole game into two calls.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK095/WEEK095.md) to read the lesson and see the code.
+
+## Lesson 1511: Assembler from Zero (Windows Edition) Course (Week 96: Chapter 67: Sound and music)
+This lesson will teach explain how a sound becomes a list of numbers, read a sound from a WAD, make a tone out of a sine, and play music without waiting for it.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK096/WEEK096.md) to read the lesson and see the code.
+
+## Lesson 1512: Assembler from Zero (Windows Edition) Course (Week 97: Chapter 68: A tour of the real FighterVex)
+This lesson will teach find your way in 23,000 lines of assembler, explain how a large map stays quick, say how four computers play in the same world, and read code that you didn’t write.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK097/WEEK097.md) to read the lesson and see the code.
+
+## Lesson 1513: Assembler from Zero (Windows Edition) Course (Week 98: Chapter 69: Ultimate Doom Builder, OTEX and Freedoom)
+This lesson will teach say which program does what: editor, WADs, engine, set up Ultimate Doom Builder, find textures by their names, and explain what you may do with the work of others.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK098/WEEK098.md) to read the lesson and see the code.
+
+## Lesson 1514: Assembler from Zero (Windows Edition) Course (Week 99: Chapter 70: A first room)
+This lesson will teach draw a sector, set height, light and textures, set the start of the player, and play your own map in your own engine.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK099/WEEK099.md) to read the lesson and see the code.
+
+## Lesson 1515: Assembler from Zero (Windows Edition) Course (Week 100: Chapter 71: A second room, a door and stairs (Part 1 of 2))
+This lesson will teach connect two rooms, build a door with one command, build stairs that you can walk up, and cut a window into a wall.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK100/WEEK100.md) to read the lesson and see the code.
+
+## Lesson 1516: Assembler from Zero (Windows Edition) Course (Week 101: Chapter 71: A second room, a door and stairs (Part 2 of 2))
+This lesson will teach connect two rooms, build a door with one command, build stairs that you can walk up, and cut a window into a wall.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK101/WEEK101.md) to read the lesson and see the code.
+
+## Lesson 1517: Assembler from Zero (Windows Edition) Course (Week 102: Chapter 72: Items, an enemy, light and the exit (Part 1 of 2))
+This lesson will teach place weapons, ammunition and health, place enemies so that a fight is fair, guide the player with light, and build the exit.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK102/WEEK102.md) to read the lesson and see the code.
+
+## Lesson 1518: Assembler from Zero (Windows Edition) Course (Week 103: Chapter 72: Items, an enemy, light and the exit (Part 2 of 2))
+This lesson will teach place weapons, ammunition and health, place enemies so that a fight is fair, guide the player with light, and build the exit.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK103/WEEK103.md) to read the lesson and see the code.
+
+## Lesson 1519: Assembler from Zero (Windows Edition) Course (Week 104: Chapter 73: Testing the map in your own engine)
+This lesson will teach test a map like a professional, start your engine from the editor, let a program of your own check a map, and see how far you have come.
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK104/WEEK104.md) to read the lesson and see the code.
 
 <br>
 
